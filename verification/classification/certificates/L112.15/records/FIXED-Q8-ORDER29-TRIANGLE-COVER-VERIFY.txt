@@ -1,0 +1,2 @@
+Translation classes 9256395; affine classes 662349; reflective classes 2343.
+Verified all nonreflective profiles have a covered triangle.

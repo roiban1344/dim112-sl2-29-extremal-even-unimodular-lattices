@@ -1,0 +1,865 @@
+def EEUL.IsExtremal : {n : ℕ} → EEUL.Gram n → Prop :=
+fun {n} G => EEUL.IsEvenUnimodular G ∧ EEUL.IsMinNorm G (EEUL.extremalMin n)
+structure EEUL.IsEvenUnimodular {n : ℕ} (G : EEUL.Gram n) : Prop
+number of parameters: 2
+fields:
+  EEUL.IsEvenUnimodular.lattice : EEUL.IsLattice G
+  EEUL.IsEvenUnimodular.even : EEUL.IsEven G
+  EEUL.IsEvenUnimodular.unimodular : EEUL.IsUnimodular G
+constructor:
+  EEUL.IsEvenUnimodular.mk {n : ℕ} {G : EEUL.Gram n} (lattice : EEUL.IsLattice G) (even : EEUL.IsEven G)
+    (unimodular : EEUL.IsUnimodular G) : EEUL.IsEvenUnimodular G
+structure EEUL.IsLattice {n : ℕ} (G : EEUL.Gram n) : Prop
+number of parameters: 2
+fields:
+  EEUL.IsLattice.symm : ∀ (i j : Fin n), G i j = G j i
+  EEUL.IsLattice.pos : ∀ (x : Fin n → ℤ), x ≠ 0 → 0 < EEUL.qnorm G x
+constructor:
+  EEUL.IsLattice.mk {n : ℕ} {G : EEUL.Gram n} (symm : ∀ (i j : Fin n), G i j = G j i)
+    (pos : ∀ (x : Fin n → ℤ), x ≠ 0 → 0 < EEUL.qnorm G x) : EEUL.IsLattice G
+def EEUL.IsEven : {n : ℕ} → EEUL.Gram n → Prop :=
+fun {n} G => ∀ (x : Fin n → ℤ), Even (EEUL.qnorm G x)
+def EEUL.IsUnimodular : {n : ℕ} → EEUL.Gram n → Prop :=
+fun {n} G => ∀ (φ : (Fin n → ℤ) →+ ℤ), ∃! y, ∀ (x : Fin n → ℤ), φ x = EEUL.form G x y
+def EEUL.IsMinNorm : {n : ℕ} → EEUL.Gram n → ℤ → Prop :=
+fun {n} G m => (∃ x, x ≠ 0 ∧ EEUL.qnorm G x = m) ∧ ∀ (x : Fin n → ℤ), x ≠ 0 → m ≤ EEUL.qnorm G x
+def EEUL.extremalMin : ℕ → ℤ :=
+fun n => 2 * ↑(n / 24) + 2
+@EEUL.SL29.no_short : ∀ {B C G : Type} [inst : Zero B] [inst_1 : Zero C] (b : B → ℤ) (cls : B → C) (L : B → B → Prop)
+  (inT : C → Prop) (tm : C → ℤ) (rep : C → Prop) (act : G → B → B) (cact : G → C → C) (h : ℤ),
+  0 ≤ h →
+    (∃ k, h = 2 * k) →
+      b 0 = 0 →
+        (∀ (x : B), ∃ k, b x = 2 * k) →
+          (∀ (g : G) (x : B), b (act g x) = b x) →
+            (∀ (g : G) (x : B), cls (act g x) = cact g (cls x)) →
+              (∀ (g : G) (x y : B), L x y → L (act g x) (act g y)) →
+                (∀ (x : B), cls x = 0 → x ≠ 0 → 2 * h < b x) →
+                  (∀ (x : B), cls x ≠ 0 → b x ≤ h → inT (cls x)) →
+                    (∀ (x : B), inT (cls x) → tm (cls x) ≤ b x) →
+                      ¬inT 0 →
+                        (∀ (c : C), inT c → ∃ g, rep (cact g c)) →
+                          (∀ (c : C), rep c → inT c) →
+                            (∀ (x y : B), L x y → cls x = 0 → cls y ≠ 0 → 2 * h < b y) →
+                              (∀ (x y : B), L x y → cls y = 0 → cls x ≠ 0 → 2 * h < b x) →
+                                (∀ (x y : B), L x y → rep (cls x) → inT (cls y) → 2 * h < tm (cls x) + tm (cls y)) →
+                                  (∀ (x y : B), L x y → rep (cls y) → inT (cls x) → 2 * h < tm (cls y) + tm (cls x)) →
+                                    (∀ (x y : B),
+                                        L x y →
+                                          rep (cls x) →
+                                            cls y ≠ 0 →
+                                              ¬inT (cls y) →
+                                                h + 2 ≤ 2 * h - tm (cls x) →
+                                                  ∃ g, ∀ (z : B), cls z = cact g (cls y) → 2 * h - tm (cls x) < b z) →
+                                      (∀ (x y : B),
+                                          L x y →
+                                            rep (cls y) →
+                                              cls x ≠ 0 →
+                                                ¬inT (cls x) →
+                                                  h + 2 ≤ 2 * h - tm (cls y) →
+                                                    ∃ g, ∀ (z : B), cls z = cact g (cls x) → 2 * h - tm (cls y) < b z) →
+                                        ∀ (x y : B), L x y → ¬(x = 0 ∧ y = 0) → 2 * h < b x + b y
+'EEUL.SL29.no_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EEUL.SL29.side_core : ∀ {D : EEULFast.SL29.LatData},
+  EEUL.SL29.MatFacts EEULFast.SL29.common D →
+    ∀ {s : ℕ},
+      s = 1 ∨ s = 2 →
+        (∀ k < EEULFast.SL29.common.reps.length, EEUL.SL29.PartnerOK D k s) →
+          (∀ (y : Fin 56 → ℤ), y ≠ 0 → 232 < EEUL.qnorm EEUL.SL29.B0.GNm y) →
+            (∀ (x : Fin 56 → ℤ),
+                EEUL.SL29.B0.cls x ≠ 0 →
+                  EEUL.qnorm EEUL.SL29.B0.Bm x ≤ 116 →
+                    ∃ w,
+                      ∃ k < EEULFast.SL29.common.reps.length,
+                        EEUL.SL29.B0.cls (EEUL.SL29.actW w x) = EEUL.SL29.repC k) →
+              (∀ k < EEULFast.SL29.common.reps.length,
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.repC k → EEUL.SL29.repTm k ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) →
+                (∀ k < EEULFast.SL29.common.reps.length,
+                    ((EEUL.SL29.part D k s).2.1 = 0 →
+                        ∀ (x : Fin 56 → ℤ),
+                          EEUL.SL29.B0.cls x = EEUL.SL29.partnerC D k s →
+                            (EEUL.SL29.part D k s).2.2.1 ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) ∧
+                      ((EEUL.SL29.part D k s).2.1 = 1 →
+                        ∀ (x : Fin 56 → ℤ),
+                          EEUL.SL29.B0.cls x = EEUL.SL29.partnerC D k s → 116 < EEUL.qnorm EEUL.SL29.B0.Bm x)) →
+                  (∀ i < D.targets.length,
+                      ∀ (y : Fin 56 → ℤ),
+                        (D.targets.getD i (0, [])).1 <
+                          EEUL.qnorm EEUL.SL29.B0.Bm
+                            (EEUL.SL29.toV 56 (D.targets.getD i (0, [])).2 + Matrix.vecMul y EEUL.SL29.B0.NNm)) →
+                    ∀ (u v : Fin 56 → ℤ),
+                      (∀ (w : List ℕ),
+                          EEUL.SL29.B0.cls (EEUL.SL29.actW w v) =
+                            Matrix.vecMul (EEUL.SL29.B0.cls (EEUL.SL29.actW w u))
+                              ((EEUL.SL29.ofRowsR 8 8 (if s = 1 then D.Phi else D.Psi)).map ⇑EEUL.SL29.B0.cz)) →
+                        ¬(u = 0 ∧ v = 0) →
+                          EEUL.qnorm EEUL.SL29.B0.Bm u ≤ EEUL.qnorm EEUL.SL29.B0.Bm v →
+                            EEUL.qnorm EEUL.SL29.B0.Bm u + EEUL.qnorm EEUL.SL29.B0.Bm v ≤ 232 → False
+'EEUL.SL29.side_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EEUL.SL29.lat_extremal : ∀ {D : EEULFast.SL29.LatData},
+  EEULFast.SL29.checkLat EEULFast.SL29.common D = true →
+    (∀ (y : Fin 56 → ℤ), y ≠ 0 → 232 < EEUL.qnorm EEUL.SL29.B0.GNm y) →
+      (∀ (x : Fin 56 → ℤ),
+          EEUL.SL29.B0.cls x ≠ 0 →
+            EEUL.qnorm EEUL.SL29.B0.Bm x ≤ 116 →
+              ∃ w, ∃ k < EEULFast.SL29.common.reps.length, EEUL.SL29.B0.cls (EEUL.SL29.actW w x) = EEUL.SL29.repC k) →
+        (∀ k < EEULFast.SL29.common.reps.length,
+            ∀ (x : Fin 56 → ℤ),
+              EEUL.SL29.B0.cls x = EEUL.SL29.repC k → EEUL.SL29.repTm k ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) →
+          (∀ k < EEULFast.SL29.common.reps.length,
+              ∀ (s : ℕ),
+                s = 1 ∨ s = 2 →
+                  ((EEUL.SL29.part D k s).2.1 = 0 →
+                      ∀ (x : Fin 56 → ℤ),
+                        EEUL.SL29.B0.cls x = EEUL.SL29.partnerC D k s →
+                          (EEUL.SL29.part D k s).2.2.1 ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) ∧
+                    ((EEUL.SL29.part D k s).2.1 = 1 →
+                      ∀ (x : Fin 56 → ℤ),
+                        EEUL.SL29.B0.cls x = EEUL.SL29.partnerC D k s → 116 < EEUL.qnorm EEUL.SL29.B0.Bm x)) →
+            (∀ i < D.targets.length,
+                ∀ (y : Fin 56 → ℤ),
+                  (D.targets.getD i (0, [])).1 <
+                    EEUL.qnorm EEUL.SL29.B0.Bm
+                      (EEUL.SL29.toV 56 (D.targets.getD i (0, [])).2 + Matrix.vecMul y EEUL.SL29.B0.NNm)) →
+              EEUL.IsExtremal (EEUL.SL29.ofRowsR 112 112 D.Gram)
+'EEUL.SL29.lat_extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+EEUL.SL29.lemmaC : ∀ (n : ℕ) (G : ℕ → ℕ → ℝ) (r : ℕ → ℝ) (μ : ℕ → ℕ → ℝ),
+  (∀ (i : ℕ), 0 < r i) →
+    (∀ (i j : ℕ), G i j = G j i) →
+      ∀ (u η : ℝ),
+        0 ≤ u →
+          u ≤ 1 →
+            0 ≤ η →
+              ∀ (F t Λ R δ R₁ s₁ s₂ R₂ : ℝ),
+                0 ≤ F →
+                  0 < t →
+                    ∑ i ∈ Finset.range n, ∑ j ∈ Finset.range n, (G i j - EEUL.SL29.Gt n r μ i j) ^ 2 ≤ F ^ 2 →
+                      (∀ (z : ℕ → ℝ), t * EEUL.SL29.nsq n z ≤ EEUL.SL29.qf n G z) →
+                        (∀ i ∈ Finset.range n, ∑ j ∈ Finset.range n, |G i j| ≤ Λ) →
+                          R * (1 + F / t) ≤ R₁ →
+                            0 ≤ s₁ →
+                              R₁ ≤ s₁ ^ 2 →
+                                0 ≤ s₂ →
+                                  Λ + F ≤ s₂ ^ 2 →
+                                    0 ≤ δ →
+                                      (s₁ + s₂ * δ) ^ 2 ≤ R₂ →
+                                        ∀ (V : ℕ → ℕ → ℝ) (D T Y : ℕ → ℝ),
+                                          (∀ i ∈ Finset.range n,
+                                              ∀ j ∈ Finset.range n,
+                                                ∑ k ∈ Finset.range n, V j k * EEUL.SL29.Mt μ i k =
+                                                  if i = j then 1 else 0) →
+                                            (∀ j ∈ Finset.range n, ∑ k ∈ Finset.range n, V j k ^ 2 / r k ≤ D j) →
+                                              (∀ j ∈ Finset.range n, 0 ≤ Y j - T j ∧ R₂ * D j ≤ (Y j - T j) ^ 2) →
+                                                ∀ (τ τt : ℕ → ℝ),
+                                                  (∀ j ∈ Finset.range n, |τt j| ≤ T j) →
+                                                    (EEUL.SL29.nsq n fun i => τt i - τ i) ≤ δ ^ 2 →
+                                                      ∀ (y : ℕ → ℝ),
+                                                        (EEUL.SL29.qf n G fun i => y i + τ i) ≤ R →
+                                                          ∀ (what ew W e : ℕ → ℝ) (S Q : ℕ → ℕ → ℝ),
+                                                            (∀ (k : ℕ), S k 0 = what k) →
+                                                              (∀ k < n,
+                                                                  |what k -
+                                                                        -(τt k +
+                                                                            ∑ l ∈ Finset.Ico (k + 1) n, τt l * μ l k)| ≤
+                                                                    ew k) →
+                                                                (∀ k < n,
+                                                                    |(-(τt k +
+                                                                            ∑ l ∈ Finset.Ico (k + 1) n,
+                                                                              τt l * μ l k))| ≤
+                                                                      W k) →
+                                                                  (∀ k < n,
+                                                                      ∀ i < n - 1 - k,
+                                                                        |Q k i - -(μ (n - 1 - i) k * y (n - 1 - i))| ≤
+                                                                          u * |μ (n - 1 - i) k * y (n - 1 - i)| + η) →
+                                                                    (∀ k < n,
+                                                                        ∀ i < n - 1 - k,
+                                                                          |S k (i + 1) - (S k i + Q k i)| ≤
+                                                                            u * |S k i + Q k i| + η) →
+                                                                      (∀ k < n,
+                                                                          (1 + u) ^ (2 * (n - 1 - k)) *
+                                                                                (ew k + 3 * ↑(n - 1 - k) * η) +
+                                                                              ((1 + u) ^ (2 * (n - 1 - k)) - 1) *
+                                                                                (W k +
+                                                                                  ∑ j ∈ Finset.Ico (k + 1) n,
+                                                                                    |μ j k| * Y j) ≤
+                                                                            e k) →
+                                                                        (∀ (k : ℕ), 0 ≤ e k) →
+                                                                          ∀ (ℓ dh p₁ p₂ : ℕ → ℝ),
+                                                                            ℓ n = 0 →
+                                                                              (∀ (k : ℕ), 0 ≤ ℓ k) →
+                                                                                (∀ k < n,
+                                                                                    |dh k| ≤
+                                                                                      (1 + u) *
+                                                                                          |y k - S k (n - 1 - k)| +
+                                                                                        η) →
+                                                                                  (∀ k < n,
+                                                                                      p₁ k ≤
+                                                                                        (1 + u) * (dh k * dh k) + η) →
+                                                                                    (∀ k < n,
+                                                                                        p₂ k ≤
+                                                                                          (1 + u) * (p₁ k * r k) + η) →
+                                                                                      (∀ k < n, ⋯) →
+                                                                                        ∀ (ρ : ℕ → ℝ),
+                                                                                          (∀ i ∈ Finset.range n,
+                                                                                              0 ≤ ρ i ∧
+                                                                                                R₂ / r i ≤ ρ i ^ 2) →
+                                                                                            ⋯
+'EEUL.SL29.lemmaC' depends on axioms: [propext, Classical.choice, Quot.sound]
+EEUL.SL29.T_path : EEULFast.SL29Num.checkT EEULFast.SL29Num.numData = true →
+  ∀ (y : Fin 56 → ℤ),
+    EEUL.qnorm EEUL.SL29.B0.GTm y ≤ 116 →
+      ∀ (X : EEUL.SL29.Run),
+        EEUL.SL29.PathOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instT EEULFast.SL29Num.numData))
+            (EEUL.SL29.rr (EEULFast.SL29Num.instT EEULFast.SL29Num.numData)) (EEUL.SL29.ext56 fun i => ↑(y i)) X →
+          (∀ (k : ℕ), X.what k = 0) → ∀ k ≤ EEULFast.SL29Num.nn, X.ℓ k < 116 + 1 / 2
+'EEUL.SL29.T_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+EEUL.SL29.N_path : EEULFast.SL29Num.checkN EEULFast.SL29Num.numData = true →
+  ∀ (y : Fin 56 → ℤ),
+    EEUL.qnorm EEUL.SL29.B0.GNm y ≤ 232 →
+      ∀ (X : EEUL.SL29.Run),
+        EEUL.SL29.PathOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData))
+            (EEUL.SL29.rr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) (EEUL.SL29.ext56 fun i => ↑(y i)) X →
+          (∀ (k : ℕ), X.what k = 0) → ∀ k ≤ EEULFast.SL29Num.nn, X.ℓ k < 232 + 1 / 2
+'EEUL.SL29.N_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+EEUL.SL29.C_path : EEULFast.SL29Num.checkGroups EEULFast.SL29Num.numData = true →
+  ∀ (D : EEULFast.SL29.LatData) (taus : List String),
+    EEULFast.SL29Num.tauOK EEULFast.SL29Num.numData EEULFast.SL29.common.b D.targets taus = true →
+      ∀ i < D.targets.length,
+        ∀ (y : Fin 56 → ℤ),
+          EEUL.qnorm EEUL.SL29.B0.Bm
+                (EEUL.SL29.toV 56 (D.targets.getD i (0, [])).2 + Matrix.vecMul y EEUL.SL29.B0.NNm) ≤
+              (D.targets.getD i (0, [])).1 →
+            ∀ (τt : ℕ → ℝ),
+              (∀ j < EEULFast.SL29Num.nn,
+                  |τt j - EEUL.SL29.sDec (taus.getD i "") j| ≤
+                    EEUL.SL29.uR * |EEUL.SL29.sDec (taus.getD i "") j| + EEUL.SL29.ηR) →
+                ∀ (X : EEUL.SL29.Run),
+                  EEUL.SL29.PathOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData))
+                      (EEUL.SL29.rr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) (EEUL.SL29.ext56 fun i => ↑(y i))
+                      X →
+                    ∀ (W : EEUL.SL29.WtRun),
+                      EEUL.SL29.WtOK EEULFast.SL29Num.nn
+                          (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) τt X W →
+                        ∀ k ≤ EEULFast.SL29Num.nn, X.ℓ k < ↑(D.targets.getD i (0, [])).1 + 1 / 2
+'EEUL.SL29.C_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+EEUL.SL29.L112_03_extremal : (∀ (y : Fin 56 → ℤ), y ≠ 0 → 232 < EEUL.qnorm EEUL.SL29.B0.GNm y) →
+  (∀ (x : Fin 56 → ℤ),
+      EEUL.SL29.B0.cls x ≠ 0 →
+        EEUL.qnorm EEUL.SL29.B0.Bm x ≤ 116 →
+          ∃ w, ∃ k < EEULFast.SL29.common.reps.length, EEUL.SL29.B0.cls (EEUL.SL29.actW w x) = EEUL.SL29.repC k) →
+    (∀ k < EEULFast.SL29.common.reps.length,
+        ∀ (x : Fin 56 → ℤ), EEUL.SL29.B0.cls x = EEUL.SL29.repC k → EEUL.SL29.repTm k ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) →
+      (∀ k < EEULFast.SL29.common.reps.length,
+          ∀ (s : ℕ),
+            s = 1 ∨ s = 2 →
+              ((EEUL.SL29.part EEULFast.SL29.lat_g k s).2.1 = 0 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_g k s →
+                      (EEUL.SL29.part EEULFast.SL29.lat_g k s).2.2.1 ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) ∧
+                ((EEUL.SL29.part EEULFast.SL29.lat_g k s).2.1 = 1 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_g k s →
+                      116 < EEUL.qnorm EEUL.SL29.B0.Bm x)) →
+        (∀ i < EEULFast.SL29.lat_g.targets.length,
+            ∀ (y : Fin 56 → ℤ),
+              (EEULFast.SL29.lat_g.targets.getD i (0, [])).1 <
+                EEUL.qnorm EEUL.SL29.B0.Bm
+                  (EEUL.SL29.toV 56 (EEULFast.SL29.lat_g.targets.getD i (0, [])).2 +
+                    Matrix.vecMul y EEUL.SL29.B0.NNm)) →
+          EEUL.IsExtremal (EEUL.SL29.ofRowsR 112 112 EEULFast.SL29.lat_g.Gram)
+'EEUL.SL29.L112_03_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29.check_g._native.native_decide.ax_1_1]
+EEUL.SL29.L112_04_extremal : (∀ (y : Fin 56 → ℤ), y ≠ 0 → 232 < EEUL.qnorm EEUL.SL29.B0.GNm y) →
+  (∀ (x : Fin 56 → ℤ),
+      EEUL.SL29.B0.cls x ≠ 0 →
+        EEUL.qnorm EEUL.SL29.B0.Bm x ≤ 116 →
+          ∃ w, ∃ k < EEULFast.SL29.common.reps.length, EEUL.SL29.B0.cls (EEUL.SL29.actW w x) = EEUL.SL29.repC k) →
+    (∀ k < EEULFast.SL29.common.reps.length,
+        ∀ (x : Fin 56 → ℤ), EEUL.SL29.B0.cls x = EEUL.SL29.repC k → EEUL.SL29.repTm k ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) →
+      (∀ k < EEULFast.SL29.common.reps.length,
+          ∀ (s : ℕ),
+            s = 1 ∨ s = 2 →
+              ((EEUL.SL29.part EEULFast.SL29.lat_h k s).2.1 = 0 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_h k s →
+                      (EEUL.SL29.part EEULFast.SL29.lat_h k s).2.2.1 ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) ∧
+                ((EEUL.SL29.part EEULFast.SL29.lat_h k s).2.1 = 1 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_h k s →
+                      116 < EEUL.qnorm EEUL.SL29.B0.Bm x)) →
+        (∀ i < EEULFast.SL29.lat_h.targets.length,
+            ∀ (y : Fin 56 → ℤ),
+              (EEULFast.SL29.lat_h.targets.getD i (0, [])).1 <
+                EEUL.qnorm EEUL.SL29.B0.Bm
+                  (EEUL.SL29.toV 56 (EEULFast.SL29.lat_h.targets.getD i (0, [])).2 +
+                    Matrix.vecMul y EEUL.SL29.B0.NNm)) →
+          EEUL.IsExtremal (EEUL.SL29.ofRowsR 112 112 EEULFast.SL29.lat_h.Gram)
+'EEUL.SL29.L112_04_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29.check_h._native.native_decide.ax_1_1]
+EEUL.SL29.L112_05_extremal : (∀ (y : Fin 56 → ℤ), y ≠ 0 → 232 < EEUL.qnorm EEUL.SL29.B0.GNm y) →
+  (∀ (x : Fin 56 → ℤ),
+      EEUL.SL29.B0.cls x ≠ 0 →
+        EEUL.qnorm EEUL.SL29.B0.Bm x ≤ 116 →
+          ∃ w, ∃ k < EEULFast.SL29.common.reps.length, EEUL.SL29.B0.cls (EEUL.SL29.actW w x) = EEUL.SL29.repC k) →
+    (∀ k < EEULFast.SL29.common.reps.length,
+        ∀ (x : Fin 56 → ℤ), EEUL.SL29.B0.cls x = EEUL.SL29.repC k → EEUL.SL29.repTm k ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) →
+      (∀ k < EEULFast.SL29.common.reps.length,
+          ∀ (s : ℕ),
+            s = 1 ∨ s = 2 →
+              ((EEUL.SL29.part EEULFast.SL29.lat_l k s).2.1 = 0 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_l k s →
+                      (EEUL.SL29.part EEULFast.SL29.lat_l k s).2.2.1 ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) ∧
+                ((EEUL.SL29.part EEULFast.SL29.lat_l k s).2.1 = 1 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_l k s →
+                      116 < EEUL.qnorm EEUL.SL29.B0.Bm x)) →
+        (∀ i < EEULFast.SL29.lat_l.targets.length,
+            ∀ (y : Fin 56 → ℤ),
+              (EEULFast.SL29.lat_l.targets.getD i (0, [])).1 <
+                EEUL.qnorm EEUL.SL29.B0.Bm
+                  (EEUL.SL29.toV 56 (EEULFast.SL29.lat_l.targets.getD i (0, [])).2 +
+                    Matrix.vecMul y EEUL.SL29.B0.NNm)) →
+          EEUL.IsExtremal (EEUL.SL29.ofRowsR 112 112 EEULFast.SL29.lat_l.Gram)
+'EEUL.SL29.L112_05_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29.check_l._native.native_decide.ax_1_1]
+EEUL.SL29.L112_06_extremal : (∀ (y : Fin 56 → ℤ), y ≠ 0 → 232 < EEUL.qnorm EEUL.SL29.B0.GNm y) →
+  (∀ (x : Fin 56 → ℤ),
+      EEUL.SL29.B0.cls x ≠ 0 →
+        EEUL.qnorm EEUL.SL29.B0.Bm x ≤ 116 →
+          ∃ w, ∃ k < EEULFast.SL29.common.reps.length, EEUL.SL29.B0.cls (EEUL.SL29.actW w x) = EEUL.SL29.repC k) →
+    (∀ k < EEULFast.SL29.common.reps.length,
+        ∀ (x : Fin 56 → ℤ), EEUL.SL29.B0.cls x = EEUL.SL29.repC k → EEUL.SL29.repTm k ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) →
+      (∀ k < EEULFast.SL29.common.reps.length,
+          ∀ (s : ℕ),
+            s = 1 ∨ s = 2 →
+              ((EEUL.SL29.part EEULFast.SL29.lat_m k s).2.1 = 0 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_m k s →
+                      (EEUL.SL29.part EEULFast.SL29.lat_m k s).2.2.1 ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) ∧
+                ((EEUL.SL29.part EEULFast.SL29.lat_m k s).2.1 = 1 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_m k s →
+                      116 < EEUL.qnorm EEUL.SL29.B0.Bm x)) →
+        (∀ i < EEULFast.SL29.lat_m.targets.length,
+            ∀ (y : Fin 56 → ℤ),
+              (EEULFast.SL29.lat_m.targets.getD i (0, [])).1 <
+                EEUL.qnorm EEUL.SL29.B0.Bm
+                  (EEUL.SL29.toV 56 (EEULFast.SL29.lat_m.targets.getD i (0, [])).2 +
+                    Matrix.vecMul y EEUL.SL29.B0.NNm)) →
+          EEUL.IsExtremal (EEUL.SL29.ofRowsR 112 112 EEULFast.SL29.lat_m.Gram)
+'EEUL.SL29.L112_06_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29.check_m._native.native_decide.ax_1_1]
+EEUL.SL29.L112_07_extremal : (∀ (y : Fin 56 → ℤ), y ≠ 0 → 232 < EEUL.qnorm EEUL.SL29.B0.GNm y) →
+  (∀ (x : Fin 56 → ℤ),
+      EEUL.SL29.B0.cls x ≠ 0 →
+        EEUL.qnorm EEUL.SL29.B0.Bm x ≤ 116 →
+          ∃ w, ∃ k < EEULFast.SL29.common.reps.length, EEUL.SL29.B0.cls (EEUL.SL29.actW w x) = EEUL.SL29.repC k) →
+    (∀ k < EEULFast.SL29.common.reps.length,
+        ∀ (x : Fin 56 → ℤ), EEUL.SL29.B0.cls x = EEUL.SL29.repC k → EEUL.SL29.repTm k ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) →
+      (∀ k < EEULFast.SL29.common.reps.length,
+          ∀ (s : ℕ),
+            s = 1 ∨ s = 2 →
+              ((EEUL.SL29.part EEULFast.SL29.lat_d k s).2.1 = 0 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_d k s →
+                      (EEUL.SL29.part EEULFast.SL29.lat_d k s).2.2.1 ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) ∧
+                ((EEUL.SL29.part EEULFast.SL29.lat_d k s).2.1 = 1 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_d k s →
+                      116 < EEUL.qnorm EEUL.SL29.B0.Bm x)) →
+        (∀ i < EEULFast.SL29.lat_d.targets.length,
+            ∀ (y : Fin 56 → ℤ),
+              (EEULFast.SL29.lat_d.targets.getD i (0, [])).1 <
+                EEUL.qnorm EEUL.SL29.B0.Bm
+                  (EEUL.SL29.toV 56 (EEULFast.SL29.lat_d.targets.getD i (0, [])).2 +
+                    Matrix.vecMul y EEUL.SL29.B0.NNm)) →
+          EEUL.IsExtremal (EEUL.SL29.ofRowsR 112 112 EEULFast.SL29.lat_d.Gram)
+'EEUL.SL29.L112_07_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29.check_d._native.native_decide.ax_1_1]
+EEUL.SL29.L112_08_extremal : (∀ (y : Fin 56 → ℤ), y ≠ 0 → 232 < EEUL.qnorm EEUL.SL29.B0.GNm y) →
+  (∀ (x : Fin 56 → ℤ),
+      EEUL.SL29.B0.cls x ≠ 0 →
+        EEUL.qnorm EEUL.SL29.B0.Bm x ≤ 116 →
+          ∃ w, ∃ k < EEULFast.SL29.common.reps.length, EEUL.SL29.B0.cls (EEUL.SL29.actW w x) = EEUL.SL29.repC k) →
+    (∀ k < EEULFast.SL29.common.reps.length,
+        ∀ (x : Fin 56 → ℤ), EEUL.SL29.B0.cls x = EEUL.SL29.repC k → EEUL.SL29.repTm k ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) →
+      (∀ k < EEULFast.SL29.common.reps.length,
+          ∀ (s : ℕ),
+            s = 1 ∨ s = 2 →
+              ((EEUL.SL29.part EEULFast.SL29.lat_f k s).2.1 = 0 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_f k s →
+                      (EEUL.SL29.part EEULFast.SL29.lat_f k s).2.2.1 ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) ∧
+                ((EEUL.SL29.part EEULFast.SL29.lat_f k s).2.1 = 1 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_f k s →
+                      116 < EEUL.qnorm EEUL.SL29.B0.Bm x)) →
+        (∀ i < EEULFast.SL29.lat_f.targets.length,
+            ∀ (y : Fin 56 → ℤ),
+              (EEULFast.SL29.lat_f.targets.getD i (0, [])).1 <
+                EEUL.qnorm EEUL.SL29.B0.Bm
+                  (EEUL.SL29.toV 56 (EEULFast.SL29.lat_f.targets.getD i (0, [])).2 +
+                    Matrix.vecMul y EEUL.SL29.B0.NNm)) →
+          EEUL.IsExtremal (EEUL.SL29.ofRowsR 112 112 EEULFast.SL29.lat_f.Gram)
+'EEUL.SL29.L112_08_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29.check_f._native.native_decide.ax_1_1]
+EEUL.SL29.L112_09_extremal : (∀ (y : Fin 56 → ℤ), y ≠ 0 → 232 < EEUL.qnorm EEUL.SL29.B0.GNm y) →
+  (∀ (x : Fin 56 → ℤ),
+      EEUL.SL29.B0.cls x ≠ 0 →
+        EEUL.qnorm EEUL.SL29.B0.Bm x ≤ 116 →
+          ∃ w, ∃ k < EEULFast.SL29.common.reps.length, EEUL.SL29.B0.cls (EEUL.SL29.actW w x) = EEUL.SL29.repC k) →
+    (∀ k < EEULFast.SL29.common.reps.length,
+        ∀ (x : Fin 56 → ℤ), EEUL.SL29.B0.cls x = EEUL.SL29.repC k → EEUL.SL29.repTm k ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) →
+      (∀ k < EEULFast.SL29.common.reps.length,
+          ∀ (s : ℕ),
+            s = 1 ∨ s = 2 →
+              ((EEUL.SL29.part EEULFast.SL29.lat_i k s).2.1 = 0 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_i k s →
+                      (EEUL.SL29.part EEULFast.SL29.lat_i k s).2.2.1 ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) ∧
+                ((EEUL.SL29.part EEULFast.SL29.lat_i k s).2.1 = 1 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_i k s →
+                      116 < EEUL.qnorm EEUL.SL29.B0.Bm x)) →
+        (∀ i < EEULFast.SL29.lat_i.targets.length,
+            ∀ (y : Fin 56 → ℤ),
+              (EEULFast.SL29.lat_i.targets.getD i (0, [])).1 <
+                EEUL.qnorm EEUL.SL29.B0.Bm
+                  (EEUL.SL29.toV 56 (EEULFast.SL29.lat_i.targets.getD i (0, [])).2 +
+                    Matrix.vecMul y EEUL.SL29.B0.NNm)) →
+          EEUL.IsExtremal (EEUL.SL29.ofRowsR 112 112 EEULFast.SL29.lat_i.Gram)
+'EEUL.SL29.L112_09_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29.check_i._native.native_decide.ax_1_1]
+EEUL.SL29.L112_10_extremal : (∀ (y : Fin 56 → ℤ), y ≠ 0 → 232 < EEUL.qnorm EEUL.SL29.B0.GNm y) →
+  (∀ (x : Fin 56 → ℤ),
+      EEUL.SL29.B0.cls x ≠ 0 →
+        EEUL.qnorm EEUL.SL29.B0.Bm x ≤ 116 →
+          ∃ w, ∃ k < EEULFast.SL29.common.reps.length, EEUL.SL29.B0.cls (EEUL.SL29.actW w x) = EEUL.SL29.repC k) →
+    (∀ k < EEULFast.SL29.common.reps.length,
+        ∀ (x : Fin 56 → ℤ), EEUL.SL29.B0.cls x = EEUL.SL29.repC k → EEUL.SL29.repTm k ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) →
+      (∀ k < EEULFast.SL29.common.reps.length,
+          ∀ (s : ℕ),
+            s = 1 ∨ s = 2 →
+              ((EEUL.SL29.part EEULFast.SL29.lat_j k s).2.1 = 0 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_j k s →
+                      (EEUL.SL29.part EEULFast.SL29.lat_j k s).2.2.1 ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) ∧
+                ((EEUL.SL29.part EEULFast.SL29.lat_j k s).2.1 = 1 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_j k s →
+                      116 < EEUL.qnorm EEUL.SL29.B0.Bm x)) →
+        (∀ i < EEULFast.SL29.lat_j.targets.length,
+            ∀ (y : Fin 56 → ℤ),
+              (EEULFast.SL29.lat_j.targets.getD i (0, [])).1 <
+                EEUL.qnorm EEUL.SL29.B0.Bm
+                  (EEUL.SL29.toV 56 (EEULFast.SL29.lat_j.targets.getD i (0, [])).2 +
+                    Matrix.vecMul y EEUL.SL29.B0.NNm)) →
+          EEUL.IsExtremal (EEUL.SL29.ofRowsR 112 112 EEULFast.SL29.lat_j.Gram)
+'EEUL.SL29.L112_10_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29.check_j._native.native_decide.ax_1_1]
+EEUL.SL29.L112_11_extremal : (∀ (y : Fin 56 → ℤ), y ≠ 0 → 232 < EEUL.qnorm EEUL.SL29.B0.GNm y) →
+  (∀ (x : Fin 56 → ℤ),
+      EEUL.SL29.B0.cls x ≠ 0 →
+        EEUL.qnorm EEUL.SL29.B0.Bm x ≤ 116 →
+          ∃ w, ∃ k < EEULFast.SL29.common.reps.length, EEUL.SL29.B0.cls (EEUL.SL29.actW w x) = EEUL.SL29.repC k) →
+    (∀ k < EEULFast.SL29.common.reps.length,
+        ∀ (x : Fin 56 → ℤ), EEUL.SL29.B0.cls x = EEUL.SL29.repC k → EEUL.SL29.repTm k ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) →
+      (∀ k < EEULFast.SL29.common.reps.length,
+          ∀ (s : ℕ),
+            s = 1 ∨ s = 2 →
+              ((EEUL.SL29.part EEULFast.SL29.lat_k k s).2.1 = 0 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_k k s →
+                      (EEUL.SL29.part EEULFast.SL29.lat_k k s).2.2.1 ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) ∧
+                ((EEUL.SL29.part EEULFast.SL29.lat_k k s).2.1 = 1 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_k k s →
+                      116 < EEUL.qnorm EEUL.SL29.B0.Bm x)) →
+        (∀ i < EEULFast.SL29.lat_k.targets.length,
+            ∀ (y : Fin 56 → ℤ),
+              (EEULFast.SL29.lat_k.targets.getD i (0, [])).1 <
+                EEUL.qnorm EEUL.SL29.B0.Bm
+                  (EEUL.SL29.toV 56 (EEULFast.SL29.lat_k.targets.getD i (0, [])).2 +
+                    Matrix.vecMul y EEUL.SL29.B0.NNm)) →
+          EEUL.IsExtremal (EEUL.SL29.ofRowsR 112 112 EEULFast.SL29.lat_k.Gram)
+'EEUL.SL29.L112_11_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29.check_k._native.native_decide.ax_1_1]
+EEUL.SL29.L112_12_extremal : (∀ (y : Fin 56 → ℤ), y ≠ 0 → 232 < EEUL.qnorm EEUL.SL29.B0.GNm y) →
+  (∀ (x : Fin 56 → ℤ),
+      EEUL.SL29.B0.cls x ≠ 0 →
+        EEUL.qnorm EEUL.SL29.B0.Bm x ≤ 116 →
+          ∃ w, ∃ k < EEULFast.SL29.common.reps.length, EEUL.SL29.B0.cls (EEUL.SL29.actW w x) = EEUL.SL29.repC k) →
+    (∀ k < EEULFast.SL29.common.reps.length,
+        ∀ (x : Fin 56 → ℤ), EEUL.SL29.B0.cls x = EEUL.SL29.repC k → EEUL.SL29.repTm k ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) →
+      (∀ k < EEULFast.SL29.common.reps.length,
+          ∀ (s : ℕ),
+            s = 1 ∨ s = 2 →
+              ((EEUL.SL29.part EEULFast.SL29.lat_n k s).2.1 = 0 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_n k s →
+                      (EEUL.SL29.part EEULFast.SL29.lat_n k s).2.2.1 ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) ∧
+                ((EEUL.SL29.part EEULFast.SL29.lat_n k s).2.1 = 1 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_n k s →
+                      116 < EEUL.qnorm EEUL.SL29.B0.Bm x)) →
+        (∀ i < EEULFast.SL29.lat_n.targets.length,
+            ∀ (y : Fin 56 → ℤ),
+              (EEULFast.SL29.lat_n.targets.getD i (0, [])).1 <
+                EEUL.qnorm EEUL.SL29.B0.Bm
+                  (EEUL.SL29.toV 56 (EEULFast.SL29.lat_n.targets.getD i (0, [])).2 +
+                    Matrix.vecMul y EEUL.SL29.B0.NNm)) →
+          EEUL.IsExtremal (EEUL.SL29.ofRowsR 112 112 EEULFast.SL29.lat_n.Gram)
+'EEUL.SL29.L112_12_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29.check_n._native.native_decide.ax_1_1]
+EEUL.SL29.L112_13_extremal : (∀ (y : Fin 56 → ℤ), y ≠ 0 → 232 < EEUL.qnorm EEUL.SL29.B0.GNm y) →
+  (∀ (x : Fin 56 → ℤ),
+      EEUL.SL29.B0.cls x ≠ 0 →
+        EEUL.qnorm EEUL.SL29.B0.Bm x ≤ 116 →
+          ∃ w, ∃ k < EEULFast.SL29.common.reps.length, EEUL.SL29.B0.cls (EEUL.SL29.actW w x) = EEUL.SL29.repC k) →
+    (∀ k < EEULFast.SL29.common.reps.length,
+        ∀ (x : Fin 56 → ℤ), EEUL.SL29.B0.cls x = EEUL.SL29.repC k → EEUL.SL29.repTm k ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) →
+      (∀ k < EEULFast.SL29.common.reps.length,
+          ∀ (s : ℕ),
+            s = 1 ∨ s = 2 →
+              ((EEUL.SL29.part EEULFast.SL29.lat_c k s).2.1 = 0 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_c k s →
+                      (EEUL.SL29.part EEULFast.SL29.lat_c k s).2.2.1 ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) ∧
+                ((EEUL.SL29.part EEULFast.SL29.lat_c k s).2.1 = 1 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_c k s →
+                      116 < EEUL.qnorm EEUL.SL29.B0.Bm x)) →
+        (∀ i < EEULFast.SL29.lat_c.targets.length,
+            ∀ (y : Fin 56 → ℤ),
+              (EEULFast.SL29.lat_c.targets.getD i (0, [])).1 <
+                EEUL.qnorm EEUL.SL29.B0.Bm
+                  (EEUL.SL29.toV 56 (EEULFast.SL29.lat_c.targets.getD i (0, [])).2 +
+                    Matrix.vecMul y EEUL.SL29.B0.NNm)) →
+          EEUL.IsExtremal (EEUL.SL29.ofRowsR 112 112 EEULFast.SL29.lat_c.Gram)
+'EEUL.SL29.L112_13_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29.check_c._native.native_decide.ax_1_1]
+EEUL.SL29.L112_14_extremal : (∀ (y : Fin 56 → ℤ), y ≠ 0 → 232 < EEUL.qnorm EEUL.SL29.B0.GNm y) →
+  (∀ (x : Fin 56 → ℤ),
+      EEUL.SL29.B0.cls x ≠ 0 →
+        EEUL.qnorm EEUL.SL29.B0.Bm x ≤ 116 →
+          ∃ w, ∃ k < EEULFast.SL29.common.reps.length, EEUL.SL29.B0.cls (EEUL.SL29.actW w x) = EEUL.SL29.repC k) →
+    (∀ k < EEULFast.SL29.common.reps.length,
+        ∀ (x : Fin 56 → ℤ), EEUL.SL29.B0.cls x = EEUL.SL29.repC k → EEUL.SL29.repTm k ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) →
+      (∀ k < EEULFast.SL29.common.reps.length,
+          ∀ (s : ℕ),
+            s = 1 ∨ s = 2 →
+              ((EEUL.SL29.part EEULFast.SL29.lat_e k s).2.1 = 0 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_e k s →
+                      (EEUL.SL29.part EEULFast.SL29.lat_e k s).2.2.1 ≤ EEUL.qnorm EEUL.SL29.B0.Bm x) ∧
+                ((EEUL.SL29.part EEULFast.SL29.lat_e k s).2.1 = 1 →
+                  ∀ (x : Fin 56 → ℤ),
+                    EEUL.SL29.B0.cls x = EEUL.SL29.partnerC EEULFast.SL29.lat_e k s →
+                      116 < EEUL.qnorm EEUL.SL29.B0.Bm x)) →
+        (∀ i < EEULFast.SL29.lat_e.targets.length,
+            ∀ (y : Fin 56 → ℤ),
+              (EEULFast.SL29.lat_e.targets.getD i (0, [])).1 <
+                EEUL.qnorm EEUL.SL29.B0.Bm
+                  (EEUL.SL29.toV 56 (EEULFast.SL29.lat_e.targets.getD i (0, [])).2 +
+                    Matrix.vecMul y EEUL.SL29.B0.NNm)) →
+          EEUL.IsExtremal (EEUL.SL29.ofRowsR 112 112 EEULFast.SL29.lat_e.Gram)
+'EEUL.SL29.L112_14_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29.check_e._native.native_decide.ax_1_1]
+EEUL.SL29.T116_path : ∀ (y : Fin 56 → ℤ),
+  EEUL.qnorm EEUL.SL29.B0.GTm y ≤ 116 →
+    ∀ (X : EEUL.SL29.Run),
+      EEUL.SL29.PathOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instT EEULFast.SL29Num.numData))
+          (EEUL.SL29.rr (EEULFast.SL29Num.instT EEULFast.SL29Num.numData)) (EEUL.SL29.ext56 fun i => ↑(y i)) X →
+        (∀ (k : ℕ), X.what k = 0) → ∀ k ≤ EEULFast.SL29Num.nn, X.ℓ k < 116 + 1 / 2
+'EEUL.SL29.T116_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29Num.num_T._native.native_decide.ax_1_1]
+EEUL.SL29.N232_path : ∀ (y : Fin 56 → ℤ),
+  EEUL.qnorm EEUL.SL29.B0.GNm y ≤ 232 →
+    ∀ (X : EEUL.SL29.Run),
+      EEUL.SL29.PathOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData))
+          (EEUL.SL29.rr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) (EEUL.SL29.ext56 fun i => ↑(y i)) X →
+        (∀ (k : ℕ), X.what k = 0) → ∀ k ≤ EEULFast.SL29Num.nn, X.ℓ k < 232 + 1 / 2
+'EEUL.SL29.N232_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29Num.num_N._native.native_decide.ax_1_1]
+EEUL.SL29.L112_03_cvp_path : ∀ i < EEULFast.SL29.lat_g.targets.length,
+  ∀ (y : Fin 56 → ℤ),
+    EEUL.qnorm EEUL.SL29.B0.Bm
+          (EEUL.SL29.toV 56 (EEULFast.SL29.lat_g.targets.getD i (0, [])).2 + Matrix.vecMul y EEUL.SL29.B0.NNm) ≤
+        (EEULFast.SL29.lat_g.targets.getD i (0, [])).1 →
+      ∀ (τt : ℕ → ℝ),
+        (∀ j < EEULFast.SL29Num.nn,
+            |τt j - EEUL.SL29.sDec (EEULFast.SL29Num.taus_g.getD i "") j| ≤
+              EEUL.SL29.uR * |EEUL.SL29.sDec (EEULFast.SL29Num.taus_g.getD i "") j| + EEUL.SL29.ηR) →
+          ∀ (X : EEUL.SL29.Run),
+            EEUL.SL29.PathOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData))
+                (EEUL.SL29.rr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) (EEUL.SL29.ext56 fun i => ↑(y i)) X →
+              ∀ (W : EEUL.SL29.WtRun),
+                EEUL.SL29.WtOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) τt X
+                    W →
+                  ∀ k ≤ EEULFast.SL29Num.nn, X.ℓ k < ↑(EEULFast.SL29.lat_g.targets.getD i (0, [])).1 + 1 / 2
+'EEUL.SL29.L112_03_cvp_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29Num.num_C._native.native_decide.ax_1_1,
+ EEULFast.SL29Num.tau_g._native.native_decide.ax_1_1]
+EEUL.SL29.L112_04_cvp_path : ∀ i < EEULFast.SL29.lat_h.targets.length,
+  ∀ (y : Fin 56 → ℤ),
+    EEUL.qnorm EEUL.SL29.B0.Bm
+          (EEUL.SL29.toV 56 (EEULFast.SL29.lat_h.targets.getD i (0, [])).2 + Matrix.vecMul y EEUL.SL29.B0.NNm) ≤
+        (EEULFast.SL29.lat_h.targets.getD i (0, [])).1 →
+      ∀ (τt : ℕ → ℝ),
+        (∀ j < EEULFast.SL29Num.nn,
+            |τt j - EEUL.SL29.sDec (EEULFast.SL29Num.taus_h.getD i "") j| ≤
+              EEUL.SL29.uR * |EEUL.SL29.sDec (EEULFast.SL29Num.taus_h.getD i "") j| + EEUL.SL29.ηR) →
+          ∀ (X : EEUL.SL29.Run),
+            EEUL.SL29.PathOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData))
+                (EEUL.SL29.rr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) (EEUL.SL29.ext56 fun i => ↑(y i)) X →
+              ∀ (W : EEUL.SL29.WtRun),
+                EEUL.SL29.WtOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) τt X
+                    W →
+                  ∀ k ≤ EEULFast.SL29Num.nn, X.ℓ k < ↑(EEULFast.SL29.lat_h.targets.getD i (0, [])).1 + 1 / 2
+'EEUL.SL29.L112_04_cvp_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29Num.num_C._native.native_decide.ax_1_1,
+ EEULFast.SL29Num.tau_h._native.native_decide.ax_1_1]
+EEUL.SL29.L112_05_cvp_path : ∀ i < EEULFast.SL29.lat_l.targets.length,
+  ∀ (y : Fin 56 → ℤ),
+    EEUL.qnorm EEUL.SL29.B0.Bm
+          (EEUL.SL29.toV 56 (EEULFast.SL29.lat_l.targets.getD i (0, [])).2 + Matrix.vecMul y EEUL.SL29.B0.NNm) ≤
+        (EEULFast.SL29.lat_l.targets.getD i (0, [])).1 →
+      ∀ (τt : ℕ → ℝ),
+        (∀ j < EEULFast.SL29Num.nn,
+            |τt j - EEUL.SL29.sDec (EEULFast.SL29Num.taus_l.getD i "") j| ≤
+              EEUL.SL29.uR * |EEUL.SL29.sDec (EEULFast.SL29Num.taus_l.getD i "") j| + EEUL.SL29.ηR) →
+          ∀ (X : EEUL.SL29.Run),
+            EEUL.SL29.PathOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData))
+                (EEUL.SL29.rr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) (EEUL.SL29.ext56 fun i => ↑(y i)) X →
+              ∀ (W : EEUL.SL29.WtRun),
+                EEUL.SL29.WtOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) τt X
+                    W →
+                  ∀ k ≤ EEULFast.SL29Num.nn, X.ℓ k < ↑(EEULFast.SL29.lat_l.targets.getD i (0, [])).1 + 1 / 2
+'EEUL.SL29.L112_05_cvp_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29Num.num_C._native.native_decide.ax_1_1,
+ EEULFast.SL29Num.tau_l._native.native_decide.ax_1_1]
+EEUL.SL29.L112_06_cvp_path : ∀ i < EEULFast.SL29.lat_m.targets.length,
+  ∀ (y : Fin 56 → ℤ),
+    EEUL.qnorm EEUL.SL29.B0.Bm
+          (EEUL.SL29.toV 56 (EEULFast.SL29.lat_m.targets.getD i (0, [])).2 + Matrix.vecMul y EEUL.SL29.B0.NNm) ≤
+        (EEULFast.SL29.lat_m.targets.getD i (0, [])).1 →
+      ∀ (τt : ℕ → ℝ),
+        (∀ j < EEULFast.SL29Num.nn,
+            |τt j - EEUL.SL29.sDec (EEULFast.SL29Num.taus_m.getD i "") j| ≤
+              EEUL.SL29.uR * |EEUL.SL29.sDec (EEULFast.SL29Num.taus_m.getD i "") j| + EEUL.SL29.ηR) →
+          ∀ (X : EEUL.SL29.Run),
+            EEUL.SL29.PathOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData))
+                (EEUL.SL29.rr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) (EEUL.SL29.ext56 fun i => ↑(y i)) X →
+              ∀ (W : EEUL.SL29.WtRun),
+                EEUL.SL29.WtOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) τt X
+                    W →
+                  ∀ k ≤ EEULFast.SL29Num.nn, X.ℓ k < ↑(EEULFast.SL29.lat_m.targets.getD i (0, [])).1 + 1 / 2
+'EEUL.SL29.L112_06_cvp_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29Num.num_C._native.native_decide.ax_1_1,
+ EEULFast.SL29Num.tau_m._native.native_decide.ax_1_1]
+EEUL.SL29.L112_07_cvp_path : ∀ i < EEULFast.SL29.lat_d.targets.length,
+  ∀ (y : Fin 56 → ℤ),
+    EEUL.qnorm EEUL.SL29.B0.Bm
+          (EEUL.SL29.toV 56 (EEULFast.SL29.lat_d.targets.getD i (0, [])).2 + Matrix.vecMul y EEUL.SL29.B0.NNm) ≤
+        (EEULFast.SL29.lat_d.targets.getD i (0, [])).1 →
+      ∀ (τt : ℕ → ℝ),
+        (∀ j < EEULFast.SL29Num.nn,
+            |τt j - EEUL.SL29.sDec (EEULFast.SL29Num.taus_d.getD i "") j| ≤
+              EEUL.SL29.uR * |EEUL.SL29.sDec (EEULFast.SL29Num.taus_d.getD i "") j| + EEUL.SL29.ηR) →
+          ∀ (X : EEUL.SL29.Run),
+            EEUL.SL29.PathOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData))
+                (EEUL.SL29.rr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) (EEUL.SL29.ext56 fun i => ↑(y i)) X →
+              ∀ (W : EEUL.SL29.WtRun),
+                EEUL.SL29.WtOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) τt X
+                    W →
+                  ∀ k ≤ EEULFast.SL29Num.nn, X.ℓ k < ↑(EEULFast.SL29.lat_d.targets.getD i (0, [])).1 + 1 / 2
+'EEUL.SL29.L112_07_cvp_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29Num.num_C._native.native_decide.ax_1_1,
+ EEULFast.SL29Num.tau_d._native.native_decide.ax_1_1]
+EEUL.SL29.L112_08_cvp_path : ∀ i < EEULFast.SL29.lat_f.targets.length,
+  ∀ (y : Fin 56 → ℤ),
+    EEUL.qnorm EEUL.SL29.B0.Bm
+          (EEUL.SL29.toV 56 (EEULFast.SL29.lat_f.targets.getD i (0, [])).2 + Matrix.vecMul y EEUL.SL29.B0.NNm) ≤
+        (EEULFast.SL29.lat_f.targets.getD i (0, [])).1 →
+      ∀ (τt : ℕ → ℝ),
+        (∀ j < EEULFast.SL29Num.nn,
+            |τt j - EEUL.SL29.sDec (EEULFast.SL29Num.taus_f.getD i "") j| ≤
+              EEUL.SL29.uR * |EEUL.SL29.sDec (EEULFast.SL29Num.taus_f.getD i "") j| + EEUL.SL29.ηR) →
+          ∀ (X : EEUL.SL29.Run),
+            EEUL.SL29.PathOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData))
+                (EEUL.SL29.rr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) (EEUL.SL29.ext56 fun i => ↑(y i)) X →
+              ∀ (W : EEUL.SL29.WtRun),
+                EEUL.SL29.WtOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) τt X
+                    W →
+                  ∀ k ≤ EEULFast.SL29Num.nn, X.ℓ k < ↑(EEULFast.SL29.lat_f.targets.getD i (0, [])).1 + 1 / 2
+'EEUL.SL29.L112_08_cvp_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29Num.num_C._native.native_decide.ax_1_1,
+ EEULFast.SL29Num.tau_f._native.native_decide.ax_1_1]
+EEUL.SL29.L112_09_cvp_path : ∀ i < EEULFast.SL29.lat_i.targets.length,
+  ∀ (y : Fin 56 → ℤ),
+    EEUL.qnorm EEUL.SL29.B0.Bm
+          (EEUL.SL29.toV 56 (EEULFast.SL29.lat_i.targets.getD i (0, [])).2 + Matrix.vecMul y EEUL.SL29.B0.NNm) ≤
+        (EEULFast.SL29.lat_i.targets.getD i (0, [])).1 →
+      ∀ (τt : ℕ → ℝ),
+        (∀ j < EEULFast.SL29Num.nn,
+            |τt j - EEUL.SL29.sDec (EEULFast.SL29Num.taus_i.getD i "") j| ≤
+              EEUL.SL29.uR * |EEUL.SL29.sDec (EEULFast.SL29Num.taus_i.getD i "") j| + EEUL.SL29.ηR) →
+          ∀ (X : EEUL.SL29.Run),
+            EEUL.SL29.PathOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData))
+                (EEUL.SL29.rr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) (EEUL.SL29.ext56 fun i => ↑(y i)) X →
+              ∀ (W : EEUL.SL29.WtRun),
+                EEUL.SL29.WtOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) τt X
+                    W →
+                  ∀ k ≤ EEULFast.SL29Num.nn, X.ℓ k < ↑(EEULFast.SL29.lat_i.targets.getD i (0, [])).1 + 1 / 2
+'EEUL.SL29.L112_09_cvp_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29Num.num_C._native.native_decide.ax_1_1,
+ EEULFast.SL29Num.tau_i._native.native_decide.ax_1_1]
+EEUL.SL29.L112_10_cvp_path : ∀ i < EEULFast.SL29.lat_j.targets.length,
+  ∀ (y : Fin 56 → ℤ),
+    EEUL.qnorm EEUL.SL29.B0.Bm
+          (EEUL.SL29.toV 56 (EEULFast.SL29.lat_j.targets.getD i (0, [])).2 + Matrix.vecMul y EEUL.SL29.B0.NNm) ≤
+        (EEULFast.SL29.lat_j.targets.getD i (0, [])).1 →
+      ∀ (τt : ℕ → ℝ),
+        (∀ j < EEULFast.SL29Num.nn,
+            |τt j - EEUL.SL29.sDec (EEULFast.SL29Num.taus_j.getD i "") j| ≤
+              EEUL.SL29.uR * |EEUL.SL29.sDec (EEULFast.SL29Num.taus_j.getD i "") j| + EEUL.SL29.ηR) →
+          ∀ (X : EEUL.SL29.Run),
+            EEUL.SL29.PathOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData))
+                (EEUL.SL29.rr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) (EEUL.SL29.ext56 fun i => ↑(y i)) X →
+              ∀ (W : EEUL.SL29.WtRun),
+                EEUL.SL29.WtOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) τt X
+                    W →
+                  ∀ k ≤ EEULFast.SL29Num.nn, X.ℓ k < ↑(EEULFast.SL29.lat_j.targets.getD i (0, [])).1 + 1 / 2
+'EEUL.SL29.L112_10_cvp_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29Num.num_C._native.native_decide.ax_1_1,
+ EEULFast.SL29Num.tau_j._native.native_decide.ax_1_1]
+EEUL.SL29.L112_11_cvp_path : ∀ i < EEULFast.SL29.lat_k.targets.length,
+  ∀ (y : Fin 56 → ℤ),
+    EEUL.qnorm EEUL.SL29.B0.Bm
+          (EEUL.SL29.toV 56 (EEULFast.SL29.lat_k.targets.getD i (0, [])).2 + Matrix.vecMul y EEUL.SL29.B0.NNm) ≤
+        (EEULFast.SL29.lat_k.targets.getD i (0, [])).1 →
+      ∀ (τt : ℕ → ℝ),
+        (∀ j < EEULFast.SL29Num.nn,
+            |τt j - EEUL.SL29.sDec (EEULFast.SL29Num.taus_k.getD i "") j| ≤
+              EEUL.SL29.uR * |EEUL.SL29.sDec (EEULFast.SL29Num.taus_k.getD i "") j| + EEUL.SL29.ηR) →
+          ∀ (X : EEUL.SL29.Run),
+            EEUL.SL29.PathOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData))
+                (EEUL.SL29.rr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) (EEUL.SL29.ext56 fun i => ↑(y i)) X →
+              ∀ (W : EEUL.SL29.WtRun),
+                EEUL.SL29.WtOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) τt X
+                    W →
+                  ∀ k ≤ EEULFast.SL29Num.nn, X.ℓ k < ↑(EEULFast.SL29.lat_k.targets.getD i (0, [])).1 + 1 / 2
+'EEUL.SL29.L112_11_cvp_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29Num.num_C._native.native_decide.ax_1_1,
+ EEULFast.SL29Num.tau_k._native.native_decide.ax_1_1]
+EEUL.SL29.L112_12_cvp_path : ∀ i < EEULFast.SL29.lat_n.targets.length,
+  ∀ (y : Fin 56 → ℤ),
+    EEUL.qnorm EEUL.SL29.B0.Bm
+          (EEUL.SL29.toV 56 (EEULFast.SL29.lat_n.targets.getD i (0, [])).2 + Matrix.vecMul y EEUL.SL29.B0.NNm) ≤
+        (EEULFast.SL29.lat_n.targets.getD i (0, [])).1 →
+      ∀ (τt : ℕ → ℝ),
+        (∀ j < EEULFast.SL29Num.nn,
+            |τt j - EEUL.SL29.sDec (EEULFast.SL29Num.taus_n.getD i "") j| ≤
+              EEUL.SL29.uR * |EEUL.SL29.sDec (EEULFast.SL29Num.taus_n.getD i "") j| + EEUL.SL29.ηR) →
+          ∀ (X : EEUL.SL29.Run),
+            EEUL.SL29.PathOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData))
+                (EEUL.SL29.rr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) (EEUL.SL29.ext56 fun i => ↑(y i)) X →
+              ∀ (W : EEUL.SL29.WtRun),
+                EEUL.SL29.WtOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) τt X
+                    W →
+                  ∀ k ≤ EEULFast.SL29Num.nn, X.ℓ k < ↑(EEULFast.SL29.lat_n.targets.getD i (0, [])).1 + 1 / 2
+'EEUL.SL29.L112_12_cvp_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29Num.num_C._native.native_decide.ax_1_1,
+ EEULFast.SL29Num.tau_n._native.native_decide.ax_1_1]
+EEUL.SL29.L112_13_cvp_path : ∀ i < EEULFast.SL29.lat_c.targets.length,
+  ∀ (y : Fin 56 → ℤ),
+    EEUL.qnorm EEUL.SL29.B0.Bm
+          (EEUL.SL29.toV 56 (EEULFast.SL29.lat_c.targets.getD i (0, [])).2 + Matrix.vecMul y EEUL.SL29.B0.NNm) ≤
+        (EEULFast.SL29.lat_c.targets.getD i (0, [])).1 →
+      ∀ (τt : ℕ → ℝ),
+        (∀ j < EEULFast.SL29Num.nn,
+            |τt j - EEUL.SL29.sDec (EEULFast.SL29Num.taus_c.getD i "") j| ≤
+              EEUL.SL29.uR * |EEUL.SL29.sDec (EEULFast.SL29Num.taus_c.getD i "") j| + EEUL.SL29.ηR) →
+          ∀ (X : EEUL.SL29.Run),
+            EEUL.SL29.PathOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData))
+                (EEUL.SL29.rr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) (EEUL.SL29.ext56 fun i => ↑(y i)) X →
+              ∀ (W : EEUL.SL29.WtRun),
+                EEUL.SL29.WtOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) τt X
+                    W →
+                  ∀ k ≤ EEULFast.SL29Num.nn, X.ℓ k < ↑(EEULFast.SL29.lat_c.targets.getD i (0, [])).1 + 1 / 2
+'EEUL.SL29.L112_13_cvp_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29Num.num_C._native.native_decide.ax_1_1,
+ EEULFast.SL29Num.tau_c._native.native_decide.ax_1_1]
+EEUL.SL29.L112_14_cvp_path : ∀ i < EEULFast.SL29.lat_e.targets.length,
+  ∀ (y : Fin 56 → ℤ),
+    EEUL.qnorm EEUL.SL29.B0.Bm
+          (EEUL.SL29.toV 56 (EEULFast.SL29.lat_e.targets.getD i (0, [])).2 + Matrix.vecMul y EEUL.SL29.B0.NNm) ≤
+        (EEULFast.SL29.lat_e.targets.getD i (0, [])).1 →
+      ∀ (τt : ℕ → ℝ),
+        (∀ j < EEULFast.SL29Num.nn,
+            |τt j - EEUL.SL29.sDec (EEULFast.SL29Num.taus_e.getD i "") j| ≤
+              EEUL.SL29.uR * |EEUL.SL29.sDec (EEULFast.SL29Num.taus_e.getD i "") j| + EEUL.SL29.ηR) →
+          ∀ (X : EEUL.SL29.Run),
+            EEUL.SL29.PathOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData))
+                (EEUL.SL29.rr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) (EEUL.SL29.ext56 fun i => ↑(y i)) X →
+              ∀ (W : EEUL.SL29.WtRun),
+                EEUL.SL29.WtOK EEULFast.SL29Num.nn (EEUL.SL29.μr (EEULFast.SL29Num.instN EEULFast.SL29Num.numData)) τt X
+                    W →
+                  ∀ k ≤ EEULFast.SL29Num.nn, X.ℓ k < ↑(EEULFast.SL29.lat_e.targets.getD i (0, [])).1 + 1 / 2
+'EEUL.SL29.L112_14_cvp_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EEULFast.SL29Num.num_C._native.native_decide.ax_1_1,
+ EEULFast.SL29Num.tau_e._native.native_decide.ax_1_1]

@@ -1,0 +1,18 @@
+The thirty projective hyperplanes cover the fixed lattice.
+Signed-center tag ranks 3 1 0 span under translation 4
+Verified both fourteen-bit parity signatures from the fixed Gram.
+Verified signed pair map 0 1 index 24389 quotient exponent 29; exact norm denominator 29
+Verified exact pair reversal on every basis row of H 0 1
+Signed-center tag ranks 3 1 0 span under translation 4
+Verified both fourteen-bit parity signatures from the fixed Gram.
+Verified signed pair map 0 2 index 24389 quotient exponent 29; exact norm denominator 29
+Verified exact pair reversal on every basis row of H 0 2
+Signed-center tag ranks 3 1 0 span under translation 4
+Verified both fourteen-bit parity signatures from the fixed Gram.
+Verified signed pair map 1 1 index 24389 quotient exponent 29; exact norm denominator 29
+Verified exact pair reversal on every basis row of H 1 1
+Signed-center tag ranks 3 1 0 span under translation 4
+Verified both fourteen-bit parity signatures from the fixed Gram.
+Verified signed pair map 1 2 index 24389 quotient exponent 29; exact norm denominator 29
+Verified exact pair reversal on every basis row of H 1 2
+Exact fixed-Gram triangle bridge complete.

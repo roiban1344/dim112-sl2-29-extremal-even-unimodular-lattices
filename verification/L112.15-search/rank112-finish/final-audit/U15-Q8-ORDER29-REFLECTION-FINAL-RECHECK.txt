@@ -1,0 +1,8 @@
+Sign 0 complete parity-six size 1064 complete parity-eight size 2258256 norm-six gluing SHA-256 eb1d675f920af22786a3f0c53adf7dfb6280f15d37cdd77a57adfed8b40dbeda exact orbit coverage SHA-256 a97cbef38f45a0e3a75e2439624bfa01a8c064e840e1b42e253c50b28878c1f7 norm-eight vectors SHA-256 a9291b3c089276fe2658c6f260a9ec7ea4a6e7d25e1bfd33f66e204a7f23ffd8
+Sign 1 complete parity-six size 812 complete parity-eight size 2252208 norm-six gluing SHA-256 1a7c6f72923fe0e75debe2cea54a40850135ce14ce2761ade2cb8e9d5ae0400e exact orbit coverage SHA-256 cdef0f12fcf84f5efb25d00de7dd78dfa3ef1a4e095d22e9f2eb74e91d3478a6 norm-eight vectors SHA-256 020d71f82d8a3f091412e049d9d010bae659fffe8e7aa809732b34fa774bc5d3
+Full-count verification record SHA-256 29dbff85b2ded3ff254cf2b4bc256be25011fe032576878babf987af2ca9acf6
+Original exact gluing record SHA-256 a0b17caf029ef3ba75ee38fe61c57b9713ea18a5de9eb6da32e995fc12d09044
+Every norm-eight vector with all even order-29 signed parities is excluded.
+Sign 0: 38 unrestricted parity-six fibers, 1302892112 nodes, SHA-256 180b8c3ab5d255fb3cd71c75657a8b88bd817189073fcf66a95971b4032e7bdd
+Sign 1: 29 unrestricted parity-six fibers, 1331054917 nodes, SHA-256 3aaf4642f32f3e1be7d4d8e82b7dd920b7649d02a293a327b684af568e1cdaf2
+All norm-eight vectors with a reflection-symmetric cyclic parity profile are excluded.

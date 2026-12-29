@@ -1,0 +1,30 @@
+Pending strict-side 0, strict-side 1, equal split 0 and 1: [3440, 0, 2210, 2233]
+Moving cyclic parity rank 14 index 16384
+1700/2208 complete; nodes 820640
+1720/2208 complete; nodes 4913422
+1740/2208 complete; nodes 9012195
+1760/2208 complete; nodes 13106119
+1780/2208 complete; nodes 17193433
+1800/2208 complete; nodes 21282873
+1820/2208 complete; nodes 25378403
+1840/2208 complete; nodes 29474135
+1860/2208 complete; nodes 33564989
+1880/2208 complete; nodes 37656577
+1900/2208 complete; nodes 41750075
+1920/2208 complete; nodes 45843787
+1940/2208 complete; nodes 49938728
+1960/2208 complete; nodes 54033994
+1980/2208 complete; nodes 58131804
+2000/2208 complete; nodes 62224506
+2020/2208 complete; nodes 66318572
+2040/2208 complete; nodes 70410534
+2060/2208 complete; nodes 74505578
+2080/2208 complete; nodes 78603703
+2100/2208 complete; nodes 82699064
+2120/2208 complete; nodes 86790226
+2140/2208 complete; nodes 90884140
+2160/2208 complete; nodes 94974870
+2180/2208 complete; nodes 99068424
+2200/2208 complete; nodes 103160424
+2208/2208 complete; nodes 104799356
+Requested equal-sign interval fully excluded.

@@ -1,0 +1,7 @@
+gso_sha256 20362a59045f54bc0070d44a9b987c79133e8f1b5d34cd48677b5541cbb6f50f
+input_sha256 817e705d63b9559c150e2c0b5116173639d23fa475d0c59b279a814a5e47e773
+prefix_sha256 3a17461b14050abb07b9fab06c2f346f54883c4c7e9f46b397c881c38a0aece9
+enum T 0/2 9958755814 nodes; 151008 prefixes, taking its own parity.
+enum T 1/2 9853249121 nodes; 151008 prefixes, taking its own parity.
+Total traversal nodes 19812004935
+Both fixed-input F1_L shards completed. No nonzero vector of norm at most four.

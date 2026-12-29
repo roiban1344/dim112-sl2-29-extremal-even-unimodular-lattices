@@ -1,0 +1,1 @@
+{"job": "enum T 2/4", "stage": "enumerate subtrees", "state": "finished", "done_prefix_index": 654262, "total_prefixes": 654262, "unit": "prefix index (all workers, this worker takes index = 2 mod 4)", "solutions": 2159091, "float_only": 0, "nodes": 1570988732723, "updated": "2026-10-23T01:58:45+0900", "elapsed_s": 35606}

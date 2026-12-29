@@ -1,0 +1,76 @@
+# L112.15: an even unimodular lattice in dimension 112 on which SL_2(29) acts Q-irreducibly ("candidate 18").
+# Minimum 10. See proof/ch6-minimum.typ and certificates/L112.15/.
+
+[catalogue]
+NAME = "L_112^(15)"
+DIMENSION = 112
+DET = 1
+GRAM = "gram.txt"
+DIVISORS = "1^112"
+MINIMAL_NORM = 10
+KISSING_NUMBER = 10888335360
+HERMITE_NUMBER = 10
+SUBGROUP_ORDER = 24360
+SUBGROUP_NAME = "SL_2(29)"
+SUBGROUP_GENERATORS = "generators.txt"
+REFERENCES = [
+  "An extremal even unimodular lattice in dimension 112 (paper, data and verification), https://github.com/roiban1344/112-dimensional-extremal-even-unimodular-lattice, release v2026-10-19.1 (the setting: SL_2(29) on rank 112; this lattice is the irreducible case).",
+  "Research notes (unpublished research files): an unpublished note (the 92 candidates), an unpublished note (sieving; sections 3-4 on candidate 18), an unpublished note (Z[phi]-structure, Hilbert theta series, sieve calibration).",
+  "J. H. Conway, N. J. A. Sloane, Sphere Packings, Lattices and Groups, 3rd ed., Springer 1999, chapter 8 section 2.1 (the icosians; the commutant of SL_2(29) here is the icosian quaternion algebra over Q(sqrt(5))).",
+]
+NOTES = """SL_2(29) acts on Q^112 as the Q-irreducible module U_112 (the Galois orbit of two 28-dimensional complex representations, Schur index 2), \
+in contrast to L_112^(1..14), where it acts as W_a^2 or W_b^2. The commutant End_{Q SL_2(29)}(Q^112) is the totally definite quaternion algebra over Q(sqrt(5)) \
+unramified at all finite places (the icosian algebra); its maximal order has class number 1, and the even unimodular SL_2(29)-invariant lattices in U_112 \
+are exactly 92 (G-isomorphism classes; the count rests on the mass formula and the theory of hereditary orders, computationally verified). \
+64 of them have a vector of norm 8 in a fixed sublattice: 60 in the 24-dimensional fixed sublattice of an element of order 5 of SL_2(29), \
+the 4 with orbit length 30 in the 56-dimensional fixed sublattice of an involution g u (g in SL_2(29), u a unit of the commutant); of the remaining 28 (14 lattices, paired by the outer automorphism \
+of SL_2(29)), 13 lattices have a vector of norm 8 found by lattice sieving (G6K) and verified in integers. This lattice (candidate 18, paired with candidate 41) \
+has minimum 10 by Theorem 6.7. It is not isometric to any of L_112^(1..14) (the SL_2(29) there is normal with \
+solvable quotient, so an isometry would make it act reducibly). \
+Z[phi]-structure: sqrt5.txt gives the integral matrix sigma = sqrt(5) (sigma^2 = 5, sigma G sigma^T = 5 G, commuting with SL_2(29)); phi = (1 + sigma)/2 is \
+integral, so L is a lattice over Z[phi] with a real sqrt(5) (compare tau^2 = -5 for L_112^(1), L_112^(2)). Fixed lattices of elements of order 3, 5, 7, 15 \
+have minimum 12, 10, 14, 12 (dimensions 32, 24, 16, 8), so any vector of norm <= 8 would lie in a free SL_2(29)-orbit of 24360 vectors. \
+C_Aut(SL_2(29)) = {+-1} and N_Aut(SL_2(29)) = SL_2(29); Aut(L) itself is not determined (whether SL_2(29) is normal in it is not known)."""
+
+[catalogue.PROPERTIES]
+even = true
+unimodular = true
+extremal = true
+
+[collection]
+id = "L112.15"
+minimal_vector = "norm10.txt"
+aliases = ["candidate 18 (research notes)", "candidate 41 (isometric partner under the outer automorphism of SL_2(29))", "L112o (provisional name in working notes, Oct 2026)"]
+# 2026-10-20: the 92 candidates constructed (u112cands); 2026-10-23: left as the only survivor of the fixed-sublattice enumeration and the sieving.
+discovered = "2026-10-23"
+
+[collection.status]
+minimal_norm = "Label: computer-assisted proof. Theorem 6.7 excludes norms 2, 4, 6 and 8. The original-basis witness has norm 10. See certificates/L112.15/REPLAY.md."
+extremal = "Computer-assisted proof. Minimum 10 attains the bound in dimension 112."
+automorphism_group = "Only the subgroup SL_2(29) (order 24360) is given. Its centralizer in Aut(L) is {+-1} and its normalizer is itself (computation: stabilizer of the unit orbit; outer automorphism maps candidate 18 to candidate 41, which is not G-isomorphic to it). Whether Aut(L) = SL_2(29) is not known. Not peer reviewed."
+isometry_class = "Not isometric to L_112^(1), ..., L_112^(14): written argument (proof/ch7-distinct.typ section 7.5; the SL_2(29) of each of the 14 is normal in Aut with solvable quotient, while here SL_2(29) acts irreducibly). Isometric to candidate 41 by the outer automorphism of SL_2(29) (u112outer); the integral isometry is in classification/ (isometries.tsv), checked by classification/check.py."
+module_structure = "Verified by computation: sigma = sqrt(5) is integral, sigma^2 = 5, sigma G sigma^T = 5 G, commutes with SL_2(29); phi = (1 + sigma)/2 integral (checked in integers by check/ and in Sage). Registry C-112-sl29-u112-18-structure."
+
+[collection.provenance]
+gram = "computed by unpublished programs of the authors"
+research_gram = "research-gram.txt = cand-18.sobj['gram'] (the basis L of candidate 18); isometry-research-basis.txt = T^-1 for the BKZ-20 transformation T (gram.txt = T G_research T^T), reproduced 2026-10-25 by rerunning the deterministic reduction of an unpublished script and checked: M G M^T = G_research, det M = -1, and generators.txt = T g T^-1 for the generators g of cand-18."
+generators = "computed by unpublished programs of the authors"
+sqrt5 = "the non-scalar part of the center of the commutant runs/2026-10-19-psl2-37/commutant-U112.sobj['basis'], normalized to square 5 (recipe of an unpublished script u112outer), moved to the basis of gram.txt as for the generators; exported 2026-10-24 with Sage."
+b0_gram = "b0-gram.txt: the form b0 of Chapter 6 (commutant-U112.sobj['G0']) moved to the basis of gram.txt by cand-18.sobj['L'] and the BKZ transformation T; gram.txt = S G0 with S = 1/348 - sqrt5/1740 (check/dual_form.py)."
+sieve = "runs/2026-10-23-u112-sieve/: progress-18.json, progress-18-run1.json, progress-41.json, job-18long.log, job-18run2.log (G6K, an unpublished script); calibration runs/2026-10-24-hilbert-theta/calib-*.json, fixed.json (an unpublished script, 2026-10-24-u112-fixed.py)."
+registry = "unpublished registry/claims.toml: C-112-sl29-u112-92, C-112-sl29-u112-13-out, C-112-sl29-u112-18-open, C-112-sl29-u112-18-structure, C-112-sl29-u112-18-not-known, C-112-u112-fixed-lattices, C-112-u112-18-sieve-sensitivity."
+
+[[collection.isometries]]
+# M with M G_from M^T = G_to (checked by check/check.py)
+file = "isometry-research-basis.txt"
+from = "gram.txt"
+to = "research-gram.txt"
+
+[collection.sha256]
+"gram.txt" = "26711d15aa3a0a96b44555f34fc80b3f4aeb70a84822f48a6cee8e91e37f6568"
+"generators.txt" = "99a89691f9b4fb7d100a9dd2b23fc13ed0a843cdc32a6a0d51c9d02f1badde33"
+"research-gram.txt" = "0f252fcdda83c2ad03ced97e8783b1f220d5a4eba12dff29f520e9282c2d7443"
+"isometry-research-basis.txt" = "f9dbfb55245ad95ea2b0bbdc3ee359e10b9e860940eb45b59c2043ad4e1516eb"
+"b0-gram.txt" = "9095f7a3dc5f1687a556adebb55efe86f4ec24ea87161e45c2c7f7b0ab5702b6"
+"sqrt5.txt" = "141bbf3e9fb839b2a622cc08cadc49458f83720113808e115ac81aeb027b1b14"
+"norm10.txt" = "5b421b843184618e8f01fdc52d2f0d8bba06be95834f874f96213a797dacfc2d"

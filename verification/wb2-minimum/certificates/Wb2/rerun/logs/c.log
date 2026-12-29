@@ -1,0 +1,39 @@
+GSO read from file: Wb2/inputs/gso-cvp.txt (file sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, canonical sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, max |G - M diag(r) M^T| = 2.47e-14, equal to the GSO computed from G: yes)
+GSO read from file: Wb2/inputs/gso-cvp.txt (file sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, canonical sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, max |G - M diag(r) M^T| = 2.47e-14, equal to the GSO computed from G: yes)
+GSO read from file: Wb2/inputs/gso-cvp.txt (file sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, canonical sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, max |G - M diag(r) M^T| = 2.47e-14, equal to the GSO computed from G: yes)
+GSO read from file: Wb2/inputs/gso-cvp.txt (file sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, canonical sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, max |G - M diag(r) M^T| = 2.47e-14, equal to the GSO computed from G: yes)
+C: enum-v2 2026-10-25 n=56 targets 1036 (sha256 bf96e0aff83e30c15655343a842c32030a4ec95e7701b528c39eabb9629b22fb) input sha256 54b8fb46788a62f10a0f1e5b39f7e30ed0f62d184447afb7547e137b93cc17ba, already done 0
+C: enum-v2 2026-10-25 n=56 targets 1036 (sha256 769ecad0095ecc3cb40cbd582e9f0464a8236c76081251903aa901812ca73436) input sha256 54b8fb46788a62f10a0f1e5b39f7e30ed0f62d184447afb7547e137b93cc17ba, already done 0
+C: enum-v2 2026-10-25 n=56 targets 1036 (sha256 6261674c35de277fa3a3ad0797b68916612a34a3a78b0242173f03858bd5ce92) input sha256 54b8fb46788a62f10a0f1e5b39f7e30ed0f62d184447afb7547e137b93cc17ba, already done 0
+C: enum-v2 2026-10-25 n=56 targets 1036 (sha256 c5be2cfaa252904105d85e066817fcab3d5f34c0dc6ec6727a5182afb4d1c2a7) input sha256 54b8fb46788a62f10a0f1e5b39f7e30ed0f62d184447afb7547e137b93cc17ba, already done 0
+C: finished: 1036 of 1036 targets, no hit
+GSO read from file: Wb2/inputs/gso-cvp.txt (file sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, canonical sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, max |G - M diag(r) M^T| = 2.47e-14, equal to the GSO computed from G: yes)
+C: enum-v2 2026-10-25 n=56 targets 1035 (sha256 a031be46c520ed42d2364df09437fda1e875ebc13711c8a69ca2953b0192ca6e) input sha256 54b8fb46788a62f10a0f1e5b39f7e30ed0f62d184447afb7547e137b93cc17ba, already done 0
+C: finished: 1036 of 1036 targets, no hit
+GSO read from file: Wb2/inputs/gso-cvp.txt (file sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, canonical sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, max |G - M diag(r) M^T| = 2.47e-14, equal to the GSO computed from G: yes)
+C: enum-v2 2026-10-25 n=56 targets 1036 (sha256 18e2e2261321ed0345bb0823c2cfbea1d7fe90207207a5435a1d6a815d0785ef) input sha256 54b8fb46788a62f10a0f1e5b39f7e30ed0f62d184447afb7547e137b93cc17ba, already done 0
+C: finished: 1036 of 1036 targets, no hit
+GSO read from file: Wb2/inputs/gso-cvp.txt (file sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, canonical sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, max |G - M diag(r) M^T| = 2.47e-14, equal to the GSO computed from G: yes)
+C: enum-v2 2026-10-25 n=56 targets 1035 (sha256 1b9f30041b84dbc35f89578ef332d03c46b80cbae926d2b40f929c40abab4cee) input sha256 54b8fb46788a62f10a0f1e5b39f7e30ed0f62d184447afb7547e137b93cc17ba, already done 0
+C: finished: 1036 of 1036 targets, no hit
+GSO read from file: Wb2/inputs/gso-cvp.txt (file sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, canonical sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, max |G - M diag(r) M^T| = 2.47e-14, equal to the GSO computed from G: yes)
+C: enum-v2 2026-10-25 n=56 targets 1035 (sha256 5b925b56dcd5345be0fe0325559f679752e0c79b04c1e8a61cfc1c98e855a578) input sha256 54b8fb46788a62f10a0f1e5b39f7e30ed0f62d184447afb7547e137b93cc17ba, already done 0
+C: finished: 1035 of 1035 targets, no hit
+GSO read from file: Wb2/inputs/gso-cvp.txt (file sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, canonical sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, max |G - M diag(r) M^T| = 2.47e-14, equal to the GSO computed from G: yes)
+C: enum-v2 2026-10-25 n=56 targets 1035 (sha256 9ec4207b146d059785478775f35bb223e6007ddcd1b621b5fa3af0f5ba719888) input sha256 54b8fb46788a62f10a0f1e5b39f7e30ed0f62d184447afb7547e137b93cc17ba, already done 0
+C: finished: 1036 of 1036 targets, no hit
+GSO read from file: Wb2/inputs/gso-cvp.txt (file sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, canonical sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, max |G - M diag(r) M^T| = 2.47e-14, equal to the GSO computed from G: yes)
+C: enum-v2 2026-10-25 n=56 targets 1034 (sha256 4bfb8e2f4388b2424c86148f15bf1c05021fbd8053d7f4a7b0064c198f6a9116) input sha256 54b8fb46788a62f10a0f1e5b39f7e30ed0f62d184447afb7547e137b93cc17ba, already done 0
+C: finished: 1035 of 1035 targets, no hit
+GSO read from file: Wb2/inputs/gso-cvp.txt (file sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, canonical sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, max |G - M diag(r) M^T| = 2.47e-14, equal to the GSO computed from G: yes)
+C: enum-v2 2026-10-25 n=56 targets 1036 (sha256 cadcd37ec702103c2edae5701f459600562a9b63f8575db43f845ba69278ba26) input sha256 54b8fb46788a62f10a0f1e5b39f7e30ed0f62d184447afb7547e137b93cc17ba, already done 0
+C: finished: 1035 of 1035 targets, no hit
+GSO read from file: Wb2/inputs/gso-cvp.txt (file sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, canonical sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, max |G - M diag(r) M^T| = 2.47e-14, equal to the GSO computed from G: yes)
+C: enum-v2 2026-10-25 n=56 targets 1036 (sha256 e3b7df3a838edf56b9334da42ccb08e531094932385ebabebe42adc14fc42013) input sha256 54b8fb46788a62f10a0f1e5b39f7e30ed0f62d184447afb7547e137b93cc17ba, already done 0
+C: finished: 1035 of 1035 targets, no hit
+GSO read from file: Wb2/inputs/gso-cvp.txt (file sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, canonical sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, max |G - M diag(r) M^T| = 2.47e-14, equal to the GSO computed from G: yes)
+C: enum-v2 2026-10-25 n=56 targets 1035 (sha256 3664e3b2af4793e9f87275a1368627a5d42a86876e95a7f0f126050ec8d0fbfe) input sha256 54b8fb46788a62f10a0f1e5b39f7e30ed0f62d184447afb7547e137b93cc17ba, already done 0
+C: finished: 1034 of 1034 targets, no hit
+C: finished: 1036 of 1036 targets, no hit
+C: finished: 1036 of 1036 targets, no hit
+C: finished: 496 of 1035 targets, stopped at a hit

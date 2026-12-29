@@ -1,0 +1,8 @@
+base-S.txt ff903898ac424debcda3144ee88493ea082432831cace0653650817df7fbaac4
+base-order.txt 50652144c810b91c59eb76e619c10e87a37320c0df05b4249c2f57bf509598e9
+base-gram.txt 6fc72767a744ced97658740754cb600c02101769930191cad3b367c3151f6a96
+generators: 2  order basis: 4
+|S| = 24360  faithful on orbit: True  -1 in S: true  iso SL(2,29): true
+dim commutant over Q: 4
+base-order spans the commutant: True
+base-order commutes with S: True

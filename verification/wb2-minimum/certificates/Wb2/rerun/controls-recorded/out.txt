@@ -1,0 +1,13 @@
+rows of Um of b-norm 98: [0, 1, 2, 3, 4, 5, 8, 9, 10, 11, 15, 16, 20, 22, 25, 46]
+N control lattice M' + Z x (x = row 0 of Um, b(x) = 98): basis = rows of NN except 0, plus v NN; max |G''| = 5518
+PASS N-control R=232: 'N: R=232 hit=182 nodes=68468637073 secs=2384' (2384 s wall; expected hit)  [2385 s]
+PASS N-control R=98: 'N: R=98 hit=98 nodes=659763183 secs=18' (18 s wall; expected hit)  [2403 s]
+PASS N-control R=97: 'N: R=97 hit=-1 nodes=1133370246 secs=34' (34 s wall; expected no hit expected if min B0 = 98)  [2437 s]
+     coset of x = x_0 - x_46, b(x) = 232: radius 116 -> no hit (145775097 nodes, 4 s), so its minimum is > 116
+PASS C-control-232 radius 232: '0-46 232 232 172' (0 s): hit 232 in (116, 232], (recorded binary: no completion mark to check)  [2442 s]
+     same coset at radius 231: '0-46 231 174 3880211212' (133 s)  (a shorter vector exists; the search at 232 stops at the first hit, not the closest)
+     coset of x = x_1 - x_4, b(x) = 232: radius 116 -> no hit (145778901 nodes, 7 s), so its minimum is > 116
+PASS C-control-232 radius 232: '1-4 232 232 56' (0 s): hit 232 in (116, 232], (recorded binary: no completion mark to check)  [2582 s]
+     same coset at radius 231: '1-4 231 174 3171462840' (145 s)  (a shorter vector exists; the search at 232 stops at the first hit, not the closest)
+PASS C-control-count 2 case (i)-style controls at radius 232 completed  [2726 s]
+ALL PASS

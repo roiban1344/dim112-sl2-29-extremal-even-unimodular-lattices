@@ -1,0 +1,32 @@
+name = "EEUL"
+version = "0.1.0"
+defaultTargets = ["EEUL"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.34.1"
+
+# The kernel-checked development (Mathlib) and the theorems that combine it with the native checks.
+[[lean_lib]]
+name = "EEUL"
+
+# The checkers that `native_decide` runs as machine code. They import neither Mathlib nor EEUL.
+# precompileModules compiles them to a shared library, so native_decide runs compiled code, not the interpreter.
+[[lean_lib]]
+name = "EEULFast"
+roots = ["EEULFast"]
+globs = ["EEULFast", "EEULFast.+"]
+precompileModules = true
+
+# The data of the checkers (large list constants only). Optimizing does not make them faster and makes
+# the C compilation slow, hence -O0.
+[[lean_lib]]
+name = "EEULFastData"
+roots = ["EEULFastData"]
+globs = ["EEULFastData", "EEULFastData.+"]
+precompileModules = true
+moreLeancArgs = ["-O0"]

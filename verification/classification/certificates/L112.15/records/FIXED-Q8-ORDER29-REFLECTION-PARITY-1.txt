@@ -1,0 +1,32 @@
+Verified marked and reflection kernels coincide 1 rank 14 public Gram SHA-256 6134f03899ac7c1395663e450214384e76848fba9ab433a0038c9a30685b84a2
+Complete signed parity-six orbits 1 29 inventory SHA-256 e83caccc95d139f05db1ce529bcee54908795ab576fdbeab8b3ebff58258adc7
+Excluded parity-six orbit 2250507847987532 completed 1 of 29 nodes 45898913
+Excluded parity-six orbit 13268517968681814 completed 2 of 29 nodes 91797532
+Excluded parity-six orbit 6462035296361533 completed 3 of 29 nodes 137693371
+Excluded parity-six orbit 2014120556258058 completed 4 of 29 nodes 183586954
+Excluded parity-six orbit 753030504722488 completed 5 of 29 nodes 229485271
+Excluded parity-six orbit 1964092604679559 completed 6 of 29 nodes 275377296
+Excluded parity-six orbit 2428624301183936 completed 7 of 29 nodes 321275325
+Excluded parity-six orbit 105635652704850 completed 8 of 29 nodes 367177628
+Excluded parity-six orbit 10336211340146332 completed 9 of 29 nodes 413084315
+Excluded parity-six orbit 1738174983994742 completed 10 of 29 nodes 458978646
+Excluded parity-six orbit 1459639195837418 completed 11 of 29 nodes 504889375
+Excluded parity-six orbit 816357637967249 completed 12 of 29 nodes 550795230
+Excluded parity-six orbit 11086540495631024 completed 13 of 29 nodes 596698901
+Excluded parity-six orbit 6658590965418686 completed 14 of 29 nodes 642589888
+Excluded parity-six orbit 1582652916994913 completed 15 of 29 nodes 688490231
+Excluded parity-six orbit 890514430603731 completed 16 of 29 nodes 734390768
+Excluded parity-six orbit 6858380113997548 completed 17 of 29 nodes 780287401
+Excluded parity-six orbit 3488204684623716 completed 18 of 29 nodes 826186804
+Excluded parity-six orbit 3738996672960270 completed 19 of 29 nodes 872085589
+Excluded parity-six orbit 3207492050121084 completed 20 of 29 nodes 917994974
+Excluded parity-six orbit 2779437101877696 completed 21 of 29 nodes 963885513
+Excluded parity-six orbit 2373664795379812 completed 22 of 29 nodes 1009778350
+Excluded parity-six orbit 2433719837380694 completed 23 of 29 nodes 1055671383
+Excluded parity-six orbit 1822722750327318 completed 24 of 29 nodes 1101571182
+Excluded parity-six orbit 1492263563397259 completed 25 of 29 nodes 1147463443
+Excluded parity-six orbit 1142930170384778 completed 26 of 29 nodes 1193355474
+Excluded parity-six orbit 7276355911374745 completed 27 of 29 nodes 1239264781
+Excluded parity-six orbit 9073122905643971 completed 28 of 29 nodes 1285158130
+Excluded parity-six orbit 297062407283965 completed 29 of 29 nodes 1331054917
+All parity-six sources were excluded with unrestricted binary and order-29 gluing.

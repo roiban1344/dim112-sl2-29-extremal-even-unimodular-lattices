@@ -1,0 +1,32 @@
+{
+ "command": [
+  "Wb2/enum-v2/enum",
+  "T",
+  "Wb2/inputs/T116.in",
+  "T116/T116-1of4.bin",
+  "T116/T116-progress-1of4.json",
+  "T116/T116-1of4.ckpt",
+  "116",
+  "8",
+  "1",
+  "4",
+  "0"
+ ],
+ "env": {
+  "EEUL_GSO": "Wb2/inputs/gso-T116.txt"
+ },
+ "inputs": {
+  "Wb2/enum-v2/enum": "1d2c6fef69c112658a94eec1493bc1aca03ace9ee0dae7dfbacf06ccd5e14cef",
+  "Wb2/inputs/T116.in": "b775b4f9a2cabb0eea942023486b29bd869422f2048ae51f765840c1651dbddc",
+  "Wb2/inputs/gso-T116.txt": "5f1210f2a7676b8b946099fb2a6481db8c01f324c1b11e460e72ac09661eb479"
+ },
+ "machine": "x86_64",
+ "kernel": "6.6.87.2-microsoft-standard-WSL2",
+ "state": "finished",
+ "started": "2026-11-02T00:49:31+09:00",
+ "updated": "2026-11-02T10:50:16+09:00",
+ "elapsed_s": 36044,
+ "exit_status": 0,
+ "cpu_s": 32895,
+ "max_rss_kb": 84324
+}

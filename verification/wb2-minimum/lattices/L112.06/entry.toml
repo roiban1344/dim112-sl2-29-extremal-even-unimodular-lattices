@@ -1,0 +1,23 @@
+schema_version = 2
+id = "L112.06"
+dimension = 112
+gram = "gram.txt"
+generators = "generators.txt"
+witness_norm10 = "norm10.txt"
+gram_sha256 = "4827ca5826a102e93689a69b6c29285d49904288c817cb7af085f5cd888dacda"
+
+[group]
+generated_order = 48720
+
+[extremality]
+method = "computed"
+package = "included"
+review = "internal-ai"
+
+[properties]
+positive_definite = true
+even = true
+determinant = 1
+
+[claims]
+minimal_norm = 10

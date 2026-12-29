@@ -1,0 +1,4 @@
+Fixed shadow contribution p is even and at least 2.
+Complete moving projection p<=8: {6: 128, 8: 39532} nodes 309891719
+Complete fixed shadow p range: [(2, 512), (4, 61440), (6, 1054720)] nodes 1861080
+Complete norm-four shadow through moving p=8, side 1: 196 vectors.

@@ -1,0 +1,5 @@
+part	prefixes	records	nodes	output	original_checkpoint	rerun_checkpoint	rerun_progress
+0	654262	2617223	1662695865017	assets/runs/T116/T116-0of4.bin	recorded/T116/T116-0of4.ckpt	rerun/T116/T116-0of4.ckpt	rerun/T116/T116-progress-0of4.json
+1	654262	2347980	1591758010905	assets/runs/T116/T116-1of4.bin	recorded/T116/T116-1of4.ckpt	rerun/T116/T116-1of4.ckpt	rerun/T116/T116-progress-1of4.json
+2	654262	2159091	1570988732723	assets/runs/T116/T116-2of4.bin	recorded/T116/T116-2of4.ckpt	rerun/T116/T116-2of4.ckpt	rerun/T116/T116-progress-2of4.json
+3	654262	2169046	1578071352302	assets/runs/T116/T116-3of4.bin	recorded/T116/T116-3of4.ckpt	rerun/T116/T116-3of4.ckpt	rerun/T116/T116-progress-3of4.json

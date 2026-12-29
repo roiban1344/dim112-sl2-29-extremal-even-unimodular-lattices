@@ -1,0 +1,8 @@
+Fixed rank112 exact computation toolchain.
+Python 3.12.15
+cc (Debian 14.2.0-19) 14.2.0
+Linux 6.18.64 x86_64 GNU/Linux
+SageMath 10.9
+numpy 2.5.4
+scipy 1.18.1
+fpylll 0.6.4

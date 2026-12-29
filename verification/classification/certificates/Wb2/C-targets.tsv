@@ -1,0 +1,13 @@
+lattice	targets	min_radius	max_radius	input	original_output	rerun_output	rerun_progress
+L112.03	1036	118	134	assets/runs/cvp/L112.03.tg	recorded/cvp/L112.03.out	rerun/C/cvp-c-L112.03.out	rerun/C/cvp-c-L112.03.json
+L112.04	1036	118	134	assets/runs/cvp/L112.04.tg	recorded/cvp/L112.04.out	rerun/C/cvp-c-L112.04.out	rerun/C/cvp-c-L112.04.json
+L112.05	1036	118	134	assets/runs/cvp/L112.05.tg	recorded/cvp/L112.05.out	rerun/C/cvp-c-L112.05.out	rerun/C/cvp-c-L112.05.json
+L112.06	1036	118	134	assets/runs/cvp/L112.06.tg	recorded/cvp/L112.06.out	rerun/C/cvp-c-L112.06.out	rerun/C/cvp-c-L112.06.json
+L112.07	1035	118	134	assets/runs/cvp/L112.07.tg	recorded/cvp/L112.07.out	rerun/C/cvp-c-L112.07.out	rerun/C/cvp-c-L112.07.json
+L112.08	1036	118	134	assets/runs/cvp/L112.08.tg	recorded/cvp/L112.08.out	rerun/C/cvp-c-L112.08.out	rerun/C/cvp-c-L112.08.json
+L112.09	1035	118	134	assets/runs/cvp/L112.09.tg	recorded/cvp/L112.09.out	rerun/C/cvp-c-L112.09.out	rerun/C/cvp-c-L112.09.json
+L112.10	1035	118	134	assets/runs/cvp/L112.10.tg	recorded/cvp/L112.10.out	rerun/C/cvp-c-L112.10.out	rerun/C/cvp-c-L112.10.json
+L112.11	1035	118	134	assets/runs/cvp/L112.11.tg	recorded/cvp/L112.11.out	rerun/C/cvp-c-L112.11.out	rerun/C/cvp-c-L112.11.json
+L112.12	1034	118	134	assets/runs/cvp/L112.12.tg	recorded/cvp/L112.12.out	rerun/C/cvp-c-L112.12.out	rerun/C/cvp-c-L112.12.json
+L112.13	1036	118	134	assets/runs/cvp/L112.13.tg	recorded/cvp/L112.13.out	rerun/C/cvp-c-L112.13.out	rerun/C/cvp-c-L112.13.json
+L112.14	1036	118	134	assets/runs/cvp/L112.14.tg	recorded/cvp/L112.14.out	rerun/C/cvp-c-L112.14.out	rerun/C/cvp-c-L112.14.json

@@ -1,0 +1,29 @@
+Fixed projection orbits: 18416
+Sign 1, moving cosets: 13568
+20/512 no match; source 100, target 0, nodes 4191110, elapsed 1.20s
+40/512 no match; source 200, target 0, nodes 4663380, elapsed 1.95s
+60/512 no match; source 318, target 0, nodes 21856915, elapsed 4.65s
+80/512 no match; source 414, target 0, nodes 90294157, elapsed 12.40s
+100/512 no match; source 524, target 0, nodes 153477402, elapsed 19.62s
+120/512 no match; source 637, target 0, nodes 239040997, elapsed 28.66s
+140/512 no match; source 761, target 0, nodes 311895432, elapsed 36.43s
+160/512 no match; source 872, target 0, nodes 393484738, elapsed 45.51s
+180/512 no match; source 1054, target 0, nodes 434696307, elapsed 50.95s
+200/512 no match; source 1234, target 0, nodes 468288526, elapsed 55.80s
+220/512 no match; source 1261, target 0, nodes 501012630, elapsed 59.73s
+240/512 no match; source 1414, target 0, nodes 594224465, elapsed 70.56s
+260/512 no match; source 1527, target 0, nodes 657462420, elapsed 78.33s
+280/512 no match; source 1633, target 0, nodes 718714550, elapsed 85.88s
+300/512 no match; source 1715, target 0, nodes 772395344, elapsed 92.27s
+320/512 no match; source 1776, target 0, nodes 818347201, elapsed 97.73s
+340/512 no match; source 1897, target 0, nodes 890853299, elapsed 113.84s
+360/512 no match; source 1973, target 0, nodes 957685343, elapsed 130.31s
+380/512 no match; source 2102, target 0, nodes 1037960605, elapsed 140.36s
+400/512 no match; source 2174, target 0, nodes 1091524428, elapsed 145.10s
+420/512 no match; source 2327, target 0, nodes 1177265966, elapsed 154.20s
+440/512 no match; source 2379, target 0, nodes 1227183402, elapsed 159.02s
+460/512 no match; source 2521, target 0, nodes 1310773567, elapsed 166.65s
+480/512 no match; source 2699, target 0, nodes 1374278153, elapsed 172.93s
+500/512 no match; source 2800, target 0, nodes 1456170591, elapsed 180.26s
+512/512 no match; source 2867, target 0, nodes 1502669060, elapsed 184.05s
+Requested fixed projection interval fully excluded.

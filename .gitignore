@@ -1,0 +1,6 @@
+__pycache__/
+verification/wb2-minimum/certificates/Wb2/assets/
+verification/wb2-minimum/out/
+verification/classification/certificates/L112.02/verification/*.so
+verification/classification/certificates/L112.02/verification/enum_interval
+verification/L112.15-search/rank112-finish/extremality-audit/build-orbit/enum_interval-*

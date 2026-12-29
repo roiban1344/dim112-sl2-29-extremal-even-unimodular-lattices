@@ -1,0 +1,29 @@
+Fixed projection orbits: 18416
+Sign 1, moving cosets: 13568
+17428/17920 no match; source 96, target 0, nodes 63153389, elapsed 20.76s
+17448/17920 no match; source 187, target 0, nodes 115239267, elapsed 38.03s
+17468/17920 no match; source 335, target 0, nodes 200904898, elapsed 66.29s
+17488/17920 no match; source 408, target 0, nodes 265551588, elapsed 84.82s
+17508/17920 no match; source 478, target 0, nodes 330146598, elapsed 106.63s
+17528/17920 no match; source 556, target 0, nodes 394792447, elapsed 129.63s
+17548/17920 no match; source 641, target 0, nodes 445035274, elapsed 147.74s
+17568/17920 no match; source 751, target 0, nodes 508400252, elapsed 168.30s
+17588/17920 no match; source 850, target 0, nodes 580752292, elapsed 191.75s
+17608/17920 no match; source 956, target 0, nodes 651410027, elapsed 220.63s
+17628/17920 no match; source 1027, target 0, nodes 704920442, elapsed 239.22s
+17648/17920 no match; source 1148, target 0, nodes 775740603, elapsed 267.12s
+17668/17920 no match; source 1244, target 0, nodes 847941026, elapsed 293.71s
+17688/17920 no match; source 1408, target 0, nodes 885217108, elapsed 307.93s
+17708/17920 no match; source 1547, target 0, nodes 969137156, elapsed 344.54s
+17728/17920 no match; source 1663, target 0, nodes 1034293625, elapsed 372.56s
+17748/17920 no match; source 1731, target 0, nodes 1093241363, elapsed 397.20s
+17768/17920 no match; source 1849, target 0, nodes 1178790557, elapsed 428.51s
+17788/17920 no match; source 1960, target 0, nodes 1246019788, elapsed 452.54s
+17808/17920 no match; source 2123, target 0, nodes 1339246717, elapsed 479.76s
+17828/17920 no match; source 2232, target 0, nodes 1420886407, elapsed 495.47s
+17848/17920 no match; source 2294, target 0, nodes 1457690651, elapsed 510.95s
+17868/17920 no match; source 2375, target 0, nodes 1520693043, elapsed 532.22s
+17888/17920 no match; source 2417, target 0, nodes 1557600687, elapsed 543.44s
+17908/17920 no match; source 2637, target 0, nodes 1596950977, elapsed 560.05s
+17920/17920 no match; source 2754, target 0, nodes 1624760091, elapsed 567.96s
+Requested fixed projection interval fully excluded.

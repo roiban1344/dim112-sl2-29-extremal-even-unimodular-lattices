@@ -1,0 +1,25 @@
+[    3.6 s] parcours du groupe entier sur L56 ...
+[   72.8 s] [ok]   |<g1, g2>| = 24360 sur L56
+[   72.8 s] [ok]   generateurs isometries de L56
+[   85.6 s] [ok]   image modulo 2 d'ordre 12180 sur L56/2L56
+[   85.6 s] parcours du groupe entier sur L ...
+[  158.4 s] [ok]   |<h1, h2>| = 24360 sur L
+[  158.4 s] [ok]   generateurs isometries de L
+[  167.9 s] [ok]   image modulo 2 d'ordre 12180 sur L/2L
+[  167.9 s] [ok]   f equivariante modulo 2 (generateurs)
+[  281.9 s] [ok]   L56 : 1527984 paires de norme 8
+[  293.9 s] Reused exact L56 canonical classes from byte-identical group and class files.
+[  298.1 s] [ok]   L56 : 1517130 orbites distinctes
+[  298.4 s] [ok]   L56 : toutes regulieres (12180 classes, 24360 vecteurs)
+[  298.4 s] [ok]   L56 : somme des tailles = |L_8|
+[  390.9 s] [ok]   L : 1528956 paires de norme 8
+[ 1035.2 s] [ok]   L : 1517130 orbites distinctes
+[ 1035.3 s] [ok]   L : toutes regulieres
+[ 1035.3 s] [ok]   L : somme des tailles = |L_8|
+[ 1672.2 s] type (8,8) : paires x de L(8) dont la classe x f contient un vecteur de norme 8 de L56 : 0
+[ 2602.6 s] [ok]   phi_L_vers_L56 : 7795200 vecteurs minimaux au signe pres, distincts (hachage), 2 x = |L_6|
+[ 2844.9 s] [ok]   phi_L_vers_L56 : tous de norme 6
+[ 2844.9 s] [ok]   phi_L_vers_L56 : normes des certificats dans {14, 18}
+[ 2844.9 s] [ok]   phi_L_vers_L56 : chaque certificat est dans la classe de son representant
+[ 2980.8 s] [ok]   phi_L_vers_L56 : max |<w0, u>| <= 6 sur tous les vecteurs minimaux
+[ 3874.1 s] [ok]   psi_L56_vers_L : 7795200 vecteurs minimaux au signe pres, distincts (hachage), 2 x = |L_6|

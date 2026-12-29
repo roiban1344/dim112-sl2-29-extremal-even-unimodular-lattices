@@ -1,0 +1,7 @@
+Checked every exact orbit of the candidate inventory order29-parity-eight-sums-0-c63b277a4a70d8d5.npz total norm eight 2258256 SHA-256 a9291b3c089276fe2658c6f260a9ec7ea4a6e7d25e1bfd33f66e204a7f23ffd8
+Checked parity count from signed six inventory 0 1064 full signed coverage 7801472 of 7802368 SHA-256 c63b277a4a70d8d5a435d8a4e77e94b377e84a7fa5c950d18247ebfe3fdd6a94
+Norm-eight count interval from the exact theta formula 0 2258256 2279760
+Checked every exact orbit of the candidate inventory order29-parity-eight-side1-fixed-snapshot.npz total norm eight 2252208 SHA-256 020d71f82d8a3f091412e049d9d010bae659fffe8e7aa809732b34fa774bc5d3
+Checked parity count from signed six inventory 1 812 full signed coverage 7826616 of 7827456 SHA-256 68240c6de14341b6cec400b5bd69bf2e03cc4b5968ae92e88625bc874eefa9f0
+Norm-eight count interval from the exact theta formula 1 2252208 2272368
+No match between the checked candidate inventories.

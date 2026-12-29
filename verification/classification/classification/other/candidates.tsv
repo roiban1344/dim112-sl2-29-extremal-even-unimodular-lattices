@@ -1,0 +1,8 @@
+# R_28^4 (2 classes, Prop. 2.8(1)), P_56^2 (2 classes, Prop. 2.8(2)), W_b+R_28^2 (the lattice U_r of Prop. 2.10, 2 representatives).
+id	index	type	disposition	target	gram	witness	isometry	isometry_from	isometry_to	note
+other:R28x4-orbit0	R28x4-orbit0	R_28^4	excluded		R28x4-orbit0.txt.gz	witnesses.tsv				norm 4; research r28-witness-0.sobj
+other:R28x4-orbit1	R28x4-orbit1	R_28^4	excluded		R28x4-orbit1.txt.gz	witnesses.tsv				norm 8; research r28-witness-1.sobj
+other:P56x2-cand0	P56x2-cand0	P_56^2	excluded		P56x2-cand0.txt.gz	witnesses.tsv				norm 8; research p56-results.sobj (hit (12, 7, 48, 8))
+other:P56x2-cand1	P56x2-cand1	P_56^2	excluded		P56x2-cand1.txt.gz	witnesses.tsv				norm 8; research p56-results.sobj (hit (2, 1, 24, 8))
+other:WbR28x2-Ur-t12	WbR28x2-Ur-t12	W_b+R_28^2	excluded		WbR28x2-Ur-t12.txt.gz	witnesses.tsv				not a candidate L itself: by Prop. 2.10 every non-split L of this type contains sqrt(2) U_r, U_r this rank-56 lattice (two representatives of one class); a vector of norm 4 in U_r has norm 8 in L
+other:WbR28x2-Ur-t17	WbR28x2-Ur-t17	W_b+R_28^2	excluded		WbR28x2-Ur-t17.txt.gz	witnesses.tsv				not a candidate L itself: by Prop. 2.10 every non-split L of this type contains sqrt(2) U_r, U_r this rank-56 lattice (two representatives of one class); a vector of norm 4 in U_r has norm 8 in L

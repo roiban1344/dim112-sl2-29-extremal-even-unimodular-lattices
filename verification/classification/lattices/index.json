@@ -1,0 +1,305 @@
+[
+ {
+  "id": "L112.01",
+  "name": "L_112^(1)",
+  "dimension": 112,
+  "det": 1,
+  "minimal_norm": 10,
+  "kissing_number": 10888335360,
+  "extremal": true,
+  "group": {
+   "which": "Aut",
+   "order": 1169280,
+   "name": "(SL_2(29) o SL_2(3) o C_4).2"
+  },
+  "status_minimal_norm": "Label: computer-assisted proof, with the published certificates of the L_112 repository (reduction to four collision types, orbit tables, coset lower bounds); several independent verification routes; the deduction from the computed facts is formalized in Lean. Not yet peer reviewed.",
+  "aliases": [
+   "L_112 (paper)",
+   "R (older file names)",
+   "candidate C (research notes)",
+   "L112a (provisional name, Oct 2026)"
+  ],
+  "gram_sha256": "106ce481d60fac9bbbe211da1ba15c68610cd8dbcbee1fe0e110435f9a50083d"
+ },
+ {
+  "id": "L112.02",
+  "name": "L_112^(2)",
+  "dimension": 112,
+  "det": 1,
+  "minimal_norm": 10,
+  "kissing_number": 10888335360,
+  "extremal": true,
+  "group": {
+   "which": "Aut",
+   "order": 292320,
+   "name": "(SL_2(29) x C_6).2"
+  },
+  "status_minimal_norm": "Label: computer-assisted proof. Independent gluing, component-shell and coset checks are indexed in certificates/L112.02/AUDIT-INDEX.md. Human peer review is pending.",
+  "aliases": [
+   "X_1 (class 1 of the genus, paper supplement)",
+   "L112b (provisional name, Oct 2026)"
+  ],
+  "gram_sha256": "5cd1e260ef349ed700bc900b0fddc6990c179e4d0839a06e82c10355c3926c22"
+ },
+ {
+  "id": "L112.03",
+  "name": "L_112^(3)",
+  "dimension": 112,
+  "det": 1,
+  "minimal_norm": 10,
+  "kissing_number": 10888335360,
+  "extremal": true,
+  "group": {
+   "which": "Aut",
+   "order": 48720,
+   "name": "SL_2(29) x C_2"
+  },
+  "status_minimal_norm": "Label: computer-assisted proof using the archived T, N and C runs. Lean checks the deduction and numerical bounds. See certificates/Wb2/AUDIT-INDEX.md for the traversal and execution assumptions. Human peer review is pending.",
+  "aliases": [
+   "class 63 of type W_b^2",
+   "L112g (provisional name, Oct 2026)"
+  ],
+  "gram_sha256": "db3058b463b57122f8fba5e213e426f8b84880d975216de7ca79bbeef8c90470"
+ },
+ {
+  "id": "L112.04",
+  "name": "L_112^(4)",
+  "dimension": 112,
+  "det": 1,
+  "minimal_norm": 10,
+  "kissing_number": 10888335360,
+  "extremal": true,
+  "group": {
+   "which": "Aut",
+   "order": 48720,
+   "name": "SL_2(29) x C_2"
+  },
+  "status_minimal_norm": "Label: computer-assisted proof using the archived T, N and C runs. Lean checks the deduction and numerical bounds. See certificates/Wb2/AUDIT-INDEX.md for the traversal and execution assumptions. Human peer review is pending.",
+  "aliases": [
+   "class 66 of type W_b^2",
+   "L112h (provisional name, Oct 2026)"
+  ],
+  "gram_sha256": "b37ac543c34aa08eaadf82c8559a0bcd687836e3de1bf62a0eb06bfa5fd74c16"
+ },
+ {
+  "id": "L112.05",
+  "name": "L_112^(5)",
+  "dimension": 112,
+  "det": 1,
+  "minimal_norm": 10,
+  "kissing_number": 10888335360,
+  "extremal": true,
+  "group": {
+   "which": "Aut",
+   "order": 48720,
+   "name": "SL_2(29) x C_2"
+  },
+  "status_minimal_norm": "Label: computer-assisted proof using the archived T, N and C runs. Lean checks the deduction and numerical bounds. See certificates/Wb2/AUDIT-INDEX.md for the traversal and execution assumptions. Human peer review is pending.",
+  "aliases": [
+   "class 137 of type W_b^2",
+   "L112l (provisional name, Oct 2026)"
+  ],
+  "gram_sha256": "8f9c0d8cd96288de159be9e7f91f5ef92f326e7cd970278cf2bd8a12ac1884b3"
+ },
+ {
+  "id": "L112.06",
+  "name": "L_112^(6)",
+  "dimension": 112,
+  "det": 1,
+  "minimal_norm": 10,
+  "kissing_number": 10888335360,
+  "extremal": true,
+  "group": {
+   "which": "Aut",
+   "order": 48720,
+   "name": "SL_2(29) x C_2"
+  },
+  "status_minimal_norm": "Label: computer-assisted proof using the archived T, N and C runs. Lean checks the deduction and numerical bounds. See certificates/Wb2/AUDIT-INDEX.md for the traversal and execution assumptions. Human peer review is pending.",
+  "aliases": [
+   "class 139 of type W_b^2",
+   "L112m (provisional name, Oct 2026)"
+  ],
+  "gram_sha256": "6cae2979d91d9667a14fd244c0087d301525f0bf1680eaed773f24e3d7fe6ccd"
+ },
+ {
+  "id": "L112.07",
+  "name": "L_112^(7)",
+  "dimension": 112,
+  "det": 1,
+  "minimal_norm": 10,
+  "kissing_number": 10888335360,
+  "extremal": true,
+  "group": {
+   "which": "Aut",
+   "order": 48720,
+   "name": "SL_2(29).2 (outer automorphism realized)"
+  },
+  "status_minimal_norm": "Label: computer-assisted proof using the archived T, N and C runs. Lean checks the deduction and numerical bounds. See certificates/Wb2/AUDIT-INDEX.md for the traversal and execution assumptions. Human peer review is pending.",
+  "aliases": [
+   "class 21 of type W_b^2",
+   "L112d (provisional name, Oct 2026)"
+  ],
+  "gram_sha256": "5d668ccfae3740e9fc3df42f73dcc6fe44f887d49700d5e0a8476a13e2749dd2"
+ },
+ {
+  "id": "L112.08",
+  "name": "L_112^(8)",
+  "dimension": 112,
+  "det": 1,
+  "minimal_norm": 10,
+  "kissing_number": 10888335360,
+  "extremal": true,
+  "group": {
+   "which": "Aut",
+   "order": 48720,
+   "name": "SL_2(29).2 (outer automorphism realized)"
+  },
+  "status_minimal_norm": "Label: computer-assisted proof using the archived T, N and C runs. Lean checks the deduction and numerical bounds. See certificates/Wb2/AUDIT-INDEX.md for the traversal and execution assumptions. Human peer review is pending.",
+  "aliases": [
+   "class 52 of type W_b^2",
+   "L112f (provisional name, Oct 2026)"
+  ],
+  "gram_sha256": "9df1144e50c77495af56c1c34264908d72b158faefdf7711e71c048a8c5bb699"
+ },
+ {
+  "id": "L112.09",
+  "name": "L_112^(9)",
+  "dimension": 112,
+  "det": 1,
+  "minimal_norm": 10,
+  "kissing_number": 10888335360,
+  "extremal": true,
+  "group": {
+   "which": "Aut",
+   "order": 48720,
+   "name": "SL_2(29).2 (outer automorphism realized)"
+  },
+  "status_minimal_norm": "Label: computer-assisted proof using the archived T, N and C runs. Lean checks the deduction and numerical bounds. See certificates/Wb2/AUDIT-INDEX.md for the traversal and execution assumptions. Human peer review is pending.",
+  "aliases": [
+   "class 83 of type W_b^2",
+   "L112i (provisional name, Oct 2026)"
+  ],
+  "gram_sha256": "f2786cdf2dba8b8b0cab7fe94a853fccdc996f37911c044e8da260fcbe114ab9"
+ },
+ {
+  "id": "L112.10",
+  "name": "L_112^(10)",
+  "dimension": 112,
+  "det": 1,
+  "minimal_norm": 10,
+  "kissing_number": 10888335360,
+  "extremal": true,
+  "group": {
+   "which": "Aut",
+   "order": 48720,
+   "name": "SL_2(29).2 (outer automorphism realized)"
+  },
+  "status_minimal_norm": "Label: computer-assisted proof using the archived T, N and C runs. Lean checks the deduction and numerical bounds. See certificates/Wb2/AUDIT-INDEX.md for the traversal and execution assumptions. Human peer review is pending.",
+  "aliases": [
+   "class 104 of type W_b^2",
+   "L112j (provisional name, Oct 2026)"
+  ],
+  "gram_sha256": "4fb1df13a28cb651b2e8768691b3079f144def264ddf22a03ed63419570abc28"
+ },
+ {
+  "id": "L112.11",
+  "name": "L_112^(11)",
+  "dimension": 112,
+  "det": 1,
+  "minimal_norm": 10,
+  "kissing_number": 10888335360,
+  "extremal": true,
+  "group": {
+   "which": "Aut",
+   "order": 48720,
+   "name": "SL_2(29).2 (outer automorphism realized)"
+  },
+  "status_minimal_norm": "Label: computer-assisted proof using the archived T, N and C runs. Lean checks the deduction and numerical bounds. See certificates/Wb2/AUDIT-INDEX.md for the traversal and execution assumptions. Human peer review is pending.",
+  "aliases": [
+   "class 127 of type W_b^2",
+   "L112k (provisional name, Oct 2026)"
+  ],
+  "gram_sha256": "ac2dc4a4178141a0ab153b6f03555c07de17a137301bb9004a8a45cbf67d4ce1"
+ },
+ {
+  "id": "L112.12",
+  "name": "L_112^(12)",
+  "dimension": 112,
+  "det": 1,
+  "minimal_norm": 10,
+  "kissing_number": 10888335360,
+  "extremal": true,
+  "group": {
+   "which": "Aut",
+   "order": 48720,
+   "name": "SL_2(29).2 (outer automorphism realized)"
+  },
+  "status_minimal_norm": "Label: computer-assisted proof using the archived T, N and C runs. Lean checks the deduction and numerical bounds. See certificates/Wb2/AUDIT-INDEX.md for the traversal and execution assumptions. Human peer review is pending.",
+  "aliases": [
+   "class 176 of type W_b^2",
+   "L112n (provisional name, Oct 2026)"
+  ],
+  "gram_sha256": "966f2e4f18063f175e287c0cffc8c9240857b5b05255766f6d6b63cced1c2189"
+ },
+ {
+  "id": "L112.13",
+  "name": "L_112^(13)",
+  "dimension": 112,
+  "det": 1,
+  "minimal_norm": 10,
+  "kissing_number": 10888335360,
+  "extremal": true,
+  "group": {
+   "which": "Aut",
+   "order": 24360,
+   "name": "SL_2(29)"
+  },
+  "status_minimal_norm": "Label: computer-assisted proof using the archived T, N and C runs. Lean checks the deduction and numerical bounds. See certificates/Wb2/AUDIT-INDEX.md for the traversal and execution assumptions. Human peer review is pending.",
+  "aliases": [
+   "class 20 of type W_b^2",
+   "L112c (provisional name, Oct 2026)"
+  ],
+  "gram_sha256": "c0815db2c9bbd3fb0636290395f144e1309604163ebc5c54ed2d240750f20512"
+ },
+ {
+  "id": "L112.14",
+  "name": "L_112^(14)",
+  "dimension": 112,
+  "det": 1,
+  "minimal_norm": 10,
+  "kissing_number": 10888335360,
+  "extremal": true,
+  "group": {
+   "which": "Aut",
+   "order": 24360,
+   "name": "SL_2(29)"
+  },
+  "status_minimal_norm": "Label: computer-assisted proof using the archived T, N and C runs. Lean checks the deduction and numerical bounds. See certificates/Wb2/AUDIT-INDEX.md for the traversal and execution assumptions. Human peer review is pending.",
+  "aliases": [
+   "class 42 of type W_b^2",
+   "L112e (provisional name, Oct 2026)"
+  ],
+  "gram_sha256": "ec44272974339b1b43d52f315997bbf17530a151f5f5a5efb230dadf0df4099f"
+ },
+ {
+  "id": "L112.15",
+  "name": "L_112^(15)",
+  "dimension": 112,
+  "det": 1,
+  "minimal_norm": 10,
+  "kissing_number": 10888335360,
+  "extremal": true,
+  "group": {
+   "which": "subgroup",
+   "order": 24360,
+   "name": "SL_2(29)"
+  },
+  "status_minimal_norm": "Label: computer-assisted proof. Theorem 6.7 excludes norms 2, 4, 6 and 8. The original-basis witness has norm 10. See certificates/L112.15/REPLAY.md.",
+  "aliases": [
+   "candidate 18 (research notes)",
+   "candidate 41 (isometric partner under the outer automorphism of SL_2(29))",
+   "L112o (provisional name in working notes, Oct 2026)"
+  ],
+  "gram_sha256": "26711d15aa3a0a96b44555f34fc80b3f4aeb70a84822f48a6cee8e91e37f6568"
+ }
+]

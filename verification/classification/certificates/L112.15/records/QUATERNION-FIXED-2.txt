@@ -1,0 +1,12 @@
+Rank 56, determinant 841, min diagonal 5
+progress: 268435456 nodes, top coordinates 0 0 0 1
+progress: 536870912 nodes, top coordinates 0 0 1 0
+progress: 805306368 nodes, top coordinates 0 1 0 0
+progress: 1073741824 nodes, top coordinates 0 1 1 -1
+progress: 1342177280 nodes, top coordinates 1 -2 -1 0
+progress: 1610612736 nodes, top coordinates 1 -1 0 0
+progress: 1879048192 nodes, top coordinates 1 0 -1 0
+progress: 2147483648 nodes, top coordinates 1 0 0 0
+progress: 2415919104 nodes, top coordinates 1 1 0 -1
+progress: 2684354560 nodes, top coordinates 2 1 0 -1
+{'counts': {}, 'vectors': [], 'nodes': 2690123578, 'leaves': 1, 'untabulated': 0}

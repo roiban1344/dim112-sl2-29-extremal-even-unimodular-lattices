@@ -1,0 +1,6 @@
+Verified signed pair map 0 1 index 24389 quotient exponent 29; exact norm denominator 29
+The fixed norm-ten witness passed the exact signed pair control.
+Signed-five vectors 0 29344 source SHA-256 61b64442d19d6b6ac94064a5bf9e4e211804ce5281accab044be6664a560808f
+Signed-five vectors 0 58688 source SHA-256 61b64442d19d6b6ac94064a5bf9e4e211804ce5281accab044be6664a560808f
+Exact joined pairs at signed norms five and five 72068
+Whole signed-five and signed-five pair case excluded.

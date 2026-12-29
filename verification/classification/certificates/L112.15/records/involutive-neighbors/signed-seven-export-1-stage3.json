@@ -1,0 +1,12 @@
+{
+  "sign": 1,
+  "rows": 328,
+  "prefix_rows": 17934617,
+  "full_rows": 17934945,
+  "expected_long_orbits": 17934948,
+  "sources": 132,
+  "checked_receipt_sha256": "ce5a8b2aa95340fa0e48962387f936688842bb55ce0b92d76158ffa3898a58ab",
+  "array_sha256": "571ab2181ca5e0552052e1b0299bb2c0931e532ef856ae2733ad3a21099f0980",
+  "prefix_array_sha256": "9a8d80ee085db66bbe6c594811f1578c4f55eaad14866043adda11ff39380e75",
+  "prefix_receipt_sha256": "4ce65bd1d30af2650af2647c558d1adfd8a997989dc1f56009ec8da54817ca3a"
+}

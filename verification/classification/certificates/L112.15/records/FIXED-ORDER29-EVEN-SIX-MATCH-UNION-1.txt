@@ -1,0 +1,3 @@
+Known parity-six source orbits 1 29 of signed theta count 7827456 inventory SHA-256 e83caccc95d139f05db1ce529bcee54908795ab576fdbeab8b3ebff58258adc7
+Previous verified orbits retained 29 new orbits 0 previous log SHA-256 1a7c6f72923fe0e75debe2cea54a40850135ce14ce2761ade2cb8e9d5ae0400e
+The current parity-six source inventory is covered by the previous receipt.

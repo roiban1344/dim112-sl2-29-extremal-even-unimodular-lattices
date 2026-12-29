@@ -1,0 +1,7 @@
+Verified the public Gram, H of index 29, its thirty-image cover and the marked action.
+Verified both signed bases, binary gluing and the reflection parity kernels.
+Sign 0, difference 1: index 24389, masks, reversal and norm-ten control verified.
+Sign 0, difference 2: index 24389, masks, reversal and norm-ten control verified.
+Sign 1, difference 1: index 24389, masks, reversal and norm-ten control verified.
+Sign 1, difference 2: index 24389, masks, reversal and norm-ten control verified.
+All fixed L112.15 matrix identities verified.

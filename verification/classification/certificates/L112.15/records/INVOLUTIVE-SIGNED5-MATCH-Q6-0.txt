@@ -1,0 +1,35 @@
+Verified norm-five candidates from the saved partial list: 448
+Source orbits modulo sign and torus: 32
+Checked 1/32 residues; cumulative nodes 787530
+Checked 2/32 residues; cumulative nodes 1575953
+Checked 3/32 residues; cumulative nodes 2363517
+Checked 4/32 residues; cumulative nodes 3151138
+Checked 5/32 residues; cumulative nodes 3938591
+Checked 6/32 residues; cumulative nodes 4726341
+Checked 7/32 residues; cumulative nodes 5513553
+Checked 8/32 residues; cumulative nodes 6300990
+Checked 9/32 residues; cumulative nodes 7088440
+Checked 10/32 residues; cumulative nodes 7875575
+Checked 11/32 residues; cumulative nodes 8663111
+Checked 12/32 residues; cumulative nodes 9450913
+Checked 13/32 residues; cumulative nodes 10238810
+Checked 14/32 residues; cumulative nodes 11026684
+Checked 15/32 residues; cumulative nodes 11814651
+Checked 16/32 residues; cumulative nodes 12602232
+Checked 17/32 residues; cumulative nodes 13389760
+Checked 18/32 residues; cumulative nodes 14177010
+Checked 19/32 residues; cumulative nodes 14964712
+Checked 20/32 residues; cumulative nodes 15753731
+Checked 21/32 residues; cumulative nodes 16541651
+Checked 22/32 residues; cumulative nodes 17330491
+Checked 23/32 residues; cumulative nodes 18118275
+Checked 24/32 residues; cumulative nodes 18905791
+Checked 25/32 residues; cumulative nodes 19693206
+Checked 26/32 residues; cumulative nodes 20480973
+Checked 27/32 residues; cumulative nodes 21269350
+Checked 28/32 residues; cumulative nodes 22057342
+Checked 29/32 residues; cumulative nodes 22844944
+Checked 30/32 residues; cumulative nodes 23632786
+Checked 31/32 residues; cumulative nodes 24421036
+Checked 32/32 residues; cumulative nodes 25208636
+All listed source orbits excluded.

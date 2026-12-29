@@ -1,0 +1,50 @@
+Signed-center tag ranks 3 1 0 span under translation 4
+Verified both fourteen-bit parity signatures from the fixed Gram.
+Verified signed pair map 0 1 index 24389 quotient exponent 29; exact norm denominator 29
+The fixed norm-ten witness passed the exact signed pair control.
+Tagged physical representatives 14 minimum and maximum occupancy 0 1
+Tagged physical representatives 14 minimum and maximum occupancy 0 1
+Tagged traversal reconstructed the fixed norm-ten control.
+Exact tagged scope 0 1 7 7 12000 12032 input SHA-256 15c118bc3ae2eb83258ca99520714904b6cdef219514db65f89e5972092271c9 15c118bc3ae2eb83258ca99520714904b6cdef219514db65f89e5972092271c9 complete sources False False row slices None None reversal True dual screen True dual axes 6 integer tree True sparse left False triangle 42ef157d35385cd017ef1a25ae1841087cfe3e14acabb9ed147baee04d6a3771
+Loaded verified tagged index involutive-neighbors/order29-tag-index/15c118bc3ae2eb83-38c695fae67c3458-dc937b598926 250889380
+Loaded verified tagged index involutive-neighbors/order29-tag-index/15c118bc3ae2eb83-38c695fae67c3458-dc937b598926 250889380
+Verified signed dual screen Gram row bound 1067136 scale 29 integer radius 89872 variance eigenvalues for choosing the functionals [42.27853029745522, 42.278530297455845, 170.0904652137297, 170.090465213736, 170.0904652137426, 170.0904652137511]
+Verified exact triangle table symmetry and both native controls. SHA-256 42ef157d35385cd017ef1a25ae1841087cfe3e14acabb9ed147baee04d6a3771 allowed signature pairs 3959434 syndrome SHA-256 5d01b4f542275ed7c8bc358838b9792de6ff75e4e10eb9bf90e13b9468000671
+Precomputed exact orbit parity signatures from the marked torus action.
+Verified signed dual screen Gram row bound 1067136 scale 29 integer radius 94734 variance eigenvalues for choosing the functionals [42.27853029745522, 42.278530297455845, 170.0904652137297, 170.090465213736, 170.0904652137426, 170.0904652137511]
+The exact integer tree recovered the fixed norm-ten pair. Two trees: False
+Verified the marked reversal action on all signed residue buckets.
+Completed signed residue bucket 12000 of 24389 compatible pairs 0 tested pairs 0 seconds 0.0
+Completed signed residue bucket 12001 of 24389 compatible pairs 0 tested pairs 0 seconds 0.0001
+Completed signed residue bucket 12002 of 24389 compatible pairs 0 tested pairs 0 seconds 0.0002
+Completed signed residue bucket 12003 of 24389 compatible pairs 0 tested pairs 0 seconds 0.0002
+Completed signed residue bucket 12004 of 24389 compatible pairs 0 tested pairs 0 seconds 0.0002
+Completed signed residue bucket 12005 of 24389 compatible pairs 0 tested pairs 0 seconds 0.0003
+Completed signed residue bucket 12006 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.2355
+Completed signed residue bucket 12007 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.2357
+Completed signed residue bucket 12008 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.2358
+Completed signed residue bucket 12009 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.2358
+Completed signed residue bucket 12010 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.2358
+Completed signed residue bucket 12011 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.2359
+Completed signed residue bucket 12012 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.2359
+Completed signed residue bucket 12013 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.236
+Completed signed residue bucket 12014 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.236
+Completed signed residue bucket 12015 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.236
+Completed signed residue bucket 12016 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.2362
+Completed signed residue bucket 12017 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.2407
+Completed signed residue bucket 12018 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.2408
+Completed signed residue bucket 12019 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.2408
+Completed signed residue bucket 12020 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.2411
+Completed signed residue bucket 12021 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.2411
+Completed signed residue bucket 12022 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.2412
+Completed signed residue bucket 12023 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.2412
+Completed signed residue bucket 12024 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.2412
+Completed signed residue bucket 12025 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.2413
+Completed signed residue bucket 12026 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.2414
+Completed signed residue bucket 12027 of 24389 compatible pairs 201832824 tested pairs 55933 seconds 1.2415
+Completed signed residue bucket 12028 of 24389 compatible pairs 414310089 tested pairs 113161 seconds 2.469
+Completed signed residue bucket 12029 of 24389 compatible pairs 414310089 tested pairs 113161 seconds 2.4691
+Completed signed residue bucket 12030 of 24389 compatible pairs 414310089 tested pairs 113161 seconds 2.4691
+Completed signed residue bucket 12031 of 24389 compatible pairs 414310089 tested pairs 113161 seconds 2.4692
+Parity-compatible pairs 24832089
+Exact complete tagged interval 12000 12032 compatible pairs 414310089 tested pairs 113161

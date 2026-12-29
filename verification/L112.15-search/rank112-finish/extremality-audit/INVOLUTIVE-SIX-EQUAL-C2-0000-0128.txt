@@ -1,0 +1,9 @@
+Pending strict-side 0, strict-side 1, equal split 0 and 1: [3440, 0, 2210, 2233]
+20/128 complete; nodes 275793317
+40/128 complete; nodes 551380115
+60/128 complete; nodes 785900301
+80/128 complete; nodes 1047923140
+100/128 complete; nodes 1323540793
+120/128 complete; nodes 1558090325
+128/128 complete; nodes 1654624431
+Requested equal-sign interval fully excluded.

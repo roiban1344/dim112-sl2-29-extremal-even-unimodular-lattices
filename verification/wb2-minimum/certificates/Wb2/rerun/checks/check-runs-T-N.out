@@ -1,0 +1,7 @@
+PASS T part 0/4: 2617223 solutions, 1662695865017 nodes, prefix_sha256 d05f084d003e156f
+PASS T part 1/4: 2347980 solutions, 1591758010905 nodes, prefix_sha256 d05f084d003e156f
+PASS T part 2/4: 2159091 solutions, 1570988732723 nodes, prefix_sha256 d05f084d003e156f
+PASS T part 3/4: 2169046 solutions, 1578071352302 nodes, prefix_sha256 d05f084d003e156f
+PASS T-prefixes same prefix sequence in all parts
+PASS N R=232: N: R=232 hit=-1 nodes=369294599836 secs=9827
+ALL PASS

@@ -1,0 +1,31 @@
+Known parity-six source orbits 1 29 of signed theta count 7827456 inventory SHA-256 1cfe9f7787fd8b211923b8ea17d4dfdc3367f09e316d0efce13da90d059aa27d
+Excluded parity-six orbit 2250507847987532 completed 1 of 29 nodes 1488311
+Excluded parity-six orbit 13268517968681814 completed 2 of 29 nodes 2977790
+Excluded parity-six orbit 6462035296361533 completed 3 of 29 nodes 4466421
+Excluded parity-six orbit 2014120556258058 completed 4 of 29 nodes 5957232
+Excluded parity-six orbit 753030504722488 completed 5 of 29 nodes 7447369
+Excluded parity-six orbit 1964092604679559 completed 6 of 29 nodes 8937138
+Excluded parity-six orbit 2428624301183936 completed 7 of 29 nodes 10426149
+Excluded parity-six orbit 105635652704850 completed 8 of 29 nodes 11917242
+Excluded parity-six orbit 10336211340146332 completed 9 of 29 nodes 13407201
+Excluded parity-six orbit 1738174983994742 completed 10 of 29 nodes 14897660
+Excluded parity-six orbit 1459639195837418 completed 11 of 29 nodes 16387985
+Excluded parity-six orbit 816357637967249 completed 12 of 29 nodes 17878304
+Excluded parity-six orbit 11086540495631024 completed 13 of 29 nodes 19367139
+Excluded parity-six orbit 6658590965418686 completed 14 of 29 nodes 20857506
+Excluded parity-six orbit 1582652916994913 completed 15 of 29 nodes 22345527
+Excluded parity-six orbit 890514430603731 completed 16 of 29 nodes 23833734
+Excluded parity-six orbit 6858380113997548 completed 17 of 29 nodes 25322773
+Excluded parity-six orbit 3488204684623716 completed 18 of 29 nodes 26811054
+Excluded parity-six orbit 3738996672960270 completed 19 of 29 nodes 28300461
+Excluded parity-six orbit 3207492050121084 completed 20 of 29 nodes 29788696
+Excluded parity-six orbit 2779437101877696 completed 21 of 29 nodes 31277765
+Excluded parity-six orbit 2373664795379812 completed 22 of 29 nodes 32765986
+Excluded parity-six orbit 2433719837380694 completed 23 of 29 nodes 34254661
+Excluded parity-six orbit 1822722750327318 completed 24 of 29 nodes 35744126
+Excluded parity-six orbit 1492263563397259 completed 25 of 29 nodes 37234495
+Excluded parity-six orbit 1142930170384778 completed 26 of 29 nodes 38724690
+Excluded parity-six orbit 7276355911374745 completed 27 of 29 nodes 40215227
+Excluded parity-six orbit 9073122905643971 completed 28 of 29 nodes 41705836
+Excluded parity-six orbit 297062407283965 completed 29 of 29 nodes 43195385
+All listed parity-six source orbits were excluded with even orbit parities.

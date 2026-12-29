@@ -1,0 +1,67 @@
+# L112.02: a second extremal even unimodular lattice in dimension 112.
+# Fields in [catalogue] follow the Nebe–Sloane Catalogue of Lattices; [collection] holds what we add.
+# See docs/schema.md.
+
+[catalogue]
+NAME = "L_112^(2)"
+DIMENSION = 112
+DET = 1
+GRAM = "gram.txt"
+DIVISORS = "1^112"
+MINIMAL_NORM = 10
+KISSING_NUMBER = 10888335360
+HERMITE_NUMBER = 10
+GROUP_ORDER = "292320 = 2^5 * 3^2 * 5 * 7 * 29"
+GROUP_NAME = "(SL_2(29) x C_6).2"
+GROUP_GENERATORS = "generators.txt"
+REFERENCES = [
+  "Gram matrix first published as certificates/genus_class_1.txt (class X_1 of the genus) in https://github.com/roiban1344/112-dimensional-extremal-even-unimodular-lattice, release v2026-10-19.1; its minimum was left open there.",
+  "G. Nebe, Some cyclo-quaternionic lattices, J. Algebra 199 (1998), 472-498 (the 56-dimensional extremal lattices L_56,2(M), L_56,2(M~); Catalogue of Lattices entries L_56b, L_56c).",
+]
+NOTES = """L_112^(2) = L_56,2(M) tensor_M Lambda_1, where Lambda_1 is the class with |U(Lambda)| = 12 of the genus of rank-2 unimodular \
+Hermitian lattices over the maximal order M of the quaternion algebra Q_{sqrt29,infty,infty} (eight classes). Equivalently, the gluing modulo 2 \
+of the two non-isometric 56-dimensional lattices L_56,2(M) and L_56,2(M~): L_112^(2) = { (x, v)/sqrt(2) : x in L_56,2(M), v in L_56,2(M~), v = x f (mod 2) } \
+for an SL_2(29)-equivariant isomorphism f of the quotients modulo 2. Not isometric to L_112^(1) (the centralizers of SL_2(29) have orders 12 and 48). \
+Like L_112^(1) it has a similitude tau with tau^2 = -5 commuting with SL_2(29). The center of the automorphism group has order 4."""
+
+[catalogue.PROPERTIES]
+even = true
+unimodular = true
+extremal = true
+
+[collection]
+id = "L112.02"
+aliases = ["X_1 (class 1 of the genus, paper supplement)", "L112b (provisional name, Oct 2026)"]
+discovered = "2026-10-19"
+construction = "construction.md"
+
+minimal_vector = "norm10.txt"
+
+[collection.theta_series]
+norm_10 = 10888335360
+norm_12 = 247006775232000
+
+[collection.status]
+minimal_norm = "Label: computer-assisted proof. Independent gluing, component-shell and coset checks are indexed in certificates/L112.02/AUDIT-INDEX.md. Human peer review is pending."
+automorphism_group = "Normalizer of SL_2(29) computed exactly (centralizer C_6 x C_2, outer automorphism realized; order 292,320 confirmed with GAP from the generators); normality of SL_2(29) by the argument of Appendix F of the L_112 paper, whose only lattice-specific inputs were checked. Not peer reviewed."
+
+[[collection.isometries]]
+# M with M G_from M^T = G_to (checked by tools/check.py)
+file = "isometry-research-basis.txt"
+from = "gram.txt"
+to = "research-gram.txt"
+
+[collection.provenance]
+gram = "certificates/genus_class_1.txt of the paper repository, tag v2026-10-19.1 (byte-identical)"
+research_gram = "research-gram.txt = class1/X1-gram-112.txt of the unpublished research files: the PARI qflllgram reduction of the class-1 basis (X-1.sobj) of the genus computation, the basis used in the extremality computations; isometry-research-basis.txt maps it to gram.txt. classification/Wa2 uses the unreduced X-1 basis and an isometry to gram.txt (classification/isometries.tsv)."
+
+[collection.sha256]
+"norm10.txt" = "0add3977bf161b66489ce923a2ccc53f01f03ae487ae6e0e13e3dfa4b6ad55d8"
+"gram.txt" = "5cd1e260ef349ed700bc900b0fddc6990c179e4d0839a06e82c10355c3926c22"
+"research-gram.txt" = "c8299ab772b8caea8dbe12aa6fba34d42a12dd57778507facb00382aba108cd6"
+"generators.txt" = "3a108e913e0a8d73bb36ff44f91a497aa486c6d78d8928765d11e66bc32597b9"
+"isometry-research-basis.txt" = "7f7094ac9d1f925dd43d3b68732d298b55e646fca0c1970e9e59260c2736167b"
+
+
+[collection.verification]
+package = "The verification package (checker, certificates and release assets) will be published in certificates/L112.02/ in the next release; see STATUS.md section 2."

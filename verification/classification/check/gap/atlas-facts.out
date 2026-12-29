@@ -1,0 +1,11 @@
+|Ru| factors: [ [ 2, 14 ], [ 3, 3 ], [ 5, 3 ], [ 7, 1 ], [ 13, 1 ], [ 29, 1 ] 
+ ]
+F8 |N_Ru(P29)| = 406 (centralizer of 29-elt =29)
+G2 fusions 2.L2(29)->2.Ru: 6
+rational faithful 28s of SL2(29): 1 FS ind [ -1 ]
+restrictions = chi for all fusions: true
+F12 fusions C2xL2(29)->2.Ru: 0
+29 | |J4| and J4 maxes containing 29: [ "frob" ]
+L3(3) order 5616 mod 29 = 19
+Ru: classes of order 29: 2, |C(x)| = 29, |N(P)| = 406
+Ru table automorphisms (class perms) group order: 144

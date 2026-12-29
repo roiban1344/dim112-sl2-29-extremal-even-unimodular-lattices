@@ -1,0 +1,57 @@
+# L112.01: an extremal even unimodular lattice in dimension 112 (the lattice L_112 of the paper).
+# Fields in [catalogue] follow the Nebe–Sloane Catalogue of Lattices; [collection] holds what we add.
+# See docs/schema.md.
+
+[catalogue]
+NAME = "L_112^(1)"
+DIMENSION = 112
+DET = 1
+GRAM = "gram.txt"
+DIVISORS = "1^112"
+MINIMAL_NORM = 10
+KISSING_NUMBER = 10888335360
+HERMITE_NUMBER = 10
+GROUP_ORDER = "1169280 = 2^7 * 3^2 * 5 * 7 * 29"
+GROUP_NAME = "(SL_2(29) o SL_2(3) o C_4).2"
+GROUP_GENERATORS = "generators.txt"
+REFERENCES = [
+  "An extremal even unimodular lattice in dimension 112 (paper, data and verification), https://github.com/roiban1344/112-dimensional-extremal-even-unimodular-lattice, release v2026-10-19.1.",
+  "G. Nebe, Some cyclo-quaternionic lattices, J. Algebra 199 (1998), 472-498 (the 56-dimensional extremal lattices L_56,2(M), L_56,2(M~); Catalogue of Lattices entries L_56b, L_56c).",
+]
+NOTES = """Two copies of the 56-dimensional extremal lattice L_56,2(M~) glued modulo 2 by an endomorphism tau with tau^2 = -5 commuting with SL_2(29): \
+L_112^(1) = { (x, v)/sqrt(2) : x, v in L, v = x tau (mod 2L) }. Called L_112 in the paper (R and "candidate C" in older files). \
+The automorphism group is the normalizer of SL_2(29); that SL_2(29) is normal uses the classification of finite simple groups."""
+
+[catalogue.PROPERTIES]
+even = true
+unimodular = true
+extremal = true
+
+[collection]
+id = "L112.01"
+aliases = ["L_112 (paper)", "R (older file names)", "candidate C (research notes)", "L112a (provisional name, Oct 2026)"]
+discovered = "2026-10-13"
+construction = "construction.md"
+
+minimal_vector = "norm10.txt"
+
+[collection.theta_series]
+# number of vectors of each norm (from the extremal theta series; checked by tools/check.py)
+norm_10 = 10888335360
+norm_12 = 247006775232000
+
+[collection.status]
+minimal_norm = "Label: computer-assisted proof, with the published certificates of the L_112 repository (reduction to four collision types, orbit tables, coset lower bounds); several independent verification routes; the deduction from the computed facts is formalized in Lean. Not yet peer reviewed."
+automorphism_group = "Normalizer of SL_2(29) computed exactly; normality of SL_2(29) proved in the paper (Appendix F, relies on the classification of finite simple groups and Hiss-Malle). Not yet peer reviewed."
+
+[collection.provenance]
+gram = "data/R112_gram_LLL.txt of the paper repository, tag v2026-10-19.1 (byte-identical)"
+generators = "computed from the paper's data/ and certificates/ (sl2_29_generators, commutant, outer_automorphism_R, reduction_R)"
+
+[collection.sha256]
+"norm10.txt" = "9659df2a507581341dc7ba96256fd5d8891a5c4f731aef165de590ae48d95402"
+"gram.txt" = "106ce481d60fac9bbbe211da1ba15c68610cd8dbcbee1fe0e110435f9a50083d"
+"generators.txt" = "8d92a244aed4c43efe0add9023bf05ae4c076964fad2cee60e6d198d221dd86b"
+
+[collection.verification]
+package = "The verification package (checker, certificates and release assets) will be published in certificates/L112.01/ in the next release; see STATUS.md section 2."

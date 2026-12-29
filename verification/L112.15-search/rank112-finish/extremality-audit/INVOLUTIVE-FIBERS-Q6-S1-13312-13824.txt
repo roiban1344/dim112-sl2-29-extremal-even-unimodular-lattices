@@ -1,0 +1,29 @@
+Fixed projection orbits: 18416
+Sign 1, moving cosets: 13568
+13332/13824 no match; source 147, target 0, nodes 74795207, elapsed 19.51s
+13352/13824 no match; source 202, target 0, nodes 115226620, elapsed 28.25s
+13372/13824 no match; source 374, target 0, nodes 163630706, elapsed 37.80s
+13392/13824 no match; source 501, target 0, nodes 215535337, elapsed 49.65s
+13412/13824 no match; source 606, target 0, nodes 274991916, elapsed 63.46s
+13432/13824 no match; source 755, target 0, nodes 347960305, elapsed 80.30s
+13452/13824 no match; source 792, target 0, nodes 378910321, elapsed 85.82s
+13472/13824 no match; source 925, target 0, nodes 453313515, elapsed 106.55s
+13492/13824 no match; source 1013, target 0, nodes 521739770, elapsed 119.39s
+13512/13824 no match; source 1097, target 0, nodes 584472341, elapsed 130.03s
+13532/13824 no match; source 1211, target 0, nodes 662537875, elapsed 138.44s
+13552/13824 no match; source 1291, target 0, nodes 723547781, elapsed 147.01s
+13572/13824 no match; source 1355, target 0, nodes 766325323, elapsed 156.50s
+13592/13824 no match; source 1428, target 0, nodes 829168186, elapsed 166.89s
+13612/13824 no match; source 1521, target 0, nodes 879348851, elapsed 176.16s
+13632/13824 no match; source 1597, target 0, nodes 945923487, elapsed 188.36s
+13652/13824 no match; source 1744, target 0, nodes 988676090, elapsed 196.49s
+13672/13824 no match; source 1812, target 0, nodes 1053442497, elapsed 209.82s
+13692/13824 no match; source 1923, target 0, nodes 1127784004, elapsed 225.73s
+13712/13824 no match; source 2007, target 0, nodes 1184966789, elapsed 237.51s
+13732/13824 no match; source 2098, target 0, nodes 1235129459, elapsed 247.66s
+13752/13824 no match; source 2223, target 0, nodes 1300317437, elapsed 262.59s
+13772/13824 no match; source 2380, target 0, nodes 1380648118, elapsed 280.01s
+13792/13824 no match; source 2499, target 0, nodes 1460784581, elapsed 298.03s
+13812/13824 no match; source 2575, target 0, nodes 1508942621, elapsed 308.64s
+13824/13824 no match; source 2635, target 0, nodes 1557127253, elapsed 319.51s
+Requested fixed projection interval fully excluded.

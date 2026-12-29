@@ -1,0 +1,41 @@
+Verified marked and reflection kernels coincide 0 rank 14 public Gram SHA-256 6134f03899ac7c1395663e450214384e76848fba9ab433a0038c9a30685b84a2
+Complete signed parity-six orbits 0 38 inventory SHA-256 06c83f42a4cffd9428c457deec653aa1ffb4ded396f564fad41166a7f2e753ff
+Excluded parity-six orbit 528718913909129 completed 1 of 38 nodes 34275855
+Excluded parity-six orbit 56783357546413 completed 2 of 38 nodes 68550828
+Excluded parity-six orbit 489252000337286 completed 3 of 38 nodes 102840809
+Excluded parity-six orbit 239383212063141 completed 4 of 38 nodes 137127988
+Excluded parity-six orbit 97063384286568 completed 5 of 38 nodes 171414469
+Excluded parity-six orbit 1199116150703195 completed 6 of 38 nodes 205704122
+Excluded parity-six orbit 1586784842413474 completed 7 of 38 nodes 239982685
+Excluded parity-six orbit 161057415333047 completed 8 of 38 nodes 274273160
+Excluded parity-six orbit 189232118578718 completed 9 of 38 nodes 308565189
+Excluded parity-six orbit 5669442676337531 completed 10 of 38 nodes 342867198
+Excluded parity-six orbit 2955386760022127 completed 11 of 38 nodes 377158417
+Excluded parity-six orbit 3284320038633431 completed 12 of 38 nodes 411448090
+Excluded parity-six orbit 666240428729396 completed 13 of 38 nodes 445732839
+Excluded parity-six orbit 2311497889210472 completed 14 of 38 nodes 480022626
+Excluded parity-six orbit 3678957807853887 completed 15 of 38 nodes 514301461
+Excluded parity-six orbit 3352146081091697 completed 16 of 38 nodes 548589790
+Excluded parity-six orbit 9636054422057191 completed 17 of 38 nodes 582892043
+Excluded parity-six orbit 28525592962999 completed 18 of 38 nodes 617173292
+Excluded parity-six orbit 6747607933543319 completed 19 of 38 nodes 651461343
+Excluded parity-six orbit 81415476805344 completed 20 of 38 nodes 685760848
+Excluded parity-six orbit 481013562187574 completed 21 of 38 nodes 720046037
+Excluded parity-six orbit 2356956079657799 completed 22 of 38 nodes 754322512
+Excluded parity-six orbit 1766958744387322 completed 23 of 38 nodes 788605035
+Excluded parity-six orbit 4826760443562009 completed 24 of 38 nodes 822890792
+Excluded parity-six orbit 55632211027294 completed 25 of 38 nodes 857175483
+Excluded parity-six orbit 328498412926844 completed 26 of 38 nodes 891470988
+Excluded parity-six orbit 2298015792310434 completed 27 of 38 nodes 925745737
+Excluded parity-six orbit 884877439972470 completed 28 of 38 nodes 960034856
+Excluded parity-six orbit 2430964581740843 completed 29 of 38 nodes 994314303
+Excluded parity-six orbit 2316748122971433 completed 30 of 38 nodes 1028600350
+Excluded parity-six orbit 226301704590423 completed 31 of 38 nodes 1062892835
+Excluded parity-six orbit 1563516470691634 completed 32 of 38 nodes 1097180264
+Excluded parity-six orbit 348968937674724 completed 33 of 38 nodes 1131464391
+Excluded parity-six orbit 193080725732281 completed 34 of 38 nodes 1165750146
+Excluded parity-six orbit 429784367045253 completed 35 of 38 nodes 1200035349
+Excluded parity-six orbit 859549295119555 completed 36 of 38 nodes 1234313082
+Excluded parity-six orbit 4726802324917560 completed 37 of 38 nodes 1268607099
+Excluded parity-six orbit 1837926077570633 completed 38 of 38 nodes 1302892112
+All parity-six sources were excluded with unrestricted binary and order-29 gluing.

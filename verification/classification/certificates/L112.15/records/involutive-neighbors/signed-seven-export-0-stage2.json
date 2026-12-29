@@ -1,0 +1,10 @@
+{
+  "sign": 0,
+  "rows": 12770,
+  "prefix_rows": 17920670,
+  "full_rows": 17933440,
+  "expected_long_orbits": 17933668,
+  "sources": 129,
+  "checked_receipt_sha256": "58048e54e6a51e4d02ab2d7760f15dececb0972d5b17fc0f70057eddf48d27a3",
+  "array_sha256": "a37e3caff1d5161e41dcd609e1c2f8d35c0d85a002cebb80f6dbf46fc790ad4e"
+}

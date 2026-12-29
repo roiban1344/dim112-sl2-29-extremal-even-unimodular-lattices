@@ -1,0 +1,5 @@
+Verified nonzero moving-projection minimum: 6
+Complete fixed source cosets: 512 before signs and order four; nodes 3014
+100/128 complete fixed fibers; nodes 28063914; shadow vectors up to sign 42
+128/128 complete fixed fibers; nodes 35918753; shadow vectors up to sign 56
+Complete norm-four shadow at fixed p=2, side 1: 112 vectors.

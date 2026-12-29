@@ -1,0 +1,5 @@
+Rank-48 projection norm-four shell: 6 vectors; 189727997 nodes
+Rank-32 class 1: 0 matches; 38 nodes
+Rank-32 class 2: 0 matches; 62 nodes
+Rank-32 class 3: 0 matches; 42 nodes
+No norm-four vector can have zero order-three projection.

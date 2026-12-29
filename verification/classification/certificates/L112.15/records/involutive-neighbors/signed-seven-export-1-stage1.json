@@ -1,0 +1,8 @@
+{
+  "sign": 1,
+  "rows": 17900592,
+  "expected_long_orbits": 17934948,
+  "sources": 73,
+  "checked_receipt_sha256": "deade6ca191944f0317aed1b8d26f9d87a1893397ac7aa59f016896f262452be",
+  "array_sha256": "1db711f25146171a2197d178d6facc488505e9bdf41a5c0363a9a4904e28f382"
+}
