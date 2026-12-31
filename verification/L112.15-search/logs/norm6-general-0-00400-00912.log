@@ -1,0 +1,29 @@
+Fixed projection orbits: 18416
+Sign 0, moving cosets: 13445
+420/912 no match; source 454, target 0, nodes 54302059, elapsed 5.98s
+440/912 no match; source 1131, target 0, nodes 114813110, elapsed 13.08s
+460/912 no match; source 1716, target 0, nodes 162938577, elapsed 18.76s
+480/912 no match; source 2395, target 0, nodes 216096065, elapsed 25.01s
+500/912 no match; source 3071, target 0, nodes 279095242, elapsed 32.38s
+520/912 no match; source 3675, target 0, nodes 307633163, elapsed 35.98s
+540/912 no match; source 4214, target 0, nodes 357036586, elapsed 41.69s
+560/912 no match; source 4851, target 0, nodes 418785177, elapsed 48.77s
+580/912 no match; source 5620, target 0, nodes 471979418, elapsed 55.24s
+600/912 no match; source 5943, target 0, nodes 508967016, elapsed 59.43s
+620/912 no match; source 6634, target 0, nodes 562077932, elapsed 65.72s
+640/912 no match; source 7061, target 0, nodes 605267788, elapsed 70.70s
+660/912 no match; source 7332, target 0, nodes 637379475, elapsed 74.21s
+680/912 no match; source 7961, target 0, nodes 696660288, elapsed 81.05s
+700/912 no match; source 8541, target 0, nodes 737498468, elapsed 85.93s
+720/912 no match; source 9097, target 0, nodes 783280614, elapsed 91.43s
+740/912 no match; source 9687, target 0, nodes 832640908, elapsed 98.34s
+760/912 no match; source 10133, target 0, nodes 873505343, elapsed 103.22s
+780/912 no match; source 10572, target 0, nodes 906854367, elapsed 107.21s
+800/912 no match; source 11456, target 0, nodes 967467223, elapsed 117.42s
+820/912 no match; source 11894, target 0, nodes 1000863899, elapsed 127.24s
+840/912 no match; source 12402, target 0, nodes 1046553031, elapsed 140.13s
+860/912 no match; source 12985, target 0, nodes 1098432177, elapsed 152.91s
+880/912 no match; source 13365, target 0, nodes 1136647517, elapsed 163.08s
+900/912 no match; source 14217, target 0, nodes 1182570959, elapsed 175.23s
+912/912 no match; source 14616, target 0, nodes 1220876006, elapsed 184.38s
+Requested fixed projection interval fully excluded.

@@ -1,6 +1,0 @@
-5cd1e260ef349ed700bc900b0fddc6990c179e4d0839a06e82c10355c3926c22 [local path removed]
-5cd1e260ef349ed700bc900b0fddc6990c179e4d0839a06e82c10355c3926c22 ../wa2-source/certificates/genus_class_1.txt
-33ec8ffda0cb3ec5094f2ac88e31614f74746d63d7e28c621db60398f1cebe4c gauvin-run/RUN_CONT/DONNEES_FIGEES/X1/structure_x1.npz
-Published and archived 112-dimensional Grams agree entrywise.
-Both rank-56 Gram matrices and the orthogonal basis index verified.
-Both lattice descriptions coincide by the exact basis and mod-two graph.

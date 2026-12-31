@@ -1,5 +1,5 @@
-# U_112: the 92 even unimodular S-lattices L(x) of ch. 6 (S-isomorphism classes); index = research candidate i
-# (runs/2026-10-19-psl2-37/u112-cands/cand-ii.sobj). isometry: U with U G(isometry_from) U^T = G(isometry_to).
+# U_112: the 92 even unimodular S-lattices L(x) (S-isomorphism classes); index = number of the candidate
+# isometry: U with U G(isometry_from) U^T = G(isometry_to).
 id	index	type	disposition	target	gram	witness	isometry	isometry_from	isometry_to	note
 U112:0	0	U_112	excluded		gram/cand-00.txt.gz	fixed/cand-00.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
 U112:1	1	U_112	excluded		gram/cand-01.txt.gz	fixed/cand-01.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
@@ -7,24 +7,24 @@ U112:2	2	U_112	excluded		gram/cand-02.txt.gz	fixed/cand-02.txt.gz				norm 8 in t
 U112:3	3	U_112	excluded		gram/cand-03.txt.gz	fixed/cand-03.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
 U112:4	4	U_112	excluded		gram/cand-04.txt.gz	fixed/cand-04.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
 U112:5	5	U_112	excluded		gram/cand-05.txt.gz	fixed/cand-05.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
-U112:6	6	U_112	excluded		gram/cand-06.txt.gz	witnesses-sieve.tsv	isometry/cand-06-40.txt.gz	U112:40	U112:6	norm 8, found by lattice sieving (research verify-6.json), checked here in integers; partner 40
+U112:6	6	U_112	excluded		gram/cand-06.txt.gz	witnesses-sieve.tsv	isometry/cand-06-40.txt.gz	U112:40	U112:6	norm 8, found by lattice sieving, checked here in integers; partner 40
 U112:7	7	U_112	excluded		gram/cand-07.txt.gz	fixed/cand-07.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
-U112:8	8	U_112	excluded		gram/cand-08.txt.gz	witnesses-sieve.tsv	isometry/cand-08-39.txt.gz	U112:39	U112:8	norm 8, found by lattice sieving (research verify-8_9_10_11_12.json), checked here in integers; partner 39
-U112:9	9	U_112	excluded		gram/cand-09.txt.gz	witnesses-sieve.tsv	isometry/cand-09-38.txt.gz	U112:38	U112:9	norm 8, found by lattice sieving (research verify-8_9_10_11_12.json), checked here in integers; partner 38
-U112:10	10	U_112	excluded		gram/cand-10.txt.gz	witnesses-sieve.tsv	isometry/cand-10-36.txt.gz	U112:36	U112:10	norm 8, found by lattice sieving (research verify-8_9_10_11_12.json), checked here in integers; partner 36
-U112:11	11	U_112	excluded		gram/cand-11.txt.gz	witnesses-sieve.tsv	isometry/cand-11-48.txt.gz	U112:48	U112:11	norm 8, found by lattice sieving (research verify-8_9_10_11_12.json), checked here in integers; partner 48
-U112:12	12	U_112	excluded		gram/cand-12.txt.gz	witnesses-sieve.tsv	isometry/cand-12-51.txt.gz	U112:51	U112:12	norm 8, found by lattice sieving (research verify-8_9_10_11_12.json), checked here in integers; partner 51
+U112:8	8	U_112	excluded		gram/cand-08.txt.gz	witnesses-sieve.tsv	isometry/cand-08-39.txt.gz	U112:39	U112:8	norm 8, found by lattice sieving, checked here in integers; partner 39
+U112:9	9	U_112	excluded		gram/cand-09.txt.gz	witnesses-sieve.tsv	isometry/cand-09-38.txt.gz	U112:38	U112:9	norm 8, found by lattice sieving, checked here in integers; partner 38
+U112:10	10	U_112	excluded		gram/cand-10.txt.gz	witnesses-sieve.tsv	isometry/cand-10-36.txt.gz	U112:36	U112:10	norm 8, found by lattice sieving, checked here in integers; partner 36
+U112:11	11	U_112	excluded		gram/cand-11.txt.gz	witnesses-sieve.tsv	isometry/cand-11-48.txt.gz	U112:48	U112:11	norm 8, found by lattice sieving, checked here in integers; partner 48
+U112:12	12	U_112	excluded		gram/cand-12.txt.gz	witnesses-sieve.tsv	isometry/cand-12-51.txt.gz	U112:51	U112:12	norm 8, found by lattice sieving, checked here in integers; partner 51
 U112:13	13	U_112	excluded		gram/cand-13.txt.gz	fixed/cand-13.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
 U112:14	14	U_112	excluded		gram/cand-14.txt.gz	fixed/cand-14.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
 U112:15	15	U_112	excluded		gram/cand-15.txt.gz	fixed/cand-15.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
-U112:16	16	U_112	excluded		gram/cand-16.txt.gz	witnesses-sieve.tsv	isometry/cand-16-53.txt.gz	U112:53	U112:16	norm 8, found by lattice sieving (research verify-67_16.json), checked here in integers; partner 53
+U112:16	16	U_112	excluded		gram/cand-16.txt.gz	witnesses-sieve.tsv	isometry/cand-16-53.txt.gz	U112:53	U112:16	norm 8, found by lattice sieving, checked here in integers; partner 53
 U112:17	17	U_112	excluded		gram/cand-17.txt.gz	fixed/cand-17.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
-U112:18	18	U_112	open	L112.15	gram/cand-18.txt.gz					= L112.15 (Gram = lattices/L112.15/research-gram.txt); minimum open
+U112:18	18	U_112	extremal	L112.15	gram/cand-18.txt.gz					= L112.15 (Gram = lattices/L112.15/candidate-18-gram.txt)
 U112:19	19	U_112	excluded		gram/cand-19.txt.gz	fixed/cand-19.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
 U112:20	20	U_112	excluded		gram/cand-20.txt.gz	fixed/cand-20.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
-U112:21	21	U_112	excluded		gram/cand-21.txt.gz	witnesses-sieve.tsv	isometry/cand-21-42.txt.gz	U112:42	U112:21	norm 8, found by lattice sieving (research verify-21.json), checked here in integers; partner 42
+U112:21	21	U_112	excluded		gram/cand-21.txt.gz	witnesses-sieve.tsv	isometry/cand-21-42.txt.gz	U112:42	U112:21	norm 8, found by lattice sieving, checked here in integers; partner 42
 U112:22	22	U_112	excluded		gram/cand-22.txt.gz	fixed/cand-22.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
-U112:23	23	U_112	excluded		gram/cand-23.txt.gz	witnesses-sieve.tsv	isometry/cand-23-46.txt.gz	U112:46	U112:23	norm 8, found by lattice sieving (research verify-23.json), checked here in integers; partner 46
+U112:23	23	U_112	excluded		gram/cand-23.txt.gz	witnesses-sieve.tsv	isometry/cand-23-46.txt.gz	U112:46	U112:23	norm 8, found by lattice sieving, checked here in integers; partner 46
 U112:24	24	U_112	excluded		gram/cand-24.txt.gz	fixed/cand-24.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
 U112:25	25	U_112	excluded		gram/cand-25.txt.gz	fixed/cand-25.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
 U112:26	26	U_112	excluded		gram/cand-26.txt.gz	fixed/cand-26.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
@@ -67,15 +67,15 @@ U112:62	62	U_112	excluded		gram/cand-62.txt.gz	fixed/cand-62.txt.gz				norm 8 in
 U112:63	63	U_112	excluded		gram/cand-63.txt.gz	fixed/cand-63.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
 U112:64	64	U_112	excluded		gram/cand-64.txt.gz	fixed/cand-64.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
 U112:65	65	U_112	excluded		gram/cand-65.txt.gz	fixed/cand-65.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
-U112:66	66	U_112	excluded		gram/cand-66.txt.gz	witnesses-sieve.tsv	isometry/cand-66-84.txt.gz	U112:84	U112:66	norm 8, found by lattice sieving (research verify-66.json), checked here in integers; partner 84
+U112:66	66	U_112	excluded		gram/cand-66.txt.gz	witnesses-sieve.tsv	isometry/cand-66-84.txt.gz	U112:84	U112:66	norm 8, found by lattice sieving, checked here in integers; partner 84
 U112:67	67	U_112	excluded		gram/cand-67.txt.gz	fixed/cand-67.txt.gz				norm 8 in the 56-dimensional fixed lattice of an automorphism g u of order 2
-U112:68	68	U_112	excluded		gram/cand-68.txt.gz	witnesses-sieve.tsv	isometry/cand-68-82.txt.gz	U112:82	U112:68	norm 8, found by lattice sieving (research verify-68.json), checked here in integers; partner 82
+U112:68	68	U_112	excluded		gram/cand-68.txt.gz	witnesses-sieve.tsv	isometry/cand-68-82.txt.gz	U112:82	U112:68	norm 8, found by lattice sieving, checked here in integers; partner 82
 U112:69	69	U_112	excluded		gram/cand-69.txt.gz	fixed/cand-69.txt.gz				norm 8 in the 56-dimensional fixed lattice of an automorphism g u of order 2
-U112:70	70	U_112	excluded		gram/cand-70.txt.gz	witnesses-sieve.tsv	isometry/cand-70-90.txt.gz	U112:90	U112:70	norm 8, found by lattice sieving (research verify-70_74.json), checked here in integers; partner 90
+U112:70	70	U_112	excluded		gram/cand-70.txt.gz	witnesses-sieve.tsv	isometry/cand-70-90.txt.gz	U112:90	U112:70	norm 8, found by lattice sieving, checked here in integers; partner 90
 U112:71	71	U_112	excluded		gram/cand-71.txt.gz	fixed/cand-71.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
 U112:72	72	U_112	excluded		gram/cand-72.txt.gz	fixed/cand-72.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
 U112:73	73	U_112	excluded		gram/cand-73.txt.gz	fixed/cand-73.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
-U112:74	74	U_112	excluded		gram/cand-74.txt.gz	witnesses-sieve.tsv	isometry/cand-74-86.txt.gz	U112:86	U112:74	norm 8, found by lattice sieving (research verify-70_74.json), checked here in integers; partner 86
+U112:74	74	U_112	excluded		gram/cand-74.txt.gz	witnesses-sieve.tsv	isometry/cand-74-86.txt.gz	U112:86	U112:74	norm 8, found by lattice sieving, checked here in integers; partner 86
 U112:75	75	U_112	excluded		gram/cand-75.txt.gz	fixed/cand-75.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
 U112:76	76	U_112	excluded		gram/cand-76.txt.gz	fixed/cand-76.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5
 U112:77	77	U_112	excluded		gram/cand-77.txt.gz	fixed/cand-77.txt.gz				norm 8 in the 24-dimensional fixed lattice of an automorphism g u of order 5

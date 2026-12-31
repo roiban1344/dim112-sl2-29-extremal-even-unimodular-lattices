@@ -1,39 +1,31 @@
 #!/usr/bin/env python3
 """Check every entry of the collection with exact integer arithmetic (Python 3.11+, standard library only).
-コレクションのすべての項目を整数演算で検査する（Python 3.11 以上、標準ライブラリのみ）。
 
 For each lattices/<id>/entry.toml:
-各 lattices/<id>/entry.toml について:
-  * the SHA-256 of every listed file matches / 列挙したファイルの SHA-256 が一致する
+  * the SHA-256 of every listed file matches
   * GRAM is a symmetric integer matrix of size DIMENSION, with determinant DET (Bareiss)
-    GRAM は DIMENSION 次の対称な整数行列で、行列式は DET（Bareiss 法）
   * GRAM is positive definite: all leading principal minors are positive (Sylvester's criterion, exact)
-    GRAM は正定値：首座小行列式がすべて正（Sylvester の判定法、厳密）
   * PROPERTIES: even (all diagonal entries even), unimodular (DET = 1)
-    PROPERTIES: 偶（対角成分がすべて偶数）、ユニモジュラー（DET = 1）
-  * DIVISORS is 1^n when DET = 1 / DET = 1 なら DIVISORS は 1^n
+  * DIVISORS is 1^n when DET = 1
   * every listed isometry M between two Gram matrices satisfies M G_from M^T = G_to, det M = +-1
-    列挙した等長写像 M は M G_from M^T = G_to、det M = ±1 を満たす
   * every matrix in GROUP_GENERATORS (or SUBGROUP_GENERATORS) is an isometry: g G g^T = G
-    GROUP_GENERATORS（または SUBGROUP_GENERATORS）の各行列は等長変換: g G g^T = G
   * the vector in minimal_vector (if given) is nonzero and has norm MINIMAL_NORM: the minimum is at most that
-    minimal_vector のベクトルは 0 でなくノルムが MINIMAL_NORM：最小ノルムはそれ以下
   * for an even unimodular lattice marked extremal: MINIMAL_NORM, KISSING_NUMBER, HERMITE_NUMBER and the
     stated theta coefficients agree with the extremal theta series (computed here)
-    極値と記した偶ユニモジュラー格子では、MINIMAL_NORM・KISSING_NUMBER・HERMITE_NUMBER・記載したテータ係数が、
-    ここで計算する極値テータ級数と一致する
 
 What this script cannot check: the minimal norm itself (that is the hard part; see each entry's
-verification section) and the group order (needs a computer algebra system; see tools/README).
-このスクリプトで確かめられないもの: 最小ノルムそのもの（難しいのはここ。各項目の検証の節を見る）と群の位数（数式処理系が要る）。
+verification section) and the group order (check/group_order.py, with GAP).
 
-Run / 実行:  python3 tools/check.py [lattices/<id> ...]
+Run:  python3 check/check.py [lattices/<id> ...]
 """
 import hashlib
 import sys
 import tomllib
 from fractions import Fraction
 from pathlib import Path
+
+if not __debug__:
+    sys.exit("assertions are needed: run without -O")
 
 ROOT = Path(__file__).resolve().parents[1]
 FAILED = []
@@ -48,7 +40,7 @@ def ok(cond, msg):
 
 def read_matrices(path, n):
     """Integers of a text file (lines starting with '#' ignored), as a list of n x n matrices.
-    テキストファイルの整数（'#' で始まる行は除く）を n × n 行列の列として。"""
+"""
     vals = [int(t) for line in open(path) if not line.startswith("#") for t in line.split()]
     assert len(vals) % (n * n) == 0, f"{path}: {len(vals)} integers is not a multiple of {n * n}"
     return [[vals[k * n * n + i * n:k * n * n + (i + 1) * n] for i in range(n)] for k in range(len(vals) // (n * n))]
@@ -56,7 +48,7 @@ def read_matrices(path, n):
 
 def det_bareiss(A):
     """Exact determinant of an integer matrix (fraction-free Gaussian elimination).
-    整数行列の厳密な行列式（分数を使わない消去）。"""
+"""
     M = [row[:] for row in A]
     n, sign, prev = len(M), 1, 1
     for k in range(n - 1):
@@ -76,8 +68,7 @@ def det_bareiss(A):
 def leading_minors(A):
     """The leading principal minors d_1, ..., d_n of an integer matrix, exactly (Bareiss elimination without pivoting:
     after step k the pivot is d_(k+1)). Stops at the first minor that is <= 0.
-    整数行列の首座小行列式 d_1, ..., d_n（ピボット交換なしの Bareiss 消去。第 k 段のピボットが d_(k+1)）。
-    最初に 0 以下になった所で止める。"""
+"""
     M = [row[:] for row in A]
     n, prev, minors = len(M), 1, []
     for k in range(n):
@@ -99,7 +90,7 @@ def matmul(A, B):
 def extremal_theta(n, prec):
     """Coefficients a_0, a_1, ... (a_m = number of vectors of norm 2m) of the extremal theta series of an
     even unimodular lattice of rank n (8 | n): the unique modular form of weight n/2 with a_1 = ... = a_mu = 0.
-    階数 n の偶ユニモジュラー格子の極値テータ級数の係数（a_m はノルム 2m のベクトルの本数）。"""
+"""
     def sigma3(m):
         return sum(d ** 3 for d in range(1, m + 1) if m % d == 0)
 

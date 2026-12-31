@@ -1,6 +1,11 @@
 __pycache__/
-verification/wb2-minimum/certificates/Wb2/assets/
-verification/wb2-minimum/out/
 verification/classification/certificates/L112.02/verification/*.so
 verification/classification/certificates/L112.02/verification/enum_interval
-verification/L112.15-search/rank112-finish/extremality-audit/build-orbit/enum_interval-*
+verification/L112.15-search/search/build-orbit/
+verification/L112.15-search/search/jobs?.tsv
+verification/L112.15-search/out/
+verification/wb2-minimum/data/T116.bin
+verification/L112.01/certificates/*.npz
+verification/L112.01/out/
+verification/L112.01/even-bounding-fast/libmax.so
+verification/classification/check/dim56/build/

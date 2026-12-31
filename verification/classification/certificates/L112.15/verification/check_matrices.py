@@ -7,8 +7,8 @@ from pathlib import Path
 
 from sage.all import GF, QQ, ZZ, identity_matrix, matrix
 
-GRAM_SHA256 = "26711d15aa3a0a96b44555f34fc80b3f4aeb70a84822f48a6cee8e91e37f6568"
-GENERATORS_SHA256 = "99a89691f9b4fb7d100a9dd2b23fc13ed0a843cdc32a6a0d51c9d02f1badde33"
+GRAM_SHA256 = "38f0848b259e48269347b7e740d5ca735cb4fe72a5b32abcc185e5db752001fe"
+GENERATORS_SHA256 = "83a9ad79dc443d80e61145fd83bd4e2508f889cd5f593d658b275c19719c28df"
 CERT = Path(__file__).resolve().parent.parent
 ROOT = CERT.parent.parent
 RANK = 112

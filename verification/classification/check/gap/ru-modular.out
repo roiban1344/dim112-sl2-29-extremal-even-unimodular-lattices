@@ -1,0 +1,11 @@
+characters of degree 28 of 2.Ru: 2, complex conjugate to each other: true
+primes dividing |Ru|: [ 2, 3, 5, 7, 13, 29 ]
+p = 2: restrictions irreducible: true, equal: true
+p = 3: restrictions irreducible: true, equal: false
+p = 5: restrictions irreducible: true, equal: false
+p = 7: restrictions irreducible: true, equal: false
+p = 13: restrictions irreducible: true, equal: false
+p = 29: restrictions irreducible: true, equal: false
+orders of elements on which 28a has the value i: [ 12, 20, 24 ]
+classes of elements of order 24 with fixed dimension 1 of 28a on <g>: 4
+ALL CHECKS PASSED

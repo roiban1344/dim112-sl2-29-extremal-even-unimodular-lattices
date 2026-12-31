@@ -7,7 +7,7 @@ Every lattice of this type is a gluing of two copies of one 56-dimensional latti
   B0 ⊥ B0 ⊂ L ⊂ (B0 ⊥ B0)^#,  [L : B0 ⊥ B0] = 29⁴⁸,
 
 with S = SL₂(29) acting diagonally. B0 is the W_b-isotypic lattice whose rescaled dual C = (B0^#, 29b) is Nebe's L_{56,6}
-(G. Nebe, *Some cyclo-quaternionic lattices*, 1998); minimum 10 by her Corollary 4.6 (the certificate of Chapter 5 does not use this: it establishes min C >= 10 by a certified enumeration). The even unimodular lattices of this type
+(G. Nebe, *Some cyclo-quaternionic lattices*, 1998); minimum 10 by her Corollary 4.6. The even unimodular lattices of this type
 fall into 231 classes (orbits of Lagrangian subspaces of the discriminant group); twelve lattices are extremal. The class index of
 each lattice is listed in [../lattices/NAMES.md](../lattices/NAMES.md).
 
@@ -23,5 +23,7 @@ each lattice is listed in [../lattices/NAMES.md](../lattices/NAMES.md).
 
 ## W_a² (L112.01, L112.02)
 
-L112.01 = L₁₁₂ and L112.02 are gluings modulo 2 of Nebe's L_{56,2}(𝔐) and L_{56,2}(𝔐̃). Their constructions and checks are in the
-paper repository of L₁₁₂ and in `construction.md` in `lattices/L112.01` and `lattices/L112.02`.
+Both lattices are {(x, v)/√2 : x ∈ P, v ∈ Q, v ≡ xφ (mod 2Q)} for Nebe's extremal lattices L_{56,2}(𝔐), L_{56,2}(𝔐̃) and an
+S-equivariant map φ between the quotients modulo 2. For L112.01, P = Q = L_{56,2}(𝔐̃) and φ is an endomorphism τ with
+τ² = −5; for L112.02, P and Q are the two different lattices. The matrices and their checks are in
+[../../L112.01/](../../L112.01/) and [../certificates/L112.02/](../certificates/L112.02/).

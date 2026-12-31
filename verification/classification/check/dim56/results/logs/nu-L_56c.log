@@ -1,0 +1,3 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+L_56c: total 15590400 (expected 15590400), orbits 3280, t=263s
+L_56c: N sizes [3728], distinct values 75, t=1605s

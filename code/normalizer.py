@@ -15,12 +15,15 @@ generators.txt (row action x -> x g).  The script
          H = {T in M_112(Z) : g_k T = T alpha(g_k)}
      (both have rank 8 for L112.15);
   4. on each, the form q(T) = tr(T G T^t G^-1) is positive definite and an isometry T
-     (T G T^t = G) has q(T) = 112; all T with q(T) <= 112 are enumerated (PARI qfminim)
-     and tested.
+     (T G T^t = G) has q(T) = 112; all T with q(T) <= 112 are enumerated (PARI qfminim, checked
+     against an exact rational Fincke-Pohst enumeration on an LLL-reduced Gram matrix) and tested.
 
 It also checks the character facts used for L112.15: SL(2,29) has exactly two faithful
 irreducible characters of degree 28 with character field Q(sqrt5); both have Frobenius-Schur
 indicator -1 and value -1 on the two classes of elements of order 29.
+
+For every involution c != +-1 of C(S) it checks that (1-c)/2 g + (1+c)/2 does not preserve L for a
+generator g (fact F4 of the paper).
 
 Then C_Aut(L)(S) is the set of isometries in O, and the outer automorphism of S is induced
 by an isometry of L if and only if H contains an isometry (any isometry normalising S and
@@ -29,6 +32,9 @@ inducing an outer automorphism, composed with an element of S, induces alpha).
 import sys, time
 from pathlib import Path
 from sage.all import ZZ, QQ, GF, matrix, vector, identity_matrix, block_matrix, libgap, pari
+
+if not __debug__:
+    sys.exit("assertions are needed: run without -O")
 
 ROOT = Path(__file__).resolve().parent.parent / 'lattices'
 n = 112
@@ -61,17 +67,21 @@ def outer_images(g):
 
 def hom_lattice(g, h):
     """Z-basis of {T in M_n(Z) : g_k T = T h_k}."""
-    v = vector(QQ, [1] + [0] * (n - 1)); basis = [v]; words = [[]]; i = 0
-    M = matrix(QQ, [v])
-    while len(basis) < n:
-        for k in range(2):
-            w = basis[i] * g[k]; M2 = M.stack(w)
-            if M2.rank() > M.rank():
-                M = M2; basis.append(w); words.append(words[i] + [k])
-                if len(basis) == n: break
-        i += 1
+    # a cyclic vector of the Q[S]-module Q^n: e_1 if it is one, else e_1 + e_2, else (1, 2, ..., n)
+    for v in (vector(QQ, [1] + [0] * (n - 1)), vector(QQ, [1, 1] + [0] * (n - 2)), vector(QQ, range(1, n + 1))):
+        basis = [v]; words = [[]]; i = 0
+        M = matrix(QQ, [v])
+        while len(basis) < n and i < len(basis):
+            for k in range(2):
+                w = basis[i] * g[k]; M2 = M.stack(w)
+                if M2.rank() > M.rank():
+                    M = M2; basis.append(w); words.append(words[i] + [k])
+                    if len(basis) == n: break
+            i += 1
+        if len(basis) == n: break
+    assert len(basis) == n, "no cyclic vector found"
     M = matrix(QQ, basis); Mi = M.inverse()
-    # basis_i = e_1 g_{word_i}; T is determined by w = e_1 T via basis_i T = w h_{word_i}
+    # basis_i = v g_{word_i}; T is determined by w = v T via basis_i T = w h_{word_i}
     Hs = []
     for wd in words:
         m = identity_matrix(ZZ, n)
@@ -96,11 +106,52 @@ def hom_lattice(g, h):
     assert all(g[k] * T == T * h[k] for k in range(2) for T in Ts)
     return Ts
 
+def exact_short(Q, bound):
+    """All c != 0 (one of +-c) with c Q c^T <= bound, by Fincke-Pohst in exact rational arithmetic
+    (Q = V^T D V with V unit upper triangular; at level i the integers k with D_i (k + t_i)^2 <= remaining budget
+    are found by stepping outwards from the nearest integer, with exact comparisons)."""
+    r = Q.nrows()
+    A = Q.change_ring(QQ)
+    D, V = [QQ(0)] * r, matrix(QQ, r, r, 1)
+    for i in range(r):
+        D[i] = A[i, i] - sum(V[k, i] ** 2 * D[k] for k in range(i))
+        for j in range(i + 1, r):
+            V[i, j] = (A[i, j] - sum(V[k, i] * V[k, j] * D[k] for k in range(i))) / D[i]
+    assert all(d > 0 for d in D)
+    out, y = [], [0] * r
+
+    def rec(i, budget):
+        if i < 0:
+            if any(y):
+                out.append(vector(ZZ, y))
+            return
+        t = QQ(sum(V[i, j] * y[j] for j in range(i + 1, r)))
+        k0 = (-t).round()
+        for step in (1, -1):
+            k = k0 if step == 1 else k0 - 1
+            while D[i] * (k + t) ** 2 <= budget:
+                y[i] = k
+                rec(i - 1, budget - D[i] * (k + t) ** 2)
+                k += step
+        y[i] = 0
+    rec(r - 1, QQ(bound))
+    half = [c for c in out if next(x for x in reversed(list(c)) if x) > 0]
+    assert 2 * len(half) == len(out)
+    return half
+
 def isometries(Ts, G, Gi):
     r = len(Ts)
     Q = matrix(ZZ, r, r, lambda i, j: (Ts[i] * G * Ts[j].transpose() * Gi).trace())
     res = pari(Q).qfminim(112, 10**7)
     vs = res[2].sage().columns()
+    assert int(res[0]) == 2 * len(vs)
+    # exact check of the completeness of qfminim: Fincke-Pohst in exact rational arithmetic on an LLL-reduced
+    # Gram matrix U^T Q U (U unimodular, checked), mapped back by U
+    U = matrix(ZZ, pari(Q).qflllgram().sage())
+    assert U.nrows() == r and abs(U.det()) == 1
+    ex = [U * c for c in exact_short(U.transpose() * Q * U, 112)]
+    norm = lambda c: tuple(c if next(x for x in reversed(list(c)) if x) > 0 else -c)
+    assert sorted(norm(c) for c in ex) == sorted(norm(c) for c in vs), 'qfminim and the exact enumeration differ'
     out = []
     for c in vs:
         T = sum(ci * Ti for ci, Ti in zip(c, Ts))
@@ -138,6 +189,18 @@ def run(name):
     Q, m, C = isometries(O, G, Gi)
     print(f'  End_S(L): rank {len(O)}, det q = {Q.det().factor()}; {m} vectors with q <= 112; '
           f'|C(S)| = {len(C)}')
+    # Fact F4: for an involution c != +-1 of C(S), the S-equivariant map (1-c)/2 g + (1+c)/2 (g acting on the
+    # (-1)-eigenspace of c only) does not preserve L for some generator g.
+    I = identity_matrix(ZZ, n)
+    inv = [c for c in C if c * c == I and c != I and c != -I]
+    bad = []
+    for c in inv:
+        ms = [((I - c) * x + (I + c)) / 2 for x in g]
+        if all(M.denominator() == 1 and abs(M.det()) == 1 for M in ms):
+            bad.append(c)
+    print(f'  F4: {len(inv)} involutions c != +-1 in C(S); (1-c)/2 g + (1+c)/2 preserves L for both generators '
+          f'for {len(bad)} of them')
+    assert not bad
     Hm = hom_lattice(g, h)
     Q2, m2, out = isometries(Hm, G, Gi)
     print(f'  Hom(L, L^alpha): rank {len(Hm)}, det q = {Q2.det().factor()}; {m2} vectors with '

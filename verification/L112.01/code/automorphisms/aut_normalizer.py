@@ -1,0 +1,88 @@
+"""The normalizer of S = SL_2(29) in Aut(L_112).
+
+(1) Centralizer: the automorphisms of L_112 commuting with S are found among the block matrices
+    [[a, b], [c, d]] (a, b, c, d in M' tensor Q) as in aut_common.Setup.isometries_from. Expected: 48.
+(2) Outer automorphism: for the outer automorphism alpha of S (GAP, on the reduction modulo 3, which
+    is faithful on a finite group of integer matrices), the twisted intertwiners T with
+    x g T = x T alpha(g) on L give a 32-dimensional space in the same way, and the isometries of L_112
+    in it are searched. If found, |N_{Aut L_112}(S)| = 2 |S C_A(S)| = 1,169,280.
+That S is normal in Aut(L_112), so that this normalizer is all of Aut(L_112), is proved in Appendix F.
+
+The automorphism found in (2) is compared with certificates/outer_automorphism_L112.txt.
+
+Requires SageMath (PARI, GAP). Run time: about 15 minutes. Memory: about 3 GB.
+Run:  python3 code/automorphisms/aut_normalizer.py
+"""
+import argparse
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+for d in ("..", "../sage_tools", "../genus", "../automorphisms"):
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), d))
+from aut_common import Setup, intertwiners  # noqa: E402
+from equivariant import word_lifter  # noqa: E402
+from lib import certs  # noqa: E402
+from lib.report import Report  # noqa: E402
+
+
+def main():
+    from sage.all import GF, QQ, ZZ, lcm, libgap, matrix
+    ap = argparse.ArgumentParser(description="normalizer of SL_2(29) in Aut(L_112)")
+    ap.add_argument("--data", default=None)
+    certs.add_arguments(ap)
+    ap.add_argument("--out", default=None)
+    a = ap.parse_args()
+    rep = Report("aut_normalizer", a.out)
+    st = Setup(a.data, a.certificates)
+    n = 56
+
+    half, ncand, k = st.isometries_from(st.Mb)
+    rep.value("(1) block matrices: lattice rank, elements with Q <= 112 (up to sign)", [k, ncand])
+    rep.value("(1) |C_Aut(L_112)(S)|", 2 * len(half))
+    rep.check("(1) the centralizer has order 48", 2 * len(half) == 48)
+
+    F3 = GF(3)
+    GB = libgap.Group([libgap(st.g1.change_ring(F3)), libgap(st.g2.change_ring(F3))])
+    aut = libgap.AutomorphismGroup(GB)
+    inn = libgap.InnerAutomorphismsAutomorphismGroup(aut)
+    tr = libgap.RightTransversal(aut, inn)
+    reps = [tr[i] for i in range(int(libgap.Size(tr)))]
+    rep.value("|Out(SL_2(29))| (GAP)", len(reps))
+    # An element of the mod-3 group, as an integer matrix: write it as a word in g1, g2 and multiply (equivariant.py).
+    lift = word_lifter(libgap.EpimorphismFromFreeGroup(GB), [st.g1, st.g2])
+
+    found = []
+    for j, alpha in enumerate(reps):
+        a1 = lift(libgap.Image(alpha, libgap(st.g1.change_ring(F3))))
+        a2 = lift(libgap.Image(alpha, libgap(st.g2.change_ring(F3))))
+        if a1 == st.g1 and a2 == st.g2:
+            continue                                              # the trivial class
+        Tq = intertwiners([st.g1, st.g2], [a1, a2], n)            # x g T = x T alpha(g)
+        rep.value(f"(2) outer class {j}: dimension of the twisted intertwiners on L", len(Tq))
+        if not Tq:
+            continue
+        Tz = matrix(QQ, [T.list() for T in Tq])
+        Tz = matrix(ZZ, [r * lcm([x.denominator() for x in r]) for r in Tz.rows()]).saturation()
+        isos, ncand, k = st.isometries_from([matrix(ZZ, n, n, list(r)) for r in Tz.rows()])
+        rep.value(f"(2) outer class {j}: isometries of L_112 (up to sign)", len(isos))
+        found += isos
+    rep.check("(2) the outer automorphism of SL_2(29) is induced by automorphisms of L_112 (24 up to sign, 48 in all)", len(found) == 24)
+    rep.value("|N_Aut(L_112)(S)| = 24360 * 48 / 2 * 2", 24360 * 48 // 2 * 2)
+    # The distributed X may differ from those found here by an element of S (GAP may choose another
+    # representative of the outer class). Check directly that X normalizes S and is not in S C_A(S).
+    X = matrix(ZZ, certs.load_matrix("outer_automorphism_L112.txt", 112, a.certificates).tolist())
+    Xi = X.inverse()
+    S3 = libgap.Group([libgap(h.change_ring(F3)) for h in st.s112])
+    cent = half + [-Y for Y in half]
+    SC3 = libgap.ClosureGroup(S3, libgap.Group([libgap(Y.change_ring(F3)) for Y in cent]))
+    normalizes = all(bool(libgap.IN(libgap((Xi * h * X).change_ring(F3)), S3)) and all(c in ZZ for c in (Xi * h * X).list()) for h in st.s112)
+    rep.check("certificates/outer_automorphism_L112.txt: an isometry of L_112 normalizing S", X * st.G112 * X.transpose() == st.G112 and normalizes)
+    rep.check("certificates/outer_automorphism_L112.txt is not in S C_A(S) (it induces the outer automorphism)",
+              not bool(libgap.IN(libgap(X.change_ring(F3)), SC3)))
+    rep.check("the elements found here also lie outside S C_A(S)", all(not bool(libgap.IN(libgap(Y.change_ring(F3)), SC3)) for Y in found))
+    rep.finish()
+
+
+if __name__ == "__main__":
+    main()

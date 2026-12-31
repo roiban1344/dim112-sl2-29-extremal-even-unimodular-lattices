@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
-"""Check Chapter 6, Prop. 6.4 on L112.15 with exact arithmetic (standard library only):
+"""Check the duality of type U_112 (Proposition 7.4 of the paper) on L112.15 with exact arithmetic (standard library only):
 the form of the lattice is b_s(x, y) = b0(x s, y), and the self-duality condition reads X#_{b0} = X s (not X s^-1).
-第 6 章 命題 6.4 を L112.15 で厳密に検査する：格子の形式は b_s(x, y) = b0(x s, y)、自己双対の条件は X# = X s。
 
 Inputs: lattices/L112.15/{gram.txt (G, the form b_s), b0-gram.txt (G0, the form b0), sqrt5.txt (sigma = sqrt5)}.
 s = 1/(174 phi sqrt5) = 1/348 - sqrt5/1740 acts by S = I/348 - sigma/1740.
@@ -9,7 +8,7 @@ s = 1/(174 phi sqrt5) = 1/348 - sqrt5/1740 acts by S = I/348 - sigma/1740.
   (2) X# for b0 is the row lattice of G0^-1 and X s that of S; they agree iff S G0 = G is in GL_n(Z): det G = 1.
   (3) X s^-1 (row lattice of S^-1 = 435 I + 87 sigma) would agree with X# iff S^-1 G0 is in GL_n(Z); its determinant
       is det(S^-1) det(G0) = 151380^56 * 151380^56 != +-1, so the condition with s^-1 fails.
-Run / 実行:  python3 check/dual_form.py
+Run:  python3 check/dual_form.py
 """
 import sys
 from fractions import Fraction

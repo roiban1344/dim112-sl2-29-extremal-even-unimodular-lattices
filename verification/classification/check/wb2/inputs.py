@@ -5,6 +5,10 @@
 import hashlib
 from pathlib import Path
 from sage.all import matrix, ZZ, QQ, libgap, block_matrix, identity_matrix
+
+import sys
+if not __debug__:
+    sys.exit("assertions are needed: run without -O")
 D = Path(__file__).resolve().parents[2] / 'construction/W_b2'
 def mats(p, n=56):
     v = [int(t) for l in open(p) if not l.startswith('#') for t in l.split()]

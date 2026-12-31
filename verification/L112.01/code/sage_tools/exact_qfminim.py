@@ -1,0 +1,40 @@
+"""qfminim with a completeness check. Requires SageMath.
+
+PARI's qfminim enumerates the vectors of norm <= B of a positive definite form, but its
+documentation does not state that the enumeration is guaranteed complete (it uses floating point).
+Wherever a claim depends on having found *all* such vectors (the centralizer of SL_2(29) in Aut(L)
+and in Aut(L_112), the identification with Nebe's lattice), this function repeats the enumeration with
+the interval-arithmetic enumerator of verify/enum_interval.c, which cannot miss vectors, and checks
+that both give the same set (up to sign).
+
+The form is first LLL-reduced with PARI's qflllgram; the basis change U is checked to be unimodular,
+and the vectors are mapped back. (The reduction only affects the running time.)
+"""
+import os
+import sys
+
+for d in ("..", "../sage_tools", "../genus", "../automorphisms"):
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), d))
+
+from lib import enumerate as exact_enum  # noqa: E402
+from lib import require  # noqa: E402
+from lib.report import DEFAULT_OUT  # noqa: E402
+
+
+def qfminim_checked(Q, B):
+    """Vectors c (one of each +-pair) with c Q c^T <= B for a positive definite integral Sage matrix Q:
+    the PARI result, after checking it against the exact enumeration. Returns a list of Sage vectors.
+    """
+    from sage.all import ZZ, matrix, pari, vector
+    vecs = pari(Q).qfminim(B, None, 0)[2]
+    pari_list = matrix(ZZ, vecs).transpose().rows() if vecs.ncols() else []
+    U = pari(Q).qflllgram().sage().transpose()           # rows = reduced basis
+    require(abs(U.det()) == 1, "abs(U.det()) == 1")
+    Qr = U * Q * U.transpose()
+    found, _ = exact_enum.short_vectors([[int(v) for v in row] for row in Qr.rows()], int(B),
+                                        os.path.join(DEFAULT_OUT, "build"))
+    exact_list = [vector(ZZ, c) * U for c, _ in found]
+    key = lambda v: tuple(v) if next(x for x in v if x) > 0 else tuple(-v)   # noqa: E731
+    require({key(v) for v in pari_list} == {key(v) for v in exact_list},
+            f"qfminim returned {len(pari_list)} vectors, the exact enumeration {len(exact_list)}")
+    return pari_list

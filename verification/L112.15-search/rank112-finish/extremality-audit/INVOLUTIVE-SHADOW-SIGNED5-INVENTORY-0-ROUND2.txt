@@ -1,8 +1,0 @@
-fix2 52 fd28c0cd3711a8f0c52739d37a15b585a6544204a9a01c2901cf84d2f546d76f
-mov8 88 dc8eb8bdcc8c8ebe503021e67640e8cfd1c3106c390ada5529f9270862c008f7
-Cross-check against the independently collected order-seven part: 0
-Exact B4, A5 = 140 58688
-signed-five-candidates-0.sobj verified running distinct count up to sign 448 SHA-256 5fd8c8af89bf90c42a5a870def0177be63c975f85794b080ade8fadc93380892
-signed-five-more-0-2.sobj verified running distinct count up to sign 10094 SHA-256 e6b898c561546c642f27e9d7f8ea8cc9d37c076325ebdab05a86b3a652401699
-signed-five-more-0.sobj verified running distinct count up to sign 29120 SHA-256 6137cb2f9f711d6aedc4dff839d06c230600d9faa4cecd84587e402c7efaa11a
-Missing norm-five vectors: 448

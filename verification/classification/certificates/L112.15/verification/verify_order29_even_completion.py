@@ -3,6 +3,10 @@ from hashlib import file_digest
 from pathlib import Path
 import re
 
+import sys
+if not __debug__:
+    sys.exit("assertions are needed: run without -O")
+
 
 def contents(path):
     with path.open('rb') as stream:

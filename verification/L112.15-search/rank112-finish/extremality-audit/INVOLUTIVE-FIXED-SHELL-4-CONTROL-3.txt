@@ -1,5 +1,0 @@
-nodes 8044992 leaves 73441
-nonzero vectors of norm 4: 146880
-untabulated vectors of norm >= 4096: 0
-orbit representatives: 18416
-done

@@ -8,6 +8,9 @@ the primes of F above 2, 3, 5, 7, 29 and at the two real places.
 import sys
 from sage.all import ZZ, QQ, matrix, vector, identity_matrix
 from pathlib import Path
+
+if not __debug__:
+    sys.exit("assertions are needed: run without -O")
 P=str(Path(__file__).resolve().parent.parent/'lattices'/'L112.15')+'/'
 def rd(f):
     return [list(map(int,l.split())) for l in open(P+f) if l.strip() and not l.startswith('#')]

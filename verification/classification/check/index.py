@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Generate lattices/index.json from the entries (standard library only); with --check, compare instead of writing.
-各項目から lattices/index.json を生成する（標準ライブラリのみ）。--check では書かずに比較する。"""
+"""
 import json
 import sys
 import tomllib

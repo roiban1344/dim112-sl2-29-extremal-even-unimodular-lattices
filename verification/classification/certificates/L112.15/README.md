@@ -1,24 +1,24 @@
-# L112.15 minimum and classification
+# The matrices and the norm-8 records of L112.15
 
-Theorem 6.7 establishes minimum 10 for the fixed public Gram matrix. The matrix acts on row coordinates through the quadratic form (xGx^t). The Gram file has SHA-256 `26711d15aa3a0a96b44555f34fc80b3f4aeb70a84822f48a6cee8e91e37f6568`. Its norm-10 witness is in the same basis. The classification counts isometry classes with the stated symmetry.
+The paper proves that the lattice with Gram matrix [`lattices/L112.15/gram.txt`](../../lattices/L112.15/gram.txt) has
+minimum 10. The search programs and the logs of the searches at norms 4 and 6 are in
+[`L112.15-search/`](../../../L112.15-search/); this directory holds the fixed matrices and the logs of the searches at
+norm 8. Run the commands from `verification/classification`. Norms are squared lengths and matrices act on rows.
 
-- [Theorem 6.7 and classification](../../proof/ch6-minimum.typ)
-- [Claims ledger](../../docs/claims.tsv)
-- [Integer witness](../../lattices/L112.15/norm10.txt)
-- [Algebraic reductions for norms 4, 6 and 8](reductions.md)
-- [Verification guide, matrix certificate and shell archive](REPLAY.md)
-- [Root-system argument for norm 2](norm2.md)
-- [Order-three projection record for norm 4](records/ZERO-C3-ABSOLUTE-FOUR.txt)
-- [How to read the norm-six completion record](NORM-SIX-RECORDS.md)
-- [Norm-6 completion](records/U15-NORM-SIX-FINAL-RECHECK.txt)
-- [Norm-8 reflection cases](records/U15-Q8-ORDER29-REFLECTION-FINAL-RECHECK.txt)
-- [Norm-8 nonreflection cases](records/U15-Q8-ORDER29-TRIANGLE-COMPLETION.txt)
-- [Triangle cover verification](records/FIXED-Q8-ORDER29-TRIANGLE-COVER-VERIFY.txt)
-- [Lean transcript comparison for the established (W_b^2) reduction](records/B13-LEAN-EXTREMAL-CORE-FINAL-CHECK.txt)
+```sh
+python3 certificates/L112.15/verification/check_matrices.py     # needs Sage
+python3 certificates/L112.15/verification/check_records.py
+```
 
-The verification guide gives commands for checking the exact matrices,
-the completed interval records and the separate archive of shell data.
-The ledger follows U15 and U14 into F03. The twelve Wb² lattices of
-the lower bound F01 have a separate [evidence index](../Wb2/AUDIT-INDEX.md).
+- `check_matrices.py` checks [`matrices/fixed-gram-bridge.json`](matrices/fixed-gram-bridge.json) exactly: the hashes of
+  the lattice files, the sublattice of index 29 and the cover of L by its thirty images, the group action, the bases of
+  the two eigenspaces and their Gram matrices, the gluing modulo 2 and 29, and, for each sign and each difference 1 or
+  2, that the paired image has index 29³ and is given by the three congruences used in the searches. It also recovers a
+  vector of norm 10. The expected output is [`records/MATRICES.txt`](records/MATRICES.txt).
+- `check_records.py` checks that the logs in [`records/`](records/) cover every case at norm 8 and end with a complete
+  exclusion: the reflection-symmetric patterns ([`REFLECTION-COVERAGE.txt`](records/REFLECTION-COVERAGE.txt)) and all
+  others ([`TRIANGLE-COVERAGE.txt`](records/TRIANGLE-COVERAGE.txt)). [`recorded-intervals.tsv`](recorded-intervals.tsv)
+  lists the 56 residue intervals (half-open) with their logs and input files.
 
-From the draft root, `python3 check/check.py` verifies the integer witness and recomputes the kissing number from the extremal theta series. `python3 check/claims.py` validates the dependency graph and refreshes the ledger diagram. Human peer review remains pending.
+[`shell-data.tsv`](../../../L112.15-search/search/shell-data.tsv) lists the 15 shells and tables that the searches read,
+with sizes and SHA-256 values (2.1 GB in all, not distributed). `L112.15-search/replay/run.sh` rebuilds them.

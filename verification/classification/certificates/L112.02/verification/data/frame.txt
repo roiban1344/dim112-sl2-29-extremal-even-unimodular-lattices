@@ -1,10 +1,9 @@
-# The frame X ⊃ √2A ⊥ √2B of L112b, in the basis of ../../gram.txt (row vectors).
+# The frame X ⊃ √2A ⊥ √2B of L112.02, in the basis of ../../gram.txt (row vectors).
 # YA (56 x 112): a basis of A' = X ∩ V+; its Gram matrix is 2·GA. YB likewise for B' = X ∩ V-.
 # V± are the eigenspaces of an involution of X commuting with SL_2(29) (found from the centralizer of SL_2(29)).
 # GA, GB: Gram matrices of A, B (56-dim even unimodular; BKZ-reduced bases, the coordinates used everywhere below).
 # phi (56 x 56, entries 0/1): the gluing map A/2A -> B/2B, x -> x phi; X = {(x, v)/√2 : v ≡ x phi (mod 2B)}.
 # cX (112 x 112): an automorphism of X of order 3 commuting with SL_2(29) and preserving A', B' (used to merge orbits).
-# Produced by an unpublished script export (unpublished research files).
 # YA
 -20 -43 -67 44 -16 105 -98 10 -34 126 -84 -55 -57 92 53 5 -20 -77 104 -70 -59 80 56 55 -15 -40 15 5 -14 -3 -7 -9 -22 -29 -38 -3 32 27 30 -48 -10 -51 17 -7 13 22 28 6 -21 8 2 9 4 -12 5 -8 -5 -12 -17 -3 -13 13 -3 14 -2 -6 -12 -15 -2 -9 3 6 -5 2 -3 7 -3 1 -2 -7 3 5 0 0 2 2 -1 2 0 -1 -5 3 -2 4 4 1 0 -2 5 -3 -1 4 -4 1 4 4 -4 -1 -2 1 -5 1
 100 98 195 33 60 -171 143 -170 155 -244 281 37 167 -199 29 27 10 75 -84 130 75 -176 -43 -34 53 164 -77 -52 53 -17 41 -53 -10 24 95 85 -106 -21 -62 34 82 124 -80 3 33 23 -13 -24 55 -35 -46 6 -19 26 17 6 9 39 32 20 7 -13 31 -4 5 15 29 17 16 13 -5 -2 11 -18 -9 -13 -4 0 -10 2 6 -6 -5 -6 8 -3 -2 -5 0 -4 6 1 7 -2 -9 0 -4 -2 -9 -1 3 -2 -2 -2 1 -3 4 -1 -2 -3 2 -3

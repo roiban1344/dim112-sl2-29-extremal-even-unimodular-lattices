@@ -1,0 +1,7 @@
+BQS: seeds 4060, span index 1
+BQS: processed 37, todo 90, vectors 8932 t=1s
+BQS: processed 1138, todo 107733, vectors 10021240 t=84s
+BQS: processed 1394, todo 166572, vectors 15530776 t=139s
+BQS: total 15590400 (expected 15590400), t=155s
+BQS: N sizes [3728], hashes ['ed48e9c1ac91ae0d', '6f30dc77ed073946', '2ce2dab8a5cebade', '6f30dc77ed073946', '3867d1edfda65f23', 'bd9e87f96d2dc3a1', '2bde41994bacb624', 'a59abfac7ed9c615'], t=247s
+PASS gen BQS: all 15590400 vectors of norm 6, 8 sampled values

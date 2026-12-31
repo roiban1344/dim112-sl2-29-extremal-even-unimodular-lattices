@@ -1,13 +1,10 @@
 #!/usr/bin/env python3
-"""Verify that L112b has minimum norm 10, from gram.txt, generators.txt and the files of this directory.
-L112b の最小ノルムが 10 であることを、gram.txt・generators.txt とこのディレクトリのファイルから確かめる。
+"""Verify that L112.02 has minimum norm 10, from gram.txt, generators.txt and the files of this directory.
 
-Requirements / 必要なもの: Python 3.11+, numpy, a C compiler (cc; OpenMP optional).
+Requirements: Python 3.11+, numpy, a C compiler (cc; OpenMP optional).
 The large files assets/norm8-orbits-A.npz and assets/certificates-88.npz are release assets (see README).
-大きいファイル assets/*.npz はリリースの添付物（README 参照）。
 
 Steps (each prints [ok] or [FAIL]; the run ends with PASSED or FAILED):
-手順（各段が [ok] か [FAIL] を出し、最後に PASSED か FAILED）:
   1 frame   X = {(x YA + v YB)/2 : v ≡ x phi (mod 2)} with A, B even unimodular of dimension 56, phi equivariant
             and parity preserving; the order-3 automorphism cX is compatible.                       (seconds)
   2 min     no nonzero vector of norm <= 4 in A and in B (interval-arithmetic enumeration).   (~20 min each)
@@ -17,12 +14,11 @@ Steps (each prints [ok] or [FAIL]; the run ends with PASSED or FAILED):
   6 table8  the table of norm-8 orbit representatives of A is complete (sum of orbit sizes = theta coefficient).
   7 (8,8)   every coset x phi (x in A(8)) has minimum >= 12, through the certificates (the longest step).
   + controls: wrong certificates for cosets that contain short vectors must be rejected.
-Conclusion: by the midpoint lemma (README §2) no vector of norm <= 8 exists in X, so min X = 10.
+Conclusion: by the midpoint lemma (see the paper) no vector of norm <= 8 exists in X, so min X = 10.
 
-Run / 実行:   python3 verify.py [--skip-min] [--sample N] [--threads T]
-  --skip-min   skip step 2 / 段 2 を飛ばす
+Run:   python3 verify.py [--skip-min] [--sample N] [--threads T]
+  --skip-min   skip step 2
   --sample N   in step 7 check only N random certificates (not a proof; for a quick look)
-               段 7 で無作為の N 個だけ検査（証明ではない。手早い確認用）
 """
 import argparse
 import ctypes
@@ -136,7 +132,7 @@ def inverse_unimodular(M):
 def extremal_theta_56(nmax=5):
     """Coefficients of the theta series (in q = e^{2 pi i z}, norm 2k at q^k) of a 56-dimensional even unimodular
     lattice with minimum 6: the modular form of weight 28 with constant term 1 and vanishing q, q^2 coefficients
-    (basis E4^7, E4^4 Delta, E4 Delta^2 of the 3-dimensional space). 56 次元・最小 6 の偶ユニモジュラー格子のテータ級数。"""
+    """
     N = nmax + 1
     def mul(a, b):
         return [sum(a[i] * b[k - i] for i in range(k + 1)) for k in range(N)]
@@ -304,7 +300,7 @@ class Side:
 
 # ---------------------------------------------------------------- steps
 def step_frame(G, g1, g2, fr):
-    say("step 1: the frame and the gluing map / 段 1: 枠と貼り合わせの写像")
+    say("step 1: the frame and the gluing map")
     YA, YB, GA, GB = O(fr["YA"]), O(fr["YB"]), O(fr["GA"]), O(fr["GB"])
     phi, cX = [list(r) for r in fr["phi"]], O(fr["cX"])
     ok(det_bareiss(G) == 1 and all(G[i][i] % 2 == 0 for i in range(112)), "X: even, det 1")
@@ -394,7 +390,7 @@ def expand(side, reps):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Verify min L112b = 10")
+    ap = argparse.ArgumentParser(description="Verify min L112.02 = 10")
     ap.add_argument("--skip-min", action="store_true")
     ap.add_argument("--sample", type=int, default=0)
     ap.add_argument("--threads", type=int, default=0)
@@ -424,9 +420,9 @@ def main():
             counts, untab, nodes = run_enumerator(s.G, 4)
             ok(not counts and all(u == 0 for u in untab), f"{s.name}: no nonzero vector of norm <= 4 ({nodes[0] if nodes else ''})")
     else:
-        say("step 2 skipped (--skip-min) / 段 2 を飛ばした")
+        say("step 2 skipped (--skip-min)")
 
-    say("step 3: minimal vectors from the orbit representatives / 段 3: 最小ベクトル")
+    say("step 3: minimal vectors from the orbit representatives")
     for s in (A, B):
         reps = np.array(read_blocks(HERE / "data" / f"min6-reps-{s.name}.txt")["reps"], dtype=np.int64)
         V, k = expand(s, reps)
@@ -442,7 +438,7 @@ def main():
     phinv_rows = f2_rows(f2_inverse(phi))
     ok(len(np.intersect1d(f2_act(phi_rows, A.keys6), B.keys6)) == 0, "phi(classes of A(6)) ∩ classes of B(6) = ∅")
 
-    say("step 5: odd cosets (6,6), (6,10), (10,6) / 段 5: 奇の類")
+    say("step 5: odd cosets (6,6), (6,10), (10,6)")
     oc = read_blocks(HERE / "data" / "odd-certificates.txt")
     for src, dst, rows, nm in ((A, B, phi_rows, "AB"), (B, A, phinv_rows, "BA")):
         w = np.array(oc[nm], dtype=np.int64)
@@ -450,7 +446,7 @@ def main():
         ok(bool(np.all(np.isin(dst.norms(w), [14, 18]))), f"{nm}: norms are 14 or 18")
         ok(bool(np.all(dst.maxip(w) <= 6)), f"{nm}: |(w, u)| <= 6 for all minimal vectors u (656 x {dst.m})")
 
-    say("step 6: the norm-8 orbit table of A / 段 6: ノルム 8 の軌道表")
+    say("step 6: the norm-8 orbit table of A")
     X8 = np.load(HERE / "assets" / "norm8-orbits-A.npz")["x"]
     ok(bool(np.all(A.norms(X8) == 8)), f"{len(X8)} representatives, all of norm 8")
     kx = keys_of(X8)
@@ -459,7 +455,7 @@ def main():
     total = int((24360 // st.astype(np.int64)).sum())
     ok(total == th[4], f"sum of orbit sizes 24360/|stabilizer| = {total} = {th[4]}: the table is complete")
 
-    say("step 7: (8,8) / 段 7")
+    say("step 7: (8,8)")
     cr = f2_rows(cA)
     m1, _ = A.canon(f2_act(cr, kx))
     m2, _ = A.canon(f2_act(cr, f2_act(cr, kx)))
@@ -473,7 +469,7 @@ def main():
     sel = np.arange(len(W))
     if a.sample:
         sel = np.sort(np.random.default_rng(0).choice(len(W), size=min(a.sample, len(W)), replace=False))
-        say(f"--sample {a.sample}: checking only a random sample (NOT a proof) / 抜き取り（証明ではない）")
+        say(f"--sample {a.sample}: checking only a random sample (NOT a proof)")
     mx = np.zeros(len(sel), dtype=np.int64)
     t1 = time.time()
     for i in range(0, len(sel), 20000):
@@ -483,7 +479,7 @@ def main():
             f"estimated remaining {el / min(i + 20000, len(sel)) * (len(sel) - min(i + 20000, len(sel))) / 60:.0f} min")
     ok(bool(np.all(mx <= 6)), f"|(w, u)| <= 6 for all minimal vectors u of B ({len(sel)} certificates)")
 
-    say("controls: wrong certificates must be rejected / 対照: 誤った証明書は落ちること")
+    say("controls: wrong certificates must be rejected")
     rng = np.random.default_rng(1)
 
     def first_with_ip(side, x, target):
@@ -516,7 +512,7 @@ def main():
         for f in FAILED:
             print("  " + f)
         sys.exit(1 if FAILED else 0)
-    print("PASSED: no vector of norm <= 8 in L112b (by the midpoint lemma, README §2); min L112b = 10.")
+    print("PASSED: no vector of norm <= 8 in L112.02 (by the midpoint lemma, see the paper); min L112.02 = 10.")
 
 
 if __name__ == "__main__":

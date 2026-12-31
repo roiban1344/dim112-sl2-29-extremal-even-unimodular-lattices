@@ -1,0 +1,29 @@
+Fixed projection orbits: 18416
+Sign 1, moving cosets: 13568
+532/1024 no match; source 99, target 0, nodes 22952995, elapsed 2.31s
+552/1024 no match; source 168, target 0, nodes 39794948, elapsed 4.06s
+572/1024 no match; source 253, target 0, nodes 63234903, elapsed 6.71s
+592/1024 no match; source 299, target 0, nodes 78639566, elapsed 8.22s
+612/1024 no match; source 368, target 0, nodes 97393457, elapsed 10.15s
+632/1024 no match; source 495, target 0, nodes 123559340, elapsed 12.93s
+652/1024 no match; source 584, target 0, nodes 145505419, elapsed 15.13s
+672/1024 no match; source 686, target 0, nodes 170848909, elapsed 17.68s
+692/1024 no match; source 732, target 0, nodes 181159593, elapsed 18.74s
+712/1024 no match; source 867, target 0, nodes 211796063, elapsed 22.00s
+732/1024 no match; source 955, target 0, nodes 231218730, elapsed 23.99s
+752/1024 no match; source 1000, target 0, nodes 246374225, elapsed 25.49s
+772/1024 no match; source 1087, target 0, nodes 269268555, elapsed 27.83s
+792/1024 no match; source 1198, target 0, nodes 286947751, elapsed 29.67s
+812/1024 no match; source 1318, target 0, nodes 315079248, elapsed 32.51s
+832/1024 no match; source 1428, target 0, nodes 337845152, elapsed 34.88s
+852/1024 no match; source 1562, target 0, nodes 360823477, elapsed 37.30s
+872/1024 no match; source 1654, target 0, nodes 382906430, elapsed 39.54s
+892/1024 no match; source 1788, target 0, nodes 414370361, elapsed 42.85s
+912/1024 no match; source 1907, target 0, nodes 438556901, elapsed 45.31s
+932/1024 no match; source 2033, target 0, nodes 469277035, elapsed 48.90s
+952/1024 no match; source 2143, target 0, nodes 492723894, elapsed 51.94s
+972/1024 no match; source 2198, target 0, nodes 512753928, elapsed 53.94s
+992/1024 no match; source 2363, target 0, nodes 531671129, elapsed 55.93s
+1012/1024 no match; source 2421, target 0, nodes 550462872, elapsed 57.75s
+1024/1024 no match; source 2469, target 0, nodes 556958156, elapsed 58.46s
+Requested fixed projection interval fully excluded.

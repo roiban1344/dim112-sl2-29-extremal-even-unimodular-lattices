@@ -1,0 +1,29 @@
+Fixed projection orbits: 18416
+Sign 0, moving cosets: 13445
+932/1424 no match; source 462, target 0, nodes 39497295, elapsed 4.63s
+952/1424 no match; source 726, target 0, nodes 61706531, elapsed 7.16s
+972/1424 no match; source 1312, target 0, nodes 109997357, elapsed 12.81s
+992/1424 no match; source 1794, target 0, nodes 151928266, elapsed 17.59s
+1012/1424 no match; source 2369, target 0, nodes 195227121, elapsed 22.71s
+1032/1424 no match; source 2863, target 0, nodes 246957200, elapsed 28.57s
+1052/1424 no match; source 3455, target 0, nodes 303789832, elapsed 35.11s
+1072/1424 no match; source 3995, target 0, nodes 356901532, elapsed 41.26s
+1092/1424 no match; source 4528, target 0, nodes 412527755, elapsed 47.66s
+1112/1424 no match; source 5338, target 0, nodes 470620693, elapsed 54.71s
+1132/1424 no match; source 5954, target 0, nodes 518826432, elapsed 60.55s
+1152/1424 no match; source 6649, target 0, nodes 579380541, elapsed 67.66s
+1172/1424 no match; source 7254, target 0, nodes 622631221, elapsed 72.97s
+1192/1424 no match; source 7885, target 0, nodes 680673047, elapsed 79.81s
+1212/1424 no match; source 8415, target 0, nodes 720351688, elapsed 84.60s
+1232/1424 no match; source 8955, target 0, nodes 780806235, elapsed 91.44s
+1252/1424 no match; source 9465, target 0, nodes 806848606, elapsed 94.93s
+1272/1424 no match; source 9955, target 0, nodes 852540290, elapsed 101.13s
+1292/1424 no match; source 10481, target 0, nodes 914362238, elapsed 108.03s
+1312/1424 no match; source 11180, target 0, nodes 978640071, elapsed 120.99s
+1332/1424 no match; source 11904, target 0, nodes 1041649768, elapsed 139.75s
+1352/1424 no match; source 12371, target 0, nodes 1078784032, elapsed 148.81s
+1372/1424 no match; source 12735, target 0, nodes 1107142960, elapsed 155.86s
+1392/1424 no match; source 13594, target 0, nodes 1169003056, elapsed 171.59s
+1412/1424 no match; source 14425, target 0, nodes 1235654363, elapsed 188.38s
+1424/1424 no match; source 14883, target 0, nodes 1282599173, elapsed 198.16s
+Requested fixed projection interval fully excluded.

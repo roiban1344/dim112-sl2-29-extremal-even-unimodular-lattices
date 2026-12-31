@@ -20,6 +20,10 @@ from pathlib import Path
 
 from sage.all import ZZ, QQ, matrix, identity_matrix, pi, gamma, sqrt, RealField
 
+import sys
+if not __debug__:
+    sys.exit("assertions are needed: run without -O")
+
 ROOT = Path(__file__).resolve().parents[2]
 D = ROOT / "construction/W_b2"
 T0 = time.time()

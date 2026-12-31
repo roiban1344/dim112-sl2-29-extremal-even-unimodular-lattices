@@ -1,0 +1,6 @@
+(a) w0 - x_i u_k tau even: ok; (b) norms {12: 42129, 16: 1465524, 20: 20331}
+exactness: |wG| <= 42, |u| <= 135, 56*42*135 = 317520 < 2^31
+(c) kernel time 2935 s
+Table of (norm, max |<w0, u>|) -> count {'norm 12, max 5': 41437, 'norm 12, max 6': 692, 'norm 16, max 6': 1465524, 'norm 20, max 6': 20331}
+sha256 of the per-pair maxima (int8): 700e554470c0fdb27bbf8f62b48e4e22ef8d5856f029acecfb8dc72f816c8c1b
+PASSED: max |<w0, u>| <= 6 for all 1527984 pairs; total 2994 s

@@ -1,0 +1,74 @@
+all characters real: true
+indicators: [ [ -1, 16 ], [ 1, 17 ] ]
+rational irreducibles (dim, sign of -1, fixed dim of an element of order 29):
+  [ 1, 1, 1 ]
+  [ 30, 1, 2 ]
+  [ 28, 1, 0 ]
+  [ 56, 1, 0 ]
+  [ 112, 1, 0 ]
+  [ 29, 1, 1 ]
+  [ 90, 1, 6 ]
+  [ 90, 1, 6 ]
+  [ 56, -1, 0 ]
+  [ 56, -1, 0 ]
+  [ 112, -1, 0 ]
+  [ 224, -1, 0 ]
+  [ 60, -1, 4 ]
+  [ 360, -1, 24 ]
+R01: multisets of total dimension 112: 50
+   -1 acts as -1: 4, trivially: 30, mixed: 16
+R03: multisets with no fixed vector of an element of order 29: 12
+   [ [ 112, -1, 1 ] ]
+   [ [ 56, -1, 2 ] ]
+   [ [ 56, -1, 1 ], [ 56, -1, 1 ] ]
+   [ [ 56, -1, 2 ] ]
+   [ [ 112, 1, 1 ] ]
+   [ [ 56, 1, 1 ], [ 56, -1, 1 ] ]
+   [ [ 56, 1, 1 ], [ 56, -1, 1 ] ]
+   [ [ 56, 1, 2 ] ]
+   [ [ 28, 1, 2 ], [ 56, -1, 1 ] ]
+   [ [ 28, 1, 2 ], [ 56, -1, 1 ] ]
+   [ [ 28, 1, 2 ], [ 56, 1, 1 ] ]
+   [ [ 28, 1, 4 ] ]
+   degree 1: odd multiplicity in a permutation character: true
+   degree 15: odd multiplicity in a permutation character: true
+   degree 15: odd multiplicity in a permutation character: true
+   degree 28: odd multiplicity in a permutation character: true
+   degree 28: odd multiplicity in a permutation character: true
+   degree 28: odd multiplicity in a permutation character: true
+   degree 28: odd multiplicity in a permutation character: true
+   degree 28: odd multiplicity in a permutation character: true
+   degree 28: odd multiplicity in a permutation character: true
+   degree 28: odd multiplicity in a permutation character: true
+   degree 29: odd multiplicity in a permutation character: true
+   degree 30: odd multiplicity in a permutation character: true
+   degree 30: odd multiplicity in a permutation character: true
+   degree 30: odd multiplicity in a permutation character: true
+   degree 30: odd multiplicity in a permutation character: true
+   degree 30: odd multiplicity in a permutation character: true
+   degree 30: odd multiplicity in a permutation character: true
+each irreducible of PSL2(29) has odd multiplicity in some permutation characte\
+r: true
+G1: faithful irreducibles of degree 28: 7, rational-valued: 1
+    chi: indicator -1, values on order 29: [ -1, -1 ]
+    smallest non-trivial degree: 14
+    degree 14: field NF(29,[ 1, 4, 5, 6, 7, 9, 13, 16, 20, 22, 23, 24, 25, 28 
+ ]), indicator -1, trivial on <u29>: false
+    degree 14: field NF(29,[ 1, 4, 5, 6, 7, 9, 13, 16, 20, 22, 23, 24, 25, 28 
+ ]), indicator -1, trivial on <u29>: false
+    degree 28: field NF(5,[ 1, 4 ]), indicator -1, trivial on <u29>: false
+    degree 28: field NF(5,[ 1, 4 ]), indicator -1, trivial on <u29>: false
+    degree 28: field NF(15,[ 1, 14 ]), indicator -1, trivial on <u29>: false
+    degree 28: field NF(15,[ 1, 14 ]), indicator -1, trivial on <u29>: false
+    degree 28: field NF(15,[ 1, 14 ]), indicator -1, trivial on <u29>: false
+    degree 28: field NF(15,[ 1, 14 ]), indicator -1, trivial on <u29>: false
+F1: maximal subgroups of PSL2(29) (index, number of classes): 
+[ [ 30, 1 ], [ 203, 2 ], [ 406, 1 ], [ 435, 1 ] ]
+    of index <= 112: [ [ 30, "C29 : C14" ] ]
+    subgroups of 29:14 of index <= 112/30 in it: [ 2, 1 ]
+F2: minimal index of a proper subgroup of SL2(29): 30
+F3: subgroup of order 812 containing a Sylow 29: degrees [ 1, 14 ]
+F3: subgroup of order 406 containing a Sylow 29: degrees [ 1, 7 ]
+F5: |SL2(59)|/|SL2(29)| = 59/7, |SL2(173)|/|SL2(29)| = 7439/35
+F7: |Out(L2(q))| for q = 29, 59, 173: [ 2, 2, 2 ]
+F9: Sylow 2-subgroup of SU4(2) abelian: false

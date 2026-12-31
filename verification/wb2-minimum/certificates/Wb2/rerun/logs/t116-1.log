@@ -1,4 +1,0 @@
-GSO read from file: Wb2/inputs/gso-T116.txt (file sha256 5f1210f2a7676b8b946099fb2a6481db8c01f324c1b11e460e72ac09661eb479, canonical sha256 5f1210f2a7676b8b946099fb2a6481db8c01f324c1b11e460e72ac09661eb479, max |G - M diag(r) M^T| = 5.98e-15, equal to the GSO computed from G: yes)
-T: enum-v2 2026-10-25 n=56 R=116 K=8 part 1/4 prefixes 654262 (1169731 nodes to count) prefix_sha256 d05f084d003e156f23f8abe78ae2241f3f7c8f9589acc727f3179fa42db390fc resume 0
-T: input sha256 b775b4f9a2cabb0eea942023486b29bd869422f2048ae51f765840c1651dbddc
-done: solutions 2347980 (passed in floating point only 0) nodes 1591758010905 prefixes 654262 prefix_sha256 d05f084d003e156f23f8abe78ae2241f3f7c8f9589acc727f3179fa42db390fc  36044 s

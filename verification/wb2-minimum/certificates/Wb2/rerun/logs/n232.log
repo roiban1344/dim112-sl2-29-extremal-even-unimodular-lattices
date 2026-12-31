@@ -1,2 +1,0 @@
-GSO read from file: Wb2/inputs/gso-cvp.txt (file sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, canonical sha256 f1d3d62414c108ee03de8e8ae784c3c93c2eb6e0ce1a2fea4b81cd65dce4b0ab, max |G - M diag(r) M^T| = 2.47e-14, equal to the GSO computed from G: yes)
-N: enum-v2 2026-10-25 n=56 R=232 input sha256 54b8fb46788a62f10a0f1e5b39f7e30ed0f62d184447afb7547e137b93cc17ba

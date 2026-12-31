@@ -10,6 +10,4 @@ Each directory holds `gram.txt` (the Gram matrix G), `generators.txt` (integer m
 | L112.13, L112.14 | W_b² | 24,360 |
 | L112.15 | U₁₁₂ | 24,360 |
 
-S ≅ SL₂(29). For every lattice the paper in preparation shows that this group is all of Aut(L). For L112.15 it is S itself: Aut(L112.15) = SL₂(29), of order 24,360 (`code/normalizer.py` computes the centralizer of S and tests the outer automorphism; run it with Sage).
-
-`L112.01/construction/` holds the data of the construction L112.01 = L_τ = {(x, xτ + 2y)/√2 : x, y ∈ L56}: the Gram matrix of L56, the matrix τ, two generators of SL₂(29) on L56, and the unimodular basis change to `L112.01/gram.txt`. `python3 code/check_l112_01_construction.py` checks them exactly.
+S ≅ SL₂(29). For every lattice the paper shows that this group is all of Aut(L). For L112.15 it is S itself: Aut(L112.15) = SL₂(29), of order 24,360 (`code/normalizer.py` computes the centralizer of S and tests the outer automorphism; run it with Sage).

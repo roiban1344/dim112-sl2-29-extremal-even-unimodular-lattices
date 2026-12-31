@@ -1,14 +1,12 @@
 #!/usr/bin/env python3
 """Check the identification A ≅ L_56,2(M~), B ≅ L_56,2(M) (Python 3.11+, standard library only; seconds).
-A ≅ L_56,2(M~)、B ≅ L_56,2(M) の同定を確かめる（標準ライブラリのみ、数秒）。
 
 data/identify-A.txt and data/identify-B.txt hold T and Gnebe with T G T^T = Gnebe, det T = ±1, where G is GA or GB of
 data/frame.txt and Gnebe is the Gram matrix of Nebe's lattice built from the definition [Neb98] by
-code/supplementary/nebe/lattices.py of the L112a paper repository (tag v2026-10-19.1), LLL-reduced with PARI's qflllgram.
-The SL_2(29)-equivariance of T and the construction of Gnebe are not re-checked here (see README §5).
-data/identify-{A,B}.txt の T と Gnebe について T G T^T = Gnebe、det T = ±1 を確かめる。
+verification/L112.01/code/genus/lattices.py, LLL-reduced with PARI's qflllgram.
+The SL_2(29)-equivariance of T and the construction of Gnebe are not re-checked here.
 
-Run / 実行:  python3 identify.py
+Run:  python3 identify.py
 """
 import sys
 from pathlib import Path

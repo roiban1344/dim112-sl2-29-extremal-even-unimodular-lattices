@@ -10,9 +10,9 @@ for x in L do if x[2] mod 29 = 0 then Print("DIV29 ", x[1], "\n"); else for pa i
 Print("checked ", Length(L), " simple groups\n");
 # ATLAS facts
 t:=CharacterTable("Ru"); Print("Maxes Ru with 29: ", Filtered(Maxes(t), m->Size(CharacterTable(m)) mod 29=0), "\n");
-Print("Ru faithful? deg<=112 nontriv: ", Filtered(CharacterDegrees(t), d->d[1]>1 and d[1]<=400), "\n");
+Print("Ru: non-trivial character degrees <= 400: ", Filtered(CharacterDegrees(t), d->d[1]>1 and d[1]<=400), "\n");
 t2:=CharacterTable("2.Ru"); Print("2.Ru degrees <=250: ", Filtered(List(Irr(t2),x->[x[1],x[2]]), p->p[1]<=250), "\n");
 Print("J4 min nontriv degree char0: ", Filtered(CharacterDegrees(CharacterTable("J4")),d->d[1]>1)[1], " 29|J4: ", Size(CharacterTable("J4")) mod 29 = 0, "\n");
-Print("Schur mult info: ", List(["Ru","A6","A7"], n->[n, Size(CharacterTable(Concatenation(n,"")))]), "\n");
+Print("group orders: ", List(["Ru","A6","A7"], n->[n, Size(CharacterTable(Concatenation(n,"")))]), "\n");
 Print("Ru outer: ", Filtered(["Ru.2"], n->CharacterTable(n)<>fail), "\n");
 q:=Filtered(Maxes(CharacterTable("J4")), m->Size(CharacterTable(m)) mod 29=0); Print("J4 maxes with 29: ", q, "\n");

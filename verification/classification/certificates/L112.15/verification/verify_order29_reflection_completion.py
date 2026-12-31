@@ -4,6 +4,10 @@ import re
 
 from verify_order29_even_completion import contents, main as verify_even
 
+import sys
+if not __debug__:
+    sys.exit("assertions are needed: run without -O")
+
 
 PATTERN = r'^Excluded parity-six orbit (\d+) completed (\d+) of (\d+) nodes (\d+)$'
 

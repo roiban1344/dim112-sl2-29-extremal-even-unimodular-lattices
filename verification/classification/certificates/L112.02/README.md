@@ -1,26 +1,21 @@
-# L112.02: certificate package (route D)
+# The minimum of L112.02
 
-*Draft, 2026-10-25. Not yet reviewed by a person. The audit (claims A09) covered routes 1 and 2 only; route D
-has not been audited.*
-
-This package checks that L112.02 has no nonzero vector of norm ≤ 8, so its minimum is 10. The main route is **route D**:
-integer arithmetic and interval-arithmetic enumeration only, with certificates for all four collision types. It reads
-only the public Gram matrix and generators and the files of this directory.
+This package checks that L112.02 has no nonzero vector of norm ≤ 8, so its minimum is 10. It uses integer arithmetic and
+enumeration in interval arithmetic only, with certificates for all four collision types, and reads only the Gram matrix, the
+generators and the files of this directory. The log in `run/` calls the lattice L112b.
 
 | item | value |
 |---|---|
-| inputs | [gram.txt](gram.txt) and [generators.txt](generators.txt): symbolic links to [../../lattices/L112.02/](../../lattices/L112.02/) (`verify.py` reads them from the directory above `verification/`) |
+| inputs | [gram.txt](gram.txt) and [generators.txt](generators.txt), the same files as in [../../lattices/L112.02/](../../lattices/L112.02/) (`verify.py` reads them from the directory above `verification/`) |
 | checker | `verification/verify.py` (Python 3.11+, numpy), `verification/kernels.c` (built by `verify.py` with `cc -O3 -fopenmp -shared -fPIC`), `verification/enum_interval.c` (built with `cc -O2 -std=c11 -fno-fast-math -ffp-contract=off -lm`) |
-| small data (git) | `verification/data/`: `frame.txt`, `min6-reps-{A,B}.txt`, `odd-certificates.txt`, `identify-{A,B}.txt` (0.47 MB) |
-| release assets (not in git) | `verification/assets/norm8-orbits-A.npz` (36,543,893 bytes), `verification/assets/certificates-88.npz` (16,856,073 bytes) |
-| hashes | [SHA256SUMS](SHA256SUMS) (files in git; the two inputs through the links), [assets.SHA256SUMS](assets.SHA256SUMS) |
-| basis | route D works in the coordinates of `gram.txt` = `lattices/L112.02/gram.txt` (the frame `YA`, `YB` is given in those coordinates), so the map to the public basis is the identity |
+| small data | `verification/data/`: `frame.txt`, `min6-reps-{A,B}.txt`, `odd-certificates.txt`, `identify-{A,B}.txt` (0.47 MB) |
+| large data | `verification/assets/norm8-orbits-A.npz` (36,543,893 bytes), `verification/assets/certificates-88.npz` (16,856,073 bytes) |
+| hashes | [SHA256SUMS](SHA256SUMS) , [assets.SHA256SUMS](assets.SHA256SUMS) |
+| basis | the check works in the coordinates of `gram.txt` = `lattices/L112.02/gram.txt` (the frame `YA`, `YB` is given in those coordinates) |
 
 ```
-# put the two release assets into verification/assets/, then
-cd certificates/L112.02
 sha256sum -c SHA256SUMS assets.SHA256SUMS
-OMP_NUM_THREADS=3 python3 verification/verify.py      # about 8.8 CPU-hours, 3.4 h on 3 cores, 2.5 GB; last line PASSED
+OMP_NUM_THREADS=3 python3 verification/verify.py      # about 3 to 4 hours, 2.5 GB of memory; last line PASSED
 python3 verification/identify.py                      # optional, seconds: A ≅ L_56,2(M~), B ≅ L_56,2(M) (not used in the proof)
 ```
 
@@ -29,8 +24,7 @@ python3 verification/identify.py                      # optional, seconds: A ≅
 ## What it checks
 
 L112.02 = X = {(x Y_A + v Y_B)/2 : v ≡ xφ (mod 2)}, with A, B even unimodular of rank 56. A vector of norm ≤ 8 would
-have type (6,6), (6,10), (10,6) or (8,8) (README of the original package, §2; midpoint lemma = Lemma 5.1 and
-Corollaries 5.2, 5.3 of the L112.01 paper).
+have type (6,6), (6,10), (10,6) or (8,8) (the paper, Section 9).
 
 | step | what is checked | kind |
 |---|---|---|
@@ -50,34 +44,9 @@ of rank 56 (computed in the script) and on the minimum 6 from step 2.
 **What has to be trusted.** The interval enumerator `enum_interval.c` (step 2; the same file as in the L112.01
 package, sha256 `80d0ffca…`); the C kernels `kernels.c` (canonical form by walking all group elements, maximum of
 integer inner products); numpy integer arithmetic; the compiler; the midpoint lemma and the reduction to four types
-(short hand proofs, not peer reviewed).
+(short hand proofs).
 
-## Second routes (cross-checks, not part of the proof)
+## The run
 
-Routes 1 (canonical-form table lookup plus coset certificates, as for L112.01) and 2 (fpylll closest-vector enumeration,
-floating point) were computed earlier in the research basis `research-gram.txt`; they are not yet described here. They are
-cross-checks only. Routes 1 and 2 share the frame f and the orbit tables with each other. Route D was rebuilt from the
-Gram matrix and the generators without their data, code or results, but all three share the Gram matrix, the generators,
-the reduction to four types and the midpoint lemma, so agreement does not check those.
-
-**Basis of the second routes.** `research-gram.txt` is the basis used in routes 1 and 2 (research file
-`runs/2026-10-18-sl29-genus/class1/X1-gram-112.txt`, recorded there as LLL-reduced). The isometry
-`lattices/L112.02/isometry-research-basis.txt` is a matrix M with M·G·Mᵀ = G_research (G = `gram.txt`). This
-identity was checked on 2026-10-25 (exact integer arithmetic); det M = ±1 then follows because both Gram matrices
-have determinant 1.
-
-## Provenance
-
-- Ported on 2026-10-25 from `~/dev/lattice-collection/lattices/L112b/verification/` (that repository has no commits).
-  The code is byte-identical (`verify.py` `a645553a…`, `kernels.c` `bc494ba5…`, `enum_interval.c` `80d0ffca…`,
-  `identify.py` `fb557269…`). The data and assets match `[collection.sha256]` and `[collection.release_assets]` of the
-  lattice-collection `entry.toml`. Not copied: the built `kernels.so`, `enum_interval` and `__pycache__`.
-- `generators.txt` here (= `lattices/L112.02/generators.txt`, `4f203c62…`) differs from the lattice-collection file
-  (`5fa8c4f3…`) only in the comment line (name L112b → L112.02). The integer matrices are identical (checked on 2026-10-25).
-- The data were generated by research `an unpublished script` (last commit `94a0f1c`).
-- Earlier full run: 2026-10-20 21:37 → 10-21 01:02, PASSED (unpublished log;
-  systemd: 8 h 47 min CPU, 3 h 24 min wall, 2.5 GB). Its inputs were rewritten during the run (mtime 22:08), and it
-  recorded no input hashes or versions.
-- Re-run from this package with frozen inputs: 2026-10-25 10:38 → 13:22 JST, PASSED, exit 0, 7 h 14 min CPU,
-  inputs unchanged (same machine and conda env as 10-20, so not an independent environment). Record in
-  [rerun-2026-10-25/](rerun-2026-10-25/).
+[run/](run/) has the log of a complete run (about 4 hours on 4 cores, last line `PASSED`). I. Gauvin has verified the minimum
+independently, with programs of his own (cited in the paper).

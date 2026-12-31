@@ -1,12 +1,12 @@
-# W_a^2: the 8 classes of the genus of rank-2 unimodular Hermitian lattices Lambda; L = B0 (x) Lambda; index = research genus class j
-# (runs/2026-10-18-sl29-genus/X-j.sobj). Classes are isomorphism classes of Z S-lattices (S-equivariant isometry classes).
+# W_a^2: the 8 classes of the genus of rank-2 unimodular Hermitian lattices Lambda; L = B0 (x) Lambda; index = number of the class.
+# Classes are isomorphism classes of Z S-lattices (S-equivariant isometry classes).
 # isometry: A with A G(isometry_from) A^T = G(isometry_to).
 id	index	type	disposition	target	gram	witness	isometry	isometry_from	isometry_to	note
-Wa2:0	0	W_a^2	excluded		gram/class-0.txt.gz	witnesses.tsv				fixed sublattice of s u (dim 16), recomputed 2026-10-25
-Wa2:1	1	W_a^2	extremal	L112.02	gram/class-1.txt.gz		isometry/class-1-L112.02.txt.gz	L112.02	Wa2:1	= L112.02 (genus class 1 (X₁)); extremality: see STATUS.md section 2
-Wa2:2	2	W_a^2	excluded		gram/class-2.txt.gz	witnesses.tsv				fixed sublattice of s u (dim 16), recomputed 2026-10-25
-Wa2:3	3	W_a^2	excluded		gram/class-3.txt.gz	witnesses.tsv				research witness-3.sobj (fixed sublattice of s u, s = zw)
-Wa2:4	4	W_a^2	excluded		gram/class-4.txt.gz	witnesses.tsv				research witness-4.sobj (fixed sublattice of s u, s = zw)
-Wa2:5	5	W_a^2	excluded		gram/class-5.txt.gz	witnesses.tsv				research witness-5.sobj (fixed sublattice of s u, s of order 4, dim 56)
-Wa2:6	6	W_a^2	excluded		gram/class-6.txt.gz	witnesses.tsv				fixed sublattice of s u (dim 16), recomputed 2026-10-25
-Wa2:7	7	W_a^2	extremal	L112.01	gram/class-7.txt.gz		isometry/class-7-L112.01.txt.gz	L112.01	Wa2:7	= L112.01 (genus class 7 (= L₁₁₂ of the paper)); extremality: see STATUS.md section 2
+Wa2:0	0	W_a^2	excluded		gram/class-0.txt.gz	witnesses.tsv				fixed sublattice of s u (dim 16)
+Wa2:1	1	W_a^2	extremal	L112.02	gram/class-1.txt.gz		isometry/class-1-L112.02.txt.gz	L112.02	Wa2:1	= L112.02 (genus class 1)
+Wa2:2	2	W_a^2	excluded		gram/class-2.txt.gz	witnesses.tsv				fixed sublattice of s u (dim 16)
+Wa2:3	3	W_a^2	excluded		gram/class-3.txt.gz	witnesses.tsv				norm 8, fixed sublattice of s u, s = zw
+Wa2:4	4	W_a^2	excluded		gram/class-4.txt.gz	witnesses.tsv				norm 8, fixed sublattice of s u, s = zw
+Wa2:5	5	W_a^2	excluded		gram/class-5.txt.gz	witnesses.tsv				norm 8, fixed sublattice of s u, s of order 4, dim 56
+Wa2:6	6	W_a^2	excluded		gram/class-6.txt.gz	witnesses.tsv				fixed sublattice of s u (dim 16)
+Wa2:7	7	W_a^2	extremal	L112.01	gram/class-7.txt.gz		isometry/class-7-L112.01.txt.gz	L112.01	Wa2:7	= L112.01 (genus class 7)

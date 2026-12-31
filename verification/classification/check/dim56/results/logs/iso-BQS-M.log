@@ -1,0 +1,5 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+M: 15590400 vectors, 38 orbits, 38 values, t=224s
+colour classes 1864 candidate sizes [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+search nodes 111, found True, t=289s
+PASS iso_bqs: B^(4)_{56,1} of Batut-Quebbemann-Scharlau is isometric to L_56,2(M) (explicit F)

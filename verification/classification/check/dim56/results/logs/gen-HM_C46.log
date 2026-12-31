@@ -1,0 +1,12 @@
+HM_C46: seeds 868, span index 1
+HM_C46: processed 31, todo 35, vectors 1484 t=0s
+HM_C46: seeded 812, vectors 5124
+HM_C46: processed 1997, todo 162062, vectors 4364304 t=31s
+HM_C46: processed 2253, todo 323002, vectors 8652532 t=68s
+HM_C46: processed 2509, todo 481881, vectors 12883192 t=107s
+HM_C46: processed 3021, todo 578751, vectors 15466752 t=149s
+HM_C46: processed 3533, todo 582977, vectors 15587488 t=180s
+HM_C46: processed 4045, todo 582580, vectors 15590288 t=211s
+HM_C46: total 15590400 (expected 15590400), t=230s
+HM_C46: N sizes [3728], hashes ['0e1912bed4354bc7', 'aadb7de26719e3ff', '084da19a21ef0e80', '7816679ac2a1324c', '59cc74a6789e14e4', 'c9e7b0187454fa00', '6a9db8cbd83a4813', '267d0c211242205a'], t=307s
+PASS gen HM_C46: all 15590400 vectors of norm 6, 8 sampled values

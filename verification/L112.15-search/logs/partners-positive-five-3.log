@@ -1,0 +1,20 @@
+Verified norm-five candidates from the saved partial list: 224
+Source orbits modulo sign and torus: 16
+Loaded verified affine basis involutive-neighbors/signed-coset-affine-basis-1-dual-24.sobj
+Checked 1/16 residues; cumulative nodes 360439
+Checked 2/16 residues; cumulative nodes 721827
+Checked 3/16 residues; cumulative nodes 1082017
+Checked 4/16 residues; cumulative nodes 1441912
+Checked 5/16 residues; cumulative nodes 1802541
+Checked 6/16 residues; cumulative nodes 2162900
+Checked 7/16 residues; cumulative nodes 2523093
+Checked 8/16 residues; cumulative nodes 2883415
+Checked 9/16 residues; cumulative nodes 3244326
+Checked 10/16 residues; cumulative nodes 3604399
+Checked 11/16 residues; cumulative nodes 3964191
+Checked 12/16 residues; cumulative nodes 4324567
+Checked 13/16 residues; cumulative nodes 4684452
+Checked 14/16 residues; cumulative nodes 5044671
+Checked 15/16 residues; cumulative nodes 5405484
+Checked 16/16 residues; cumulative nodes 5765447
+All listed source orbits excluded.

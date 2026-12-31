@@ -1,6 +1,0 @@
-74ee726854f4525991ef7a7faa65eb5bc863d84f9feead8d2b62cd54b69f7f27  gauvin-run/RUN_CONT/sorties/F1_L56_independent.sortie
-74ee726854f4525991ef7a7faa65eb5bc863d84f9feead8d2b62cd54b69f7f27  gauvin-run/RUN_CONT/REFERENCE_MACHINE_A/F1_L56.sortie
-nodes 8454837756 leaves 1
-untabulated vectors of norm >= 4096: 0
-done
-The independent completed output agrees byte for byte.

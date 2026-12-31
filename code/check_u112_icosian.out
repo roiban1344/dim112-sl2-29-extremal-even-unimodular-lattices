@@ -1,0 +1,8 @@
+2I: 120 elements of reduced norm 1
+O = Z-span of 2I and phi 2I is a ring of Z-rank 8
+det trd(b_r b_s) = 3/2*s - 7/2 , norm 1
+reduced discriminant (1): O is maximal
+elements of O of reduced norm 1: 120 ; equal to 2I: True
+zeta_F(-1) by Siegel = 1/30
+zeta_F(-1) numerically (PARI) = 0.033333333333333333333333333333333333333
+mass |zeta_F(-1)|/2 = 1/60 = 1/[O^x:R^x]: one class

@@ -6,9 +6,9 @@ DIV29 L2(59)
 DIV29 L2(173)
 checked 150 simple groups
 Maxes Ru with 29: [ "L2(29)" ]
-Ru faithful? deg<=112 nontriv: [ [ 378, 2 ] ]
+Ru: non-trivial character degrees <= 400: [ [ 378, 2 ] ]
 2.Ru degrees <=250: [ [ 1, 1 ], [ 28, -28 ], [ 28, -28 ] ]
 J4 min nontriv degree char0: [ 1333, 2 ] 29|J4: true
-Schur mult info: [ [ "Ru", 145926144000 ], [ "A6", 360 ], [ "A7", 2520 ] ]
+group orders: [ [ "Ru", 145926144000 ], [ "A6", 360 ], [ "A7", 2520 ] ]
 Ru outer: [  ]
 J4 maxes with 29: [ "frob" ]

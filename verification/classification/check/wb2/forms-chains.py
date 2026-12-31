@@ -13,7 +13,7 @@ Checked:
       and End_S(B0) = D cap M_56(Z) = O);
       trd = Tr/28; d b = b dbar^T for d in O (dbar = trd(d) - d): the adjoint involution of b on D is the canonical one;
       the norm form (Gram trd(alpha_i alphabar_j) = 2 nrd) is positive definite with det 9, det trd(alpha_i alpha_j) = -9;
-  (d) image of F_p S in End(B0/pB0): dimension 784 for p = 2, 3, 5, 7  (Lemma 2.5-type Morita at p != 29);
+  (d) image of F_p S in End(B0/pB0): dimension 784 for p = 2, 3, 5, 7  (used for the Morita reduction at p != 29);
   (e) p = 29: C = 29 b^-1 is integral (basis of B0' = 29 B0^#), [B0 : B0'] = 29^8, g' = C g C^-1 integral;
       image of F_29 S on B0/29B0: 688; on B0'/29B0': 688; on both together: 784.
 """
@@ -23,6 +23,9 @@ import time
 from pathlib import Path
 
 from sage.all import ZZ, QQ, GF, matrix, identity_matrix, factor
+
+if not __debug__:
+    sys.exit("assertions are needed: run without -O")
 
 ROOT = Path(__file__).resolve().parents[2]
 D = ROOT / "construction/W_b2"

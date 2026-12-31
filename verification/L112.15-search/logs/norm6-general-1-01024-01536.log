@@ -1,0 +1,29 @@
+Fixed projection orbits: 18416
+Sign 1, moving cosets: 13568
+1044/1536 no match; source 114, target 0, nodes 21605875, elapsed 2.31s
+1064/1536 no match; source 215, target 0, nodes 45040988, elapsed 4.79s
+1084/1536 no match; source 273, target 0, nodes 63705699, elapsed 6.59s
+1104/1536 no match; source 441, target 0, nodes 84608474, elapsed 8.80s
+1124/1536 no match; source 537, target 0, nodes 105539836, elapsed 10.91s
+1144/1536 no match; source 653, target 0, nodes 134212622, elapsed 13.86s
+1164/1536 no match; source 773, target 0, nodes 152637478, elapsed 15.80s
+1184/1536 no match; source 885, target 0, nodes 177579516, elapsed 18.33s
+1204/1536 no match; source 990, target 0, nodes 202245510, elapsed 20.86s
+1224/1536 no match; source 1091, target 0, nodes 223727299, elapsed 23.08s
+1244/1536 no match; source 1227, target 0, nodes 251806064, elapsed 26.00s
+1264/1536 no match; source 1326, target 0, nodes 279176270, elapsed 28.73s
+1284/1536 no match; source 1426, target 0, nodes 301265397, elapsed 30.98s
+1304/1536 no match; source 1501, target 0, nodes 321387517, elapsed 32.99s
+1324/1536 no match; source 1581, target 0, nodes 342284073, elapsed 35.10s
+1344/1536 no match; source 1648, target 0, nodes 360957097, elapsed 36.93s
+1364/1536 no match; source 1745, target 0, nodes 384404883, elapsed 39.26s
+1384/1536 no match; source 1831, target 0, nodes 403295691, elapsed 41.58s
+1404/1536 no match; source 1957, target 0, nodes 426212430, elapsed 44.57s
+1424/1536 no match; source 2025, target 0, nodes 447454812, elapsed 46.67s
+1444/1536 no match; source 2075, target 0, nodes 465371705, elapsed 48.40s
+1464/1536 no match; source 2204, target 0, nodes 489506825, elapsed 50.87s
+1484/1536 no match; source 2313, target 0, nodes 509077678, elapsed 52.90s
+1504/1536 no match; source 2463, target 0, nodes 540616623, elapsed 56.32s
+1524/1536 no match; source 2529, target 0, nodes 554748776, elapsed 58.17s
+1536/1536 no match; source 2587, target 0, nodes 567768363, elapsed 59.50s
+Requested fixed projection interval fully excluded.

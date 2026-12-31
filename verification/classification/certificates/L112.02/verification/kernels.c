@@ -1,16 +1,12 @@
-/* L112b verification kernels (lattice-collection/lattices/L112b/verification).
- * L112b の検証用の核。
+/* Kernels for the verification of L112.02.
  *
  * canon_*: the canonical form of a class c in F_2^56 (a 56-bit integer, bit i = coordinate i) under the group
  *   S/{+-1} (order 12180): the minimum of c h over all h, and the number of h with c h = c (the stabilizer).
  *   Every element is visited by walking an Euler tour of a spanning tree of the Cayley graph (moves: the two
  *   generators and their inverses), computed by verify.py. Each move acts by 7 byte-table lookups.
- *   F_2^56 の類 c（56 ビット整数）の S/{±1}（位数 12180）軌道の標準形（c h の最小）と固定群の位数。全元を Cayley グラフの
- *   全域木の Euler 巡回路で一度ずつ訪れる（巡回路は verify.py が作る）。
  * maxip_batch: for each w (int16, 64 lanes, zero padded) the maximum of |(w, u)| = |w G u^T| over all u in U
  *   (int8, 64 lanes), in exact integer arithmetic. Also returns max |w G| (the caller checks it is < 2^15).
- *   各 w について、U の全ベクトル u にわたる |(w,u)| の最大を整数演算で。|wG| の最大も返す（< 2^15 を呼び出し側が確かめる）。
- * Compile / コンパイル:  cc -O3 -fopenmp -shared -fPIC -o kernels.so kernels.c   (OpenMP optional / 無くてもよい)
+ * Compile:  cc -O3 -fopenmp -shared -fPIC -o kernels.so kernels.c   (OpenMP optional)
  */
 #include <stdint.h>
 #include <stdlib.h>
@@ -48,7 +44,7 @@ void canon_batch(long n, const uint64_t *in, uint64_t *out_min, uint32_t *out_st
             if (cur < best) best = cur;
             if (FIRST[t] && cur == c) stab++;
         }
-        if (cur != c) { out_min[i] = 0; out_stab[i] = 0; continue; }   /* tour not closed: error / 巡回路が閉じない: 誤り */
+        if (cur != c) { out_min[i] = 0; out_stab[i] = 0; continue; }   /* tour not closed: error */
         out_min[i] = best; out_stab[i] = stab;
     }
 }

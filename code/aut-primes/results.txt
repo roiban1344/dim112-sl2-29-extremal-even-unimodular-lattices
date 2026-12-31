@@ -1,0 +1,12 @@
+11-(6,52)-6 F: [spanned by theta series of lattices] INFEASIBLE(exact ppl) D=26,P=100,dualchecks=3,t=2s
+11-(6,52)-6 F: [PARI mfatkininit with calibration] calibration FAILED (the image under mfatkininit does not match the actual lattices)
+11-(9,22)-9 F: [spanned by theta series of lattices] no spanning set: rank 10 < 11
+11-(9,22)-9 F: [PARI mfatkininit with calibration] INFEASIBLE (exact Farkas, support 6) D=11,P=60,lam=1/11,t=0s
+11-(10,12)-8 F: [spanned by theta series of lattices] INFEASIBLE(exact ppl) D=6,P=60,dualchecks=3,t=2s
+11-(10,12)-8 F: [PARI mfatkininit with calibration] INFEASIBLE (exact Farkas, support 1) D=6,P=60,lam=-11,t=0s
+11-(10,12)-10 F: [spanned by theta series of lattices] feasible(exact) D=6,P=60,dualchecks=3,t=2s
+11-(10,12)-10 F: [PARI mfatkininit with calibration] feasible(float) D=6,P=60,lam=-121,t=0s
+13-(8,16)-8 F: [spanned by theta series of lattices] feasible(exact) D=9,P=80,dualchecks=3,t=3s
+13-(8,16)-8 F: [PARI mfatkininit with calibration] feasible(float) D=9,P=80,lam=1,t=0s
+control (dimension 96) 11-(8,16)-8 F: [spanned by theta series of lattices] INFEASIBLE(exact ppl) D=8,P=60,dualchecks=3,t=2s
+control (dimension 96) 11-(8,16)-8 F: [PARI mfatkininit with calibration] INFEASIBLE (exact Farkas, support 3) D=8,P=60,lam=1,t=0s

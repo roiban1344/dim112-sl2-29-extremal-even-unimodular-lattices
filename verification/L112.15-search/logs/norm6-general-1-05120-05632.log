@@ -1,0 +1,29 @@
+Fixed projection orbits: 18416
+Sign 1, moving cosets: 13568
+5140/5632 no match; source 84, target 0, nodes 18194941, elapsed 1.87s
+5160/5632 no match; source 159, target 0, nodes 36323667, elapsed 3.73s
+5180/5632 no match; source 247, target 0, nodes 59634072, elapsed 6.04s
+5200/5632 no match; source 308, target 0, nodes 77014932, elapsed 7.76s
+5220/5632 no match; source 412, target 0, nodes 98544855, elapsed 10.09s
+5240/5632 no match; source 553, target 0, nodes 113596196, elapsed 11.74s
+5260/5632 no match; source 598, target 0, nodes 127096525, elapsed 13.10s
+5280/5632 no match; source 793, target 0, nodes 147396295, elapsed 15.44s
+5300/5632 no match; source 898, target 0, nodes 172060141, elapsed 18.54s
+5320/5632 no match; source 954, target 0, nodes 190663318, elapsed 21.46s
+5340/5632 no match; source 1100, target 0, nodes 201213716, elapsed 23.68s
+5360/5632 no match; source 1209, target 0, nodes 220644966, elapsed 25.72s
+5380/5632 no match; source 1504, target 0, nodes 232638102, elapsed 27.68s
+5400/5632 no match; source 1647, target 0, nodes 260368819, elapsed 30.60s
+5420/5632 no match; source 1755, target 0, nodes 281286924, elapsed 32.73s
+5440/5632 no match; source 1833, target 0, nodes 302009211, elapsed 34.76s
+5460/5632 no match; source 1882, target 0, nodes 318093209, elapsed 36.32s
+5480/5632 no match; source 2059, target 0, nodes 331734391, elapsed 37.83s
+5500/5632 no match; source 2183, target 0, nodes 355320593, elapsed 40.24s
+5520/5632 no match; source 2373, target 0, nodes 366510793, elapsed 41.57s
+5540/5632 no match; source 2400, target 0, nodes 375322756, elapsed 42.46s
+5560/5632 no match; source 2646, target 0, nodes 391153378, elapsed 44.23s
+5580/5632 no match; source 2725, target 0, nodes 401489958, elapsed 45.34s
+5600/5632 no match; source 2847, target 0, nodes 432132350, elapsed 48.43s
+5620/5632 no match; source 2979, target 0, nodes 458846450, elapsed 51.23s
+5632/5632 no match; source 3007, target 0, nodes 464529049, elapsed 51.81s
+Requested fixed projection interval fully excluded.

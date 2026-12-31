@@ -7,6 +7,10 @@ import re
 
 from interval_patterns import BUCKET, SCOPE, COVER
 
+import sys
+if not __debug__:
+    sys.exit("assertions are needed: run without -O")
+
 
 TAGS = 29**3
 SEVEN = (502142720, 502178560)

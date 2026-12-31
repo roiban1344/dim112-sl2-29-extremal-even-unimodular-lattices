@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """the Lagrangian parametrisation of W_b^2 lattices, recomputed from O/29O = M_2(F_29) alone
-(no MeatAxe, no reuse of the research pipeline), and the twelve published lattices located in it.
+(no MeatAxe, independent of the programs that found them), and the twelve published lattices located in it.
 
 Inputs: construction/W_b2/base-{gram,S,order}.txt and L112.03..14-basis.txt.  Run with SageMath.
 Steps (all exact):
@@ -9,7 +9,7 @@ Steps (all exact):
      the image of F_29 S in End(U) has dimension 576 = 24^2 (U absolutely irreducible); so Hom_S(U, Dsc) = {x -> x d : d in R},
      R = e11 (O/29) = span(e11, e12);
   3. the discriminant form: bbar(x d, x' d') = C(d, d') bbar(x e12, x') with C(d, d') = coefficient of e12 in d dbar'
-     (checked on random x, x' in U and all basis pairs d, d'), C alternating, non-degenerate;
+     (checked on all pairs of basis vectors x, x' of U and d, d'), C alternating, non-degenerate;
   4. Lagrangian planes of (R^2, C + C) = F_29^4: 25260 = (29^2+1)(29+1);
      units O^x (12, from the norm form) act by d -> d u; group (O^x)^2 x| S_2 of order 288;
      orbits by union-find over generators, and Burnside's count over all 288 elements;
@@ -19,11 +19,14 @@ Steps (all exact):
 import hashlib
 import itertools
 import math
-import random
 import time
 from pathlib import Path
 
 from sage.all import ZZ, QQ, GF, matrix, vector, identity_matrix, block_diagonal_matrix
+
+import sys
+if not __debug__:
+    sys.exit("assertions are needed: run without -O")
 
 ROOT = Path(__file__).resolve().parents[2]
 D = ROOT / "construction/W_b2"
@@ -166,14 +169,13 @@ def main():
         assert z == sc * e12
         return sc
     Cm = matrix(F, 2, 2, lambda i, j: Cform(R[i], R[j]))
-    rnd = random.Random(1)
-    for _ in range(20):
-        x = sum(F(rnd.randrange(p)) * r for r in Um.rows()); xp = sum(F(rnd.randrange(p)) * r for r in Um.rows())
+    # both sides are bilinear in (x, x'), so checking all pairs of basis rows of U checks the identity
+    for x, xp in itertools.product(Um.rows(), repeat=2):
         w = bbar(x * E12, xp)
         for i in range(2):
             for j in range(2):
                 assert bbar(x * mat56(R[i]), xp * mat56(R[j])) == Cm[i, j] * w
-    say(f"3. C on R (basis e11, e12) = {Cm.rows()}; bbar(x d, x' d') = C(d,d') bbar(x e12, x') checked on 20 random pairs; "
+    say(f"3. C on R (basis e11, e12) = {Cm.rows()}; bbar(x d, x' d') = C(d,d') bbar(x e12, x') checked on all {Um.nrows()}x{Um.nrows()} pairs of basis vectors of U; "
         f"bbar(x e12, x') is not identically 0: {any(bbar(r * E12, rp) != 0 for r in Um.rows()[:3] for rp in Um.rows())}")
     assert Cm.transpose() == -Cm and Cm.det() != 0
     # 4. planes and orbits

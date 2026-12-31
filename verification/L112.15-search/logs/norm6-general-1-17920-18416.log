@@ -1,0 +1,28 @@
+Fixed projection orbits: 18416
+Sign 1, moving cosets: 13568
+17940/18416 no match; source 166, target 0, nodes 15059580, elapsed 3.09s
+17960/18416 no match; source 273, target 0, nodes 38625722, elapsed 6.77s
+17980/18416 no match; source 378, target 0, nodes 66744416, elapsed 11.46s
+18000/18416 no match; source 449, target 0, nodes 82929124, elapsed 14.89s
+18020/18416 no match; source 540, target 0, nodes 103797470, elapsed 18.51s
+18040/18416 no match; source 632, target 0, nodes 121461385, elapsed 21.22s
+18060/18416 no match; source 752, target 0, nodes 149466275, elapsed 25.77s
+18080/18416 no match; source 858, target 0, nodes 174325920, elapsed 30.22s
+18100/18416 no match; source 980, target 0, nodes 195202028, elapsed 33.29s
+18120/18416 no match; source 1040, target 0, nodes 212580935, elapsed 35.68s
+18140/18416 no match; source 1138, target 0, nodes 234596820, elapsed 38.96s
+18160/18416 no match; source 1247, target 0, nodes 258721864, elapsed 41.74s
+18180/18416 no match; source 1455, target 0, nodes 279017106, elapsed 44.49s
+18200/18416 no match; source 1551, target 0, nodes 303063173, elapsed 47.88s
+18220/18416 no match; source 1686, target 0, nodes 319457306, elapsed 49.78s
+18240/18416 no match; source 1822, target 0, nodes 343055049, elapsed 53.61s
+18260/18416 no match; source 1941, target 0, nodes 364057901, elapsed 58.53s
+18280/18416 no match; source 2069, target 0, nodes 394763740, elapsed 63.14s
+18300/18416 no match; source 2208, target 0, nodes 424262191, elapsed 68.57s
+18320/18416 no match; source 2277, target 0, nodes 433111455, elapsed 70.85s
+18340/18416 no match; source 2336, target 0, nodes 454245405, elapsed 74.10s
+18360/18416 no match; source 2427, target 0, nodes 475848741, elapsed 77.98s
+18380/18416 no match; source 2513, target 0, nodes 493989730, elapsed 81.79s
+18400/18416 no match; source 2583, target 0, nodes 512112345, elapsed 84.22s
+18416/18416 no match; source 2646, target 0, nodes 528274201, elapsed 87.11s
+Requested fixed projection interval fully excluded.

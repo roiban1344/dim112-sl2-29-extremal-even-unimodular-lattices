@@ -1,0 +1,4 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+Mt: total 15590400 (expected 15590400), orbits 656, t=243s
+Mt: N sizes [3728], distinct values 75, t=506s
+PASS nu Mt: 656 orbits, 75 values

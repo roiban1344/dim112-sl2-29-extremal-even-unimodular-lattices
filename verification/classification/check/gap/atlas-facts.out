@@ -7,5 +7,3 @@ restrictions = chi for all fusions: true
 F12 fusions C2xL2(29)->2.Ru: 0
 29 | |J4| and J4 maxes containing 29: [ "frob" ]
 L3(3) order 5616 mod 29 = 19
-Ru: classes of order 29: 2, |C(x)| = 29, |N(P)| = 406
-Ru table automorphisms (class perms) group order: 144

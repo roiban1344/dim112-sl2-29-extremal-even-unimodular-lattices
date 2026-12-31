@@ -1,2 +1,0 @@
-Exact X4-compatible pairs recovered from the two matching positive-control lists.
-Verified exact complete witnesses for all 20 recorded X4 positive indices.

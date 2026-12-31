@@ -1,9 +1,0 @@
-out/
-__pycache__/
-*.pyc
-.venv/
-.pytest_cache/
-certificates/*/assets/
-lean/.lake/
-lean/EEULFastData/SL29Lat?.lean
-lean/EEULFastData/SL29Tau?.lean

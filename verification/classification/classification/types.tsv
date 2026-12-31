@@ -1,14 +1,14 @@
-# The 12 QS-module types of Theorem 1.3 (ch. 1-2). candidates = rows of <branch>/candidates.tsv of that type; '-' = no list (theoretical exclusion).
-type	branch	candidates	excluded	remaining	reason	reference
-W_a^2	Wa2	8	6	2 (L112.01, L112.02)	8 genus classes (GHY mass formula + Kneser neighbours); 6 have explicit vectors of norm <= 8	ch. 1-2 Thm 1.3; Supplement S6; ch. 4 (draft)
-W_b^2	Wb2	231	213	18 classes = 12 lattices (L112.03-L112.14)	231 Lagrangian orbits; 213 have explicit vectors of norm <= 8; 6 of the 18 are outer twists of 6 others	ch. 1-2; ch. 5 (to follow)
-U_112	U112	92	90	2 classes = 1 lattice (L112.15, open)	92 lattices L(x); 64 + 13 + 13 explicit vectors of norm 8; 41 is the outer twist of 18	ch. 6 Thm 6.6
-R_28^4	other	2	2	0	two classes, explicit vectors of norm 4 and 8	ch. 1-2 Prop. 2.8(1)
-P_56^2	other	2	2	0	two classes, explicit vectors of norm 8	ch. 1-2 Prop. 2.8(2)
-W_b+R_28^2	other	2	2	0	orthogonal sum (min <= 6) or L contains sqrt(2) U_r; U_r (one class, 2 representatives listed) has vectors of norm 4	ch. 1-2 Prop. 2.10
-W_a+P_56	-	-	all	0	L = L_1 _|_ L_2 (no common composition factor mod p), min <= 6	ch. 1-2 Prop. 2.1
-W_a+R_28^2	-	-	all	0	L = L_1 _|_ L_2, min <= 6	ch. 1-2 Prop. 2.1
-W_b+P_56	-	-	all	0	L = L_1 _|_ L_2, min <= 6	ch. 1-2 Prop. 2.1
-R_28^2+P_56	-	-	all	0	L = L_1 _|_ L_2, min <= 6	ch. 1-2 Prop. 2.1
-W_a+W_b	-	-	all	0	only orthogonal sums (3-adic alternating form, Goursat), min <= 6	ch. 1-2 Prop. 2.9
-P_112	-	-	-	0	no unimodular lattice at all (29-adic local types)	ch. 1-2 Prop. 2.11
+# The 12 QS-module types of Theorem 3.3 of the paper. candidates = rows of <branch>/candidates.tsv of that type; '-' = no list (theoretical exclusion).
+type	branch	candidates	excluded	remaining	reason	reference (paper)
+W_a^2	Wa2	8	6	2 (L112.01, L112.02)	8 genus classes (GHY mass formula + Kneser neighbours); 6 have explicit vectors of norm <= 8	Sections 5 and 9
+W_b^2	Wb2	231	213	18 classes = 12 lattices (L112.03-L112.14)	231 Lagrangian orbits; 213 have explicit vectors of norm <= 8; 6 of the 18 are outer twists of 6 others	Section 6
+U_112	U112	92	90	2 classes = 1 lattice (L112.15)	92 lattices L(x); 64 + 13 + 13 explicit vectors of norm 8; 41 is the outer twist of 18	Theorem 7.6
+R_28^4	other	2	2	0	two classes, explicit vectors of norm 4 and 8	Proposition 3.12(1)
+P_56^2	other	2	2	0	two classes, explicit vectors of norm 8	Proposition 3.12(2)
+W_b+R_28^2	other	2	2	0	orthogonal sum (min <= 6) or L contains sqrt(2) U_r; U_r (one class, 2 representatives listed) has vectors of norm 4	Proposition 3.14
+W_a+P_56	-	-	all	0	L = L_1 _|_ L_2 (no common composition factor mod p), min <= 6	Proposition 3.4
+W_a+R_28^2	-	-	all	0	L = L_1 _|_ L_2, min <= 6	Proposition 3.4
+W_b+P_56	-	-	all	0	L = L_1 _|_ L_2, min <= 6	Proposition 3.4
+R_28^2+P_56	-	-	all	0	L = L_1 _|_ L_2, min <= 6	Proposition 3.4
+W_a+W_b	-	-	all	0	only orthogonal sums (3-adic alternating form, Goursat), min <= 6	Proposition 3.13
+P_112	-	-	-	0	no unimodular lattice at all (29-adic local types)	Proposition 3.15

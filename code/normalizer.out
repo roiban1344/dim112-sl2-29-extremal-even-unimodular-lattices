@@ -1,0 +1,77 @@
+# Output of code/normalizer.py for L112.01 to L112.15 (run 2026-12-31). For every lattice the list of PARI's qfminim was checked against an exact rational Fincke-Pohst enumeration on an LLL-reduced Gram matrix (ranks 32, 16 and 8). Times in seconds.
+SL(2,29): two faithful characters of degree 28 over Q(sqrt5), indicator -1, value -1 on order 29
+L112.01: |<g1,g2>| = 24360; alpha(g1), alpha(g2) = words [-2, -1, -2, -2, 1, 2, 1, 2, 2, -1, -2, 1, 1, 2, 2], [-2, -1, 2, 2, 1, 2, 1, 2, 1, 1, 2, -1, -2, -2, 1, 1]
+  End_S(L): rank 32, det q = 2^32 * 7^32 * 29^16; 48 vectors with q <= 112; |C(S)| = 48
+  F4: 6 involutions c != +-1 in C(S); (1-c)/2 g + (1+c)/2 preserves L for both generators for 0 of them
+  Hom(L, L^alpha): rank 32, det q = 2^32 * 7^32 * 29^16; 48 vectors with q <= 112; isometries inducing alpha: 48
+  |N(S)| = 24360 * 48 / 2 * 2 = 1169280   (604 s)
+L112.02: |<g1,g2>| = 24360; alpha(g1), alpha(g2) = words [-1, -1, 2, -1, -1, -1, -2, -1, -2, -1, -2, -1, 2, 2, 1, 2], [-2, -1, 2, 2, 1, 2, 1, 2, 1, 1, 2, -1, -2, -2, 1, 1]
+  End_S(L): rank 32, det q = 2^32 * 7^32 * 29^16; 12 vectors with q <= 112; |C(S)| = 12
+  F4: 2 involutions c != +-1 in C(S); (1-c)/2 g + (1+c)/2 preserves L for both generators for 0 of them
+  Hom(L, L^alpha): rank 32, det q = 2^32 * 7^32 * 29^16; 12 vectors with q <= 112; isometries inducing alpha: 12
+  |N(S)| = 24360 * 12 / 2 * 2 = 292320   (391 s)
+L112.03: |<g1,g2>| = 24360; alpha(g1), alpha(g2) = words [2, 1, 2, -1, -2, -1, 2, 1, -2, -1, -1, -1, -1, -1], [2, -1, -1, 2, 1, 2, 1, 1, -2, -1, -1, -1, -1]
+  End_S(L): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 4 vectors with q <= 112; |C(S)| = 4
+  F4: 2 involutions c != +-1 in C(S); (1-c)/2 g + (1+c)/2 preserves L for both generators for 0 of them
+  Hom(L, L^alpha): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 0 vectors with q <= 112; isometries inducing alpha: 0
+  |N(S)| = 24360 * 4 / 2 * 1 = 48720   (189 s)
+L112.04: |<g1,g2>| = 24360; alpha(g1), alpha(g2) = words [-1, -1, 2, 2, 1, -2, -1, -1, -1, -1, -1], [1, 2, 1, 1, 2, 1, 1, 1, -2, 1, 1, 1, 1, 1]
+  End_S(L): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 4 vectors with q <= 112; |C(S)| = 4
+  F4: 2 involutions c != +-1 in C(S); (1-c)/2 g + (1+c)/2 preserves L for both generators for 0 of them
+  Hom(L, L^alpha): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 0 vectors with q <= 112; isometries inducing alpha: 0
+  |N(S)| = 24360 * 4 / 2 * 1 = 48720   (147 s)
+L112.05: |<g1,g2>| = 24360; alpha(g1), alpha(g2) = words [-1, -1, 2, 1, 1, 1, 1, 2, 1, 1, 1, -2, -1, -1, -1, -1], [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 2, -1, -2, 1, 1, -2]
+  End_S(L): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 4 vectors with q <= 112; |C(S)| = 4
+  F4: 2 involutions c != +-1 in C(S); (1-c)/2 g + (1+c)/2 preserves L for both generators for 0 of them
+  Hom(L, L^alpha): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 0 vectors with q <= 112; isometries inducing alpha: 0
+  |N(S)| = 24360 * 4 / 2 * 1 = 48720   (168 s)
+L112.06: |<g1,g2>| = 24360; alpha(g1), alpha(g2) = words [1, 2, -1, -2, 1, 2, 1, -2, -1, -2, -1, -1], [-1, -1, 2, 1, 1, 1, 2, 1, 1, -2, 1, 1, 1, 1]
+  End_S(L): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 4 vectors with q <= 112; |C(S)| = 4
+  F4: 2 involutions c != +-1 in C(S); (1-c)/2 g + (1+c)/2 preserves L for both generators for 0 of them
+  Hom(L, L^alpha): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 0 vectors with q <= 112; isometries inducing alpha: 0
+  |N(S)| = 24360 * 4 / 2 * 1 = 48720   (163 s)
+L112.07: |<g1,g2>| = 24360; alpha(g1), alpha(g2) = words [-1, -1, 2, 1, 2, 1, -2, 1, 1, 1, 1, 1], [1, 1, 1, 1, 1, 1, 1, 1, 2, -1, -1, -2, -1, -1, -2, -1, -2, -1]
+  End_S(L): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 2 vectors with q <= 112; |C(S)| = 2
+  F4: 0 involutions c != +-1 in C(S); (1-c)/2 g + (1+c)/2 preserves L for both generators for 0 of them
+  Hom(L, L^alpha): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 2 vectors with q <= 112; isometries inducing alpha: 2
+  |N(S)| = 24360 * 2 / 2 * 2 = 48720   (174 s)
+L112.08: |<g1,g2>| = 24360; alpha(g1), alpha(g2) = words [1, 1, 1, 1, 2, -1, -2, 1, 2, 1, -2, -2, 1, 1, 1, -2], [1, 1, 1, 2, 1, 2, -1, -1, -2, -1, -1, -1, -1, -1]
+  End_S(L): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 2 vectors with q <= 112; |C(S)| = 2
+  F4: 0 involutions c != +-1 in C(S); (1-c)/2 g + (1+c)/2 preserves L for both generators for 0 of them
+  Hom(L, L^alpha): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 2 vectors with q <= 112; isometries inducing alpha: 2
+  |N(S)| = 24360 * 2 / 2 * 2 = 48720   (186 s)
+L112.09: |<g1,g2>| = 24360; alpha(g1), alpha(g2) = words [-1, -2, -1, 2, 1, 1, 1, 2, 1, 1, 1, -2, 1, 1, 1, 1], [1, 1, 1, 2, -1, -1, 2, -1, -2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  End_S(L): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 2 vectors with q <= 112; |C(S)| = 2
+  F4: 0 involutions c != +-1 in C(S); (1-c)/2 g + (1+c)/2 preserves L for both generators for 0 of them
+  Hom(L, L^alpha): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 2 vectors with q <= 112; isometries inducing alpha: 2
+  |N(S)| = 24360 * 2 / 2 * 2 = 48720   (151 s)
+L112.10: |<g1,g2>| = 24360; alpha(g1), alpha(g2) = words [1, 2, 1, 1, 1, 1, -2, 1, 1, 1, 1], [1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, -2, -2, 1, 2, 1]
+  End_S(L): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 2 vectors with q <= 112; |C(S)| = 2
+  F4: 0 involutions c != +-1 in C(S); (1-c)/2 g + (1+c)/2 preserves L for both generators for 0 of them
+  Hom(L, L^alpha): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 2 vectors with q <= 112; isometries inducing alpha: 2
+  |N(S)| = 24360 * 2 / 2 * 2 = 48720   (159 s)
+L112.11: |<g1,g2>| = 24360; alpha(g1), alpha(g2) = words [-2, -1, 2, 2, 1, 1, -2, 1, 1, 1, 1, 1, 1, 1, 1], [1, 2, -1, -1, -1, 2, 1, 1, 1, 2, 1, 1, 1, -2, -1, -1, -1, -1, -1, -1, -1, -1]
+  End_S(L): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 2 vectors with q <= 112; |C(S)| = 2
+  F4: 0 involutions c != +-1 in C(S); (1-c)/2 g + (1+c)/2 preserves L for both generators for 0 of them
+  Hom(L, L^alpha): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 2 vectors with q <= 112; isometries inducing alpha: 2
+  |N(S)| = 24360 * 2 / 2 * 2 = 48720   (174 s)
+L112.12: |<g1,g2>| = 24360; alpha(g1), alpha(g2) = words [1, 1, 1, 1, 2, -1, -1, -1, -1, -2, -2, -1, -1, -2], [-1, -1, 2, -1, 2, -1, -1, -2, -1, -1, -1, -1, -1, -1]
+  End_S(L): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 2 vectors with q <= 112; |C(S)| = 2
+  F4: 0 involutions c != +-1 in C(S); (1-c)/2 g + (1+c)/2 preserves L for both generators for 0 of them
+  Hom(L, L^alpha): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 2 vectors with q <= 112; isometries inducing alpha: 2
+  |N(S)| = 24360 * 2 / 2 * 2 = 48720   (164 s)
+L112.13: |<g1,g2>| = 24360; alpha(g1), alpha(g2) = words [-2, -1, 2, -1, -1, 2, -1, -1, -1, -2, 1, 1, 1, 1, 1, 1, 1], [-1, -1, -1, 2, 1, 1, 1, 1, -2, 1, 1, 1, -2, 1, 1, 2]
+  End_S(L): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 2 vectors with q <= 112; |C(S)| = 2
+  F4: 0 involutions c != +-1 in C(S); (1-c)/2 g + (1+c)/2 preserves L for both generators for 0 of them
+  Hom(L, L^alpha): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 0 vectors with q <= 112; isometries inducing alpha: 0
+  |N(S)| = 24360 * 2 / 2 * 1 = 24360   (172 s)
+L112.14: |<g1,g2>| = 24360; alpha(g1), alpha(g2) = words [-2, -1, -1, 2, 2, -1, -1, -2, 1, 1], [-2, -1, 2, -1, 2, -1, -2, -1, -1, -1, -1, -1, -1]
+  End_S(L): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 2 vectors with q <= 112; |C(S)| = 2
+  F4: 0 involutions c != +-1 in C(S); (1-c)/2 g + (1+c)/2 preserves L for both generators for 0 of them
+  Hom(L, L^alpha): rank 16, det q = 2^32 * 3^8 * 7^16 * 29^8; 0 vectors with q <= 112; isometries inducing alpha: 0
+  |N(S)| = 24360 * 2 / 2 * 1 = 24360   (155 s)
+L112.15: |<g1,g2>| = 24360; alpha(g1), alpha(g2) = words [-1, -1, -1, -1, -1, -1, -1, -1, 2, -1, -1, -1, -2, 1, -2, 1, 1, -2], [1, 2, -1, -1, -1, -1, -1, 2, -1, -1, -1, -2]
+  End_S(L): rank 8, det q = 2^16 * 5^6 * 7^8 * 29^4; 2 vectors with q <= 112; |C(S)| = 2
+  F4: 0 involutions c != +-1 in C(S); (1-c)/2 g + (1+c)/2 preserves L for both generators for 0 of them
+  Hom(L, L^alpha): rank 8, det q = 2^16 * 5^6 * 7^8 * 29^4; 0 vectors with q <= 112; isometries inducing alpha: 0
+  |N(S)| = 24360 * 2 / 2 * 1 = 24360   (121 s)

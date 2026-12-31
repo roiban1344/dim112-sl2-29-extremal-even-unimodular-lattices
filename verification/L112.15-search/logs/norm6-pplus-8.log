@@ -1,0 +1,6 @@
+Fixed projection orbits: 18416
+Fixed projection orbits in selected signed shell: 56
+20/56 no match; source 387, target 0, nodes 75645980, elapsed 13.36s
+40/56 no match; source 776, target 0, nodes 151296805, elapsed 24.88s
+56/56 no match; source 1079, target 0, nodes 211816870, elapsed 33.77s
+Requested fixed projection interval fully excluded.

@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Rebuild the twelve W_b^2 lattices from their parts and compare with lattices/ (Python 3.11+, standard library only).
-W_b² 型の 12 個を部品から組み立て直し、lattices/ と照合する（Python 3.11 以上、標準ライブラリのみ）。
 
 Parts (construction/W_b2/): the 56-dimensional lattice B0 (Gram b), S = SL_2(29) on B0, the maximal order O of the commutant,
 and for each lattice a basis Bz of L in the coordinates of B0 _|_ B0 (given as 29 Bz) and the reduction U to the basis of gram.txt.
@@ -15,12 +14,15 @@ Checked, all in exact integer arithmetic:
          det U = +-1 and U^T (Bz bb Bz^T) U = lattices/<id>/gram.txt;
          S acting diagonally on B0 _|_ B0 is the pair of the first two generators in lattices/<id>/generators.txt.
 
-Run / 実行:  python3 check/construction.py
+Run:  python3 check/construction.py
 """
 import hashlib
 import sys
 from fractions import Fraction
 from pathlib import Path
+
+if not __debug__:
+    sys.exit("assertions are needed: run without -O")
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "check"))
