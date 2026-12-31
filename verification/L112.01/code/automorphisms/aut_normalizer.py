@@ -6,7 +6,7 @@
     is faithful on a finite group of integer matrices), the twisted intertwiners T with
     x g T = x T alpha(g) on L give a 32-dimensional space in the same way, and the isometries of L_112
     in it are searched. If found, |N_{Aut L_112}(S)| = 2 |S C_A(S)| = 1,169,280.
-That S is normal in Aut(L_112), so that this normalizer is all of Aut(L_112), is proved in Appendix F.
+That S is normal in Aut(L_112), so that this normalizer is all of Aut(L_112), is proved in the paper.
 
 The automorphism found in (2) is compared with certificates/outer_automorphism_L112.txt.
 

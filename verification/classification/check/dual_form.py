@@ -40,5 +40,5 @@ print(f"(2) X# = X s: det G = {dG}: {c2}")
 print(f"(3) X# != X s^-1: S^-1 = 435 I + 87 sigma: {c_inv}; det S^-1 = 151380^56: {dSinv == 151380 ** 56}; "
       f"det G0 = 151380^56: {dG0 == 151380 ** 56}; so det(S^-1 G0) = 151380^112 != 1: {c3}")
 ok = c1 and c2 and c3
-print("PROP. 6.4 DUALITY CHECKED ON L112.15" if ok else "FAILED")
+print("THE DUALITY OF TYPE U_112 IS CHECKED ON L112.15" if ok else "FAILED")
 sys.exit(0 if ok else 1)

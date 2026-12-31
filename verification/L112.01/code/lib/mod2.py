@@ -9,7 +9,7 @@ To make this fast, the XOR of the rows is tabulated per byte of c:
     T[s, b, v] = XOR of r_{8b+k}(s) over the bits k of the byte value v (0 <= v < 256),
 so that c s = XOR_{b=0..6} T[s, b, byte_b(c)]: 7 look-ups per element s.
 
-Definition 6.2: the canonical form can(c) is the smallest integer in the orbit {c s}.
+Definition: the canonical form can(c) is the smallest integer in the orbit {c s}.
 
 Everything is exact integer arithmetic (uint64 XOR and comparisons).
 """

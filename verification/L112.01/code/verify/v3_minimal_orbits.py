@@ -9,7 +9,7 @@ Two independent arguments are checked:
 
   (B) Canonical forms. The classes r + 2L have 656 distinct canonical
       forms, so the orbits are distinct. For a vector x of norm 6 the map x -> x + 2L is injective
-      up to sign (midpoint lemma 5.1, which uses F1), so |S-orbit of x| = 2 |orbit of x + 2L under
+      up to sign (midpoint lemma, which uses F1), so |S-orbit of x| = 2 |orbit of x + 2L under
       S/{+-1}|. These sizes add up to 15,590,400 = 632 x 24,360 + 24 x 8,120.
 
 Exactness: norms in int64; r s in float32 with the exactness bound checked (lib.shells).

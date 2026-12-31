@@ -1,4 +1,4 @@
-"""Check that the 18,416 stored representatives cover the norm-four shell of H T (paper, proof of Proposition n6, m = 4).
+"""Check that the 18,416 stored representatives cover the norm-four shell of H T (paper, proof of `prop:n6`, m = 4).
 
   python3 check_fixed_shell.py ../../classification      (about a minute; environment as in ../README.md)
 

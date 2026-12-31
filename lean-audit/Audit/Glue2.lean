@@ -68,7 +68,7 @@ structure Glue (A B : Type*) [AddCommGroup A] [AddCommGroup B] where
 namespace Glue
 variable {A B : Type*} [AddCommGroup A] [AddCommGroup B] (G : Glue A B)
 
-/-- The four coset conditions of `lem:l01-orbits`, in the form used for `L112.02` (where the
+/-- The four coset conditions of `lem:glue2`, stated by norms, in the form used for `L112.02` (where the
 reverse direction is a separate computation). -/
 structure Cosets : Prop where
   c66  : ∀ r : A, G.LA.N r = 6 → ∀ y : B, G.LB.N (G.φ r + 2 • y) ≠ 6
@@ -76,7 +76,7 @@ structure Cosets : Prop where
   c106 : ∀ r : A, G.LA.N r = 10 → ∀ y : B, G.LB.N (G.φ r + 2 • y) ≠ 6
   c88  : ∀ r : A, G.LA.N r = 8 → ∀ y : B, G.LB.N (G.φ r + 2 • y) ≠ 8
 
-/-- **`lem:l01-symmetry` + `lem:l01-orbits`** (for `L112.01`), **`prop:l02`** (for `L112.02`):
+/-- **`lem:glue2`** in the parity form (for `L112.01`) and **`prop:l02`** (for `L112.02`):
 the glued lattice has no nonzero vector of norm `≤ 8`. -/
 theorem no_short (hc : G.Cosets) (x : A) (y : B) (hne : x ≠ 0 ∨ G.φ x + 2 • y ≠ 0) :
     20 ≤ G.LA.N x + G.LB.N (G.φ x + 2 • y) := by

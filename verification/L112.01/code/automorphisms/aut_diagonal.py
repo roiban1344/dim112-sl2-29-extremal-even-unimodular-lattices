@@ -1,12 +1,13 @@
 """The finite check excluding the "diagonal case" in the proof that SL_2(29) is normal in Aut(L_112).
 
-Situation (Appendix F.4 (c)): if S = SL_2(29) sat diagonally in two components of E(A), then
+Situation (fact F4 of the section of the paper on the automorphism groups): if S = SL_2(29) sat
+diagonally in two components of E(A), then
 V = V_1 + V_2 (S-invariant, 56-dimensional each) and s -> (s on V_1, identity on V_2) would be a
 homomorphism from S into A = Aut(L_112). In particular the image c = (-1, +1) of s = -1 is an involution
 of the centralizer C_A(S), and g -> P_- g + P_+ (P_+- = (1 +- c)/2) preserves L_112.
 Check: for each involution c != +-1 of C_A(S) (48 elements, recomputed here), P_- g + P_+ is not an
 integral matrix in the L_112-basis for some generator g of S. Since s -> P_- s + P_+ is a homomorphism, it maps S
-into A iff it does so on the two generators g1, g2; so the diagonal case cannot occur (the lemma in Appendix F.4 (c)).
+into A iff it does so on the two generators g1, g2; so the diagonal case cannot occur.
 
 Requires SageMath. Run time: about 1 minute.
 Run:  python3 code/automorphisms/aut_diagonal.py
@@ -25,7 +26,7 @@ from lib.report import Report  # noqa: E402
 
 def main():
     from sage.all import QQ, ZZ, identity_matrix
-    ap = argparse.ArgumentParser(description="the diagonal case of Appendix F.4 (c)")
+    ap = argparse.ArgumentParser(description="the diagonal case (fact F4 of the section on the automorphism groups)")
     ap.add_argument("--data", default=None)
     certs.add_arguments(ap)
     ap.add_argument("--out", default=None)

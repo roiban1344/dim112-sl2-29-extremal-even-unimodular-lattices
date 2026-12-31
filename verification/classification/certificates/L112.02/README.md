@@ -41,8 +41,8 @@ All four collision types are covered: (6,6) by steps 4–5, (6,10) and (10,6) by
 step 2, every step checks stored data by integer arithmetic; step 3 and step 6 rely on the extremal theta coefficients
 of rank 56 (computed in the script) and on the minimum 6 from step 2.
 
-**What has to be trusted.** The interval enumerator `enum_interval.c` (step 2; the same file as in the L112.01
-package, sha256 `80d0ffca…`); the C kernels `kernels.c` (canonical form by walking all group elements, maximum of
+**What has to be trusted.** The interval enumerator `enum_interval.c` (step 2; the same enumeration code as
+in the L112.01 package, which adds only checks of the floating-point environment; its hash is in `SHA256SUMS`); the C kernels `kernels.c` (canonical form by walking all group elements, maximum of
 integer inner products); numpy integer arithmetic; the compiler; the midpoint lemma and the reduction to four types
 (short hand proofs).
 

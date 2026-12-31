@@ -1,6 +1,6 @@
 # Quick checks
 
-All of them at once (about 5 minutes; GAP needed for two of them):
+All of them at once (about 15 minutes; GAP needed for two of them):
 
 ```
 bash check/quick.sh      # last line: QUICK STAGE PASSED, or INCOMPLETE if a check could not run, or FAILED
@@ -28,9 +28,9 @@ python3 check/group_order.py lattices/L112.13  # one entry
 ```
 
 The generators are reduced modulo 3, which is injective on finite groups of integer matrices (Minkowski); the order
-found is compared with `GROUP_ORDER` (or `SUBGROUP_ORDER` for L112.15) in `entry.toml`, and the script exits with
-status 1 on a mismatch. Expected: 1 169 280 (L112.01), 292 320 (L112.02), 48 720 (L112.03–L112.12), 24 360 (L112.13,
-L112.14, and the subgroup S of L112.15). Equality of orders does not by itself identify the group.
+found is compared with `GROUP_ORDER` in `entry.toml`, and the script exits with status 1 on a mismatch.
+Expected: 1 169 280 (L112.01), 292 320 (L112.02), 48 720 (L112.03–L112.12), 24 360 (L112.13–L112.15).
+Equality of orders does not by itself identify the group.
 
 ## 2a. The action of SL₂(29) is faithful (GAP, about 2 minutes for all entries)
 
