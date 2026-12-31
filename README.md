@@ -1,7 +1,8 @@
 # Extremal even unimodular lattices of dimension 112 with an action of SL₂(29)
 
 This repository holds the lattices, the programs and the records of the computations for the paper *Classification of
-the extremal even unimodular lattices of dimension 112 with an action of SL_2(29)*. The same files are archived at
+the extremal even unimodular lattices of dimension 112 with an action of SL_2(29)*,
+[hexagon:2612.13203](https://hexagonmath.org/2612.13203). The same files are archived at
 [doi:10.5281/zenodo.25822788](https://doi.org/10.5281/zenodo.25822788). The arguments and the programs were produced
 with AI systems (see [AI involvement](#ai-involvement)).
 
@@ -46,6 +47,8 @@ that L112.02 has minimum 10.
 - [`code/`](code/): checks of the lattice data, the commutant of type U₁₁₂, the centralizers and outer automorphisms for
   all 15 lattices (`normalizer.py`), and the primes that can divide the order of an automorphism group (`aut-primes/`).
 - [`lean-audit/`](lean-audit/): the deductions checked in Lean.
+- [`translation/`](translation/): a Japanese translation of version 1 of the paper (PDF). The English paper is the
+  authoritative text.
 
 ## AI involvement
 
@@ -56,7 +59,8 @@ from the distributed files, by the same or by a second program. No person other 
 
 ## Citation and licence
 
-For the lattices, programs and data, cite the Zenodo record above.
+Please cite the paper, [hexagon:2612.13203](https://hexagonmath.org/2612.13203), and, for the lattices, programs and
+data, the Zenodo record, [doi:10.5281/zenodo.25822788](https://doi.org/10.5281/zenodo.25822788).
 
 - Programs: MIT licence ([`LICENSE`](LICENSE)).
 - Data and text: Creative Commons Attribution 4.0 International ([`LICENSE-CC-BY-4.0`](LICENSE-CC-BY-4.0)).
